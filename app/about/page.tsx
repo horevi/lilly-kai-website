@@ -69,17 +69,17 @@ export default function AboutPage() {
             <FounderCard
               name="Ofri Bass"
               title="Chinese Medicine Practitioner & Co-Founder"
-              image="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=900&q=80"
+              image="/images/ofri.jpg"
               imageAlt="Ofri Bass, Chinese Medicine Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
               quote="I believe that the skin is a mirror of our inner world. When we heal from within, beauty follows naturally."
               bio="For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren't right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine — and now, Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support."
             />
 
             <FounderCard
-              name="Wan"
+              name="Waraporn Saengkongsuwan"
               title="Thai Healing Practitioner & Co-Founder"
-              image="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=900&q=80"
-              imageAlt="Wan, Thai Healing Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
+              image="/images/wan.png"
+              imageAlt="Waraporn Saengkongsuwan, Thai Healing Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
               quote="The herbs my grandmother taught me to find in the forest — those same plants now heal our guests. That continuity is sacred to me."
               bio="A visionary Thai businesswoman, deeply connected to her culture and community. As a child, Wan walked through nature with her grandmother, collecting medicinal herbs and learning healing wisdom passed down through generations — planting a lifelong love for Thai herbal medicine and natural healing. Her vision for Lilly Kai is rooted in deep respect for Thai healing traditions and a genuine desire to share them with the world — not as a tourist attraction, but as a living practice of care, reverence, and transformation. Wan brings the heart of Thailand to everything she creates."
               reversed
