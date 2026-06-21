@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #C4A882;
+  --color-primary-dark: #9E7B55;
+  --color-secondary: #7A9E8E;
+  --color-secondary-dark: #4A7A68;
+  --color-accent: #E8D5B7;
+  --color-dark: #2C2420;
+  --color-brand-text: #3D3530;
+  --color-text-light: #7A6E68;
+  --color-brand-white: #FDFAF6;
+  --color-lotus: #E8C4C4;
+
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-jost);
+}
+
+:root {
+  --color-primary: #C4A882;
+  --color-primary-dark: #9E7B55;
+  --color-secondary: #7A9E8E;
+  --color-secondary-dark: #4A7A68;
+  --color-accent: #E8D5B7;
+  --color-dark: #2C2420;
+  --color-text: #3D3530;
+  --color-text-light: #7A6E68;
+  --color-white: #FDFAF6;
+  --color-lotus: #E8C4C4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-text);
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cormorant), 'Cormorant Garamond', serif;
+  line-height: 1.15;
+  color: var(--color-dark);
+}
+
+h1 {
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+h2 {
+  font-size: clamp(32px, 5vw, 54px);
+  font-weight: 400;
+}
+
+h3 {
+  font-size: clamp(22px, 3.5vw, 36px);
+  font-weight: 400;
+}
+
+.section-label {
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.cta-text {
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-primary);
+  color: var(--color-dark);
+  padding: 14px 32px;
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--color-white);
+  padding: 13px 32px;
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255,255,255,0.6);
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--color-white);
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--color-dark);
+  padding: 13px 32px;
+  font-family: var(--font-jost), 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  border: 1px solid var(--color-primary);
+  cursor: pointer;
+}
+
+.btn-outline-dark:hover {
+  background: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.divider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-primary);
+  margin: 20px auto;
+}
+
+.divider-left {
+  margin: 20px 0;
+}
+
+/* Thin border utility */
+.border-accent {
+  border-color: var(--color-accent);
+}
+
+/* Parallax hero */
+.hero-parallax {
+  will-change: transform;
+}
+
+/* Treatment card hover */
+.treatment-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(44, 36, 32, 0.12);
+}
+
+/* Testimonial carousel */
+.testimonial-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.testimonial-dot.active {
+  background: var(--color-primary);
+}
+
+/* WhatsApp pulse */
+@keyframes whatsapp-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+}
+
+.whatsapp-pulse {
+  animation: whatsapp-pulse 2s ease-in-out infinite;
+}
+
+/* Scroll indicator bounce */
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(10px); opacity: 0.5; }
+}
+
+.bounce-slow {
+  animation: bounce-slow 2s ease-in-out infinite;
+}
+
+/* Overlay gradient for hero */
+.hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(44, 36, 32, 0.1) 0%,
+    rgba(44, 36, 32, 0.2) 30%,
+    rgba(44, 36, 32, 0.65) 70%,
+    rgba(44, 36, 32, 0.8) 100%
+  );
+}
+
+/* Philosophy circles */
+.philosophy-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-cormorant), serif;
+  font-size: 18px;
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+/* Input styles */
+input, textarea, select {
+  font-family: var(--font-jost), 'Jost', sans-serif;
+}
+
+/* Tab filter active */
+.tab-active {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+/* Image overlay for cards */
+.card-img-overlay {
+  background: linear-gradient(to top, rgba(44,36,32,0.8) 0%, rgba(44,36,32,0) 50%);
+}
+
+/* Featured badge */
+.badge-featured {
+  background: var(--color-primary);
+  color: var(--color-dark);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+}
