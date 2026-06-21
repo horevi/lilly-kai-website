@@ -1,65 +1,522 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { pageMetadata } from "@/lib/metadata";
+import { featuredTreatments } from "@/lib/treatments";
+import TreatmentCard from "@/components/ui/TreatmentCard";
+import SectionLabel from "@/components/ui/SectionLabel";
+import CTABanner from "@/components/ui/CTABanner";
+import LotusDecoration from "@/components/ui/LotusDecoration";
+import HomeTestimonials from "@/components/sections/HomeTestimonials";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: pageMetadata.home.title,
+  description: pageMetadata.home.description,
+  openGraph: pageMetadata.home.openGraph,
+};
+
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <>
+      {/* ── Section 1: Hero ── */}
+      <section className="relative w-full overflow-hidden" style={{ height: "100svh", minHeight: "600px" }}>
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+          src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1800&q=85"
+          alt="Serene wellness sanctuary with tropical nature and lotus flowers, Koh Phangan Thailand"
+          fill
           priority
+          className="object-cover"
+          sizes="100vw"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+        <div className="hero-overlay absolute inset-0" />
+
+        <div className="absolute inset-0 flex flex-col items-center justify-end text-center pb-20 md:pb-28 px-6">
+          <SectionLabel centered light className="mb-6">
+            Koh Phangan · Thailand
+          </SectionLabel>
+
+          <h1
+            className="font-heading mb-6"
+            style={{
+              fontWeight: 300,
+              color: "#FDFAF6",
+              maxWidth: "800px",
+              textShadow: "0 2px 30px rgba(0,0,0,0.25)",
+              lineHeight: "1.1",
+            }}
+          >
+            Where Ancient Wisdom<br />
+            Meets Modern Wellness
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+          <p
+            className="mb-10 max-w-xl"
+            style={{
+              fontFamily: "'Jost', sans-serif",
+              fontSize: "18px",
+              fontWeight: 300,
+              color: "rgba(253,250,246,0.82)",
+              lineHeight: "1.8",
+            }}
+          >
+            A healing sanctuary rooted in Chinese Medicine and Thai herbal traditions —
+            on the magical island of Koh Phangan.
           </p>
+
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Link href="/book" className="btn-primary">
+              Book a Treatment
+            </Link>
+            <Link href="/about" className="btn-outline">
+              Discover Our Story
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+        {/* Scroll indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+          <div
+            className="section-label bounce-slow"
+            style={{ color: "rgba(253,250,246,0.5)", fontSize: "9px" }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+            Scroll
+          </div>
+          <svg
+            className="bounce-slow"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="rgba(253,250,246,0.5)"
+            strokeWidth="1.5"
+          >
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </div>
+      </section>
+
+      {/* ── Section 2: Quote strip ── */}
+      <section
+        className="py-8 px-6 text-center"
+        style={{ background: "var(--color-dark)" }}
+      >
+        <p
+          className="font-heading italic mx-auto"
+          style={{
+            fontSize: "clamp(18px, 2.5vw, 26px)",
+            color: "var(--color-primary)",
+            fontWeight: 300,
+            maxWidth: "700px",
+            letterSpacing: "0.02em",
+          }}
+        >
+          &ldquo;Healing With Respect. Beauty With Meaning. Wellness With Heart.&rdquo;
+        </p>
+      </section>
+
+      {/* ── Section 3: The Vision ── */}
+      <section
+        className="py-28 px-6"
+        style={{ background: "var(--color-brand-white)" }}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <SectionLabel centered className="mb-5">
+              Our Philosophy
+            </SectionLabel>
+            <h2
+              className="font-heading mx-auto"
+              style={{ fontWeight: 400, maxWidth: "540px", color: "var(--color-dark)" }}
+            >
+              More Than You Expect
+            </h2>
+            <div className="divider" />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                title: "More Than a Clinic",
+                desc: "Professional treatments rooted in Chinese Medicine and Thai healing, delivered with genuine care and expertise that honours the whole person — body, skin, and spirit.",
+                icon: "🏥",
+              },
+              {
+                title: "More Than a Spa",
+                desc: "Every experience is intentional — designed to restore balance, honour the body, and nourish the spirit through ancient wisdom and modern understanding.",
+                icon: "🌿",
+              },
+              {
+                title: "More Than a Retreat",
+                desc: "Guests leave lighter, healthier, and deeply reconnected to themselves and to nature — carrying the gifts of healing long after they return home.",
+                icon: "✨",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="p-10 text-center"
+                style={{ border: "1px solid var(--color-accent)" }}
+              >
+                <div className="text-4xl mb-6">{item.icon}</div>
+                <h3
+                  className="font-heading mb-4"
+                  style={{ fontSize: "26px", fontWeight: 400, color: "var(--color-dark)" }}
+                >
+                  {item.title}
+                </h3>
+                <p
+                  style={{
+                    fontFamily: "'Jost', sans-serif",
+                    fontSize: "15px",
+                    color: "var(--color-text-light)",
+                    lineHeight: "1.8",
+                  }}
+                >
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Section 4: Featured Treatments ── */}
+      <section
+        className="py-28 px-6"
+        style={{ background: "#F5EFE6" }}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <SectionLabel centered className="mb-5">
+              Signature Treatments
+            </SectionLabel>
+            <h2
+              className="font-heading"
+              style={{ fontWeight: 400, color: "var(--color-dark)" }}
+            >
+              Our Most Loved Offerings
+            </h2>
+            <div className="divider" />
+            <p
+              className="mt-4 mx-auto"
+              style={{
+                fontFamily: "'Jost', sans-serif",
+                fontSize: "16px",
+                color: "var(--color-text-light)",
+                maxWidth: "480px",
+                lineHeight: "1.75",
+              }}
+            >
+              Each treatment is a carefully designed journey — not simply a service,
+              but a wholistic experience for body, skin, and spirit.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {featuredTreatments.map((treatment) => (
+              <TreatmentCard key={treatment.id} treatment={treatment} />
+            ))}
+          </div>
+
+          <div className="text-center mt-14">
+            <Link href="/treatments" className="btn-outline-dark">
+              View All Treatments
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Section 5: The Founders ── */}
+      <section
+        className="py-28 px-6"
+        style={{ background: "var(--color-brand-white)" }}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            {/* Image */}
+            <div className="relative" style={{ height: "560px" }}>
+              <Image
+                src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80"
+                alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                loading="lazy"
+              />
+              <div
+                className="absolute -bottom-6 -right-6 p-8 hidden lg:block"
+                style={{
+                  background: "var(--color-primary)",
+                  maxWidth: "260px",
+                }}
+              >
+                <p
+                  className="font-heading italic"
+                  style={{ fontSize: "18px", color: "var(--color-dark)", lineHeight: "1.5" }}
+                >
+                  &ldquo;Two women. Two traditions. One dream.&rdquo;
+                </p>
+              </div>
+            </div>
+
+            {/* Text */}
+            <div>
+              <SectionLabel className="mb-6">Our Founders</SectionLabel>
+              <h2
+                className="font-heading mb-6"
+                style={{ fontWeight: 400, color: "var(--color-dark)", lineHeight: "1.2" }}
+              >
+                A Shared Vision
+              </h2>
+              <div className="divider-left" />
+              <p
+                className="mt-6 mb-6"
+                style={{
+                  fontFamily: "'Jost', sans-serif",
+                  fontSize: "16px",
+                  color: "var(--color-text)",
+                  lineHeight: "1.85",
+                }}
+              >
+                Lilly Kai was born from the meeting of two women, two traditions, and one
+                shared dream — to create a healing sanctuary where Chinese Medicine and Thai
+                herbal wisdom could live together in harmony, on the magical island of Koh Phangan.
+              </p>
+              <p
+                className="mb-8"
+                style={{
+                  fontFamily: "'Jost', sans-serif",
+                  fontSize: "16px",
+                  color: "var(--color-text-light)",
+                  lineHeight: "1.85",
+                }}
+              >
+                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Ofri Bass</strong> — Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of clinical experience.{" "}
+                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Wan</strong> — a visionary Thai healer whose knowledge of traditional Thai herbal medicine was passed down through generations.
+              </p>
+              <Link href="/about" className="btn-outline-dark">
+                Meet Our Founders →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Section 6: Philosophy ── */}
+      <section
+        className="py-28 px-6 relative overflow-hidden"
+        style={{ background: "var(--color-dark)" }}
+      >
+        <div className="absolute inset-0 opacity-5 flex items-center justify-center pointer-events-none">
+          <LotusDecoration size={600} color="var(--color-primary)" />
+        </div>
+        <div className="max-w-6xl mx-auto relative z-10">
+          <div className="text-center mb-16">
+            <SectionLabel centered light className="mb-5">
+              Our Healing Philosophy
+            </SectionLabel>
+            <h2
+              className="font-heading mx-auto"
+              style={{ fontWeight: 300, color: "#FDFAF6", maxWidth: "600px" }}
+            >
+              Chinese Medicine &amp; Thai Herbal Wisdom
+            </h2>
+            <div
+              className="mx-auto mt-4"
+              style={{ width: "60px", height: "1px", background: "var(--color-primary)" }}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+            <div
+              className="p-10"
+              style={{ border: "1px solid rgba(232,213,183,0.15)" }}
+            >
+              <h3
+                className="font-heading mb-5"
+                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-primary)" }}
+              >
+                Chinese Medicine Philosophy
+              </h3>
+              <p
+                style={{
+                  fontFamily: "'Jost', sans-serif",
+                  fontSize: "15px",
+                  color: "rgba(253,250,246,0.65)",
+                  lineHeight: "1.85",
+                }}
+              >
+                Health is balance. When energy flows freely through the meridians, the body
+                heals naturally. Chinese Medicine treats the root cause — not just the symptoms
+                — understanding that every physical manifestation reflects an inner imbalance
+                seeking resolution. Through acupuncture, herbal medicine, and lifestyle wisdom,
+                we support the body&apos;s own intelligence to restore harmony.
+              </p>
+            </div>
+
+            <div
+              className="p-10"
+              style={{ border: "1px solid rgba(232,213,183,0.15)" }}
+            >
+              <h3
+                className="font-heading mb-5"
+                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-secondary)" }}
+              >
+                Thai &amp; Chinese Herbal Medicine
+              </h3>
+              <p
+                style={{
+                  fontFamily: "'Jost', sans-serif",
+                  fontSize: "15px",
+                  color: "rgba(253,250,246,0.65)",
+                  lineHeight: "1.85",
+                }}
+              >
+                Two ancient traditions. One shared philosophy — plants as medicine, nature as
+                healer. Thai herbal medicine has been practiced for over 2,000 years, with wisdom
+                passed from healer to student through the generations. Combined with Chinese herbal
+                protocols, our herbal offerings address the whole body — from skin to hormones to
+                the nervous system.
+              </p>
+            </div>
+          </div>
+
+          {/* Philosophy Trinity */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-0">
+            <div className="philosophy-circle" style={{ color: "var(--color-primary)", borderColor: "rgba(196,168,130,0.4)" }}>
+              Balance
+            </div>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(196,168,130,0.3)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-lotus)", borderColor: "rgba(232,196,196,0.4)" }}>
+              Healing
+            </div>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(196,168,130,0.3)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-secondary)", borderColor: "rgba(122,158,142,0.4)" }}>
+              Beauty
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* ── Section 7: Koh Phangan ── */}
+      <section className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden">
+        <div className="relative" style={{ minHeight: "500px" }}>
+          <Image
+            src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=1000&q=80"
+            alt="Koh Phangan tropical jungle and beach, Thailand — home of Lilly Kai Wellness Center"
+            fill
+            className="object-cover"
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            loading="lazy"
+          />
+        </div>
+        <div
+          className="flex flex-col justify-center p-12 lg:p-20"
+          style={{ background: "var(--color-brand-white)" }}
+        >
+          <SectionLabel className="mb-6">The Setting</SectionLabel>
+          <h2
+            className="font-heading mb-6"
+            style={{ fontWeight: 400, color: "var(--color-dark)", lineHeight: "1.2" }}
+          >
+            Koh Phangan —<br />
+            Island of Healing
+          </h2>
+          <div className="divider-left" />
+          <p
+            className="mt-6 mb-10"
+            style={{
+              fontFamily: "'Jost', sans-serif",
+              fontSize: "16px",
+              color: "var(--color-text)",
+              lineHeight: "1.85",
+            }}
+          >
+            Known for its ancient temples, waterfall jungles, and a growing community of healers
+            and seekers from around the world, Koh Phangan is more than a beautiful island — it is
+            a place of genuine transformation. The energy here is palpable. It is here that Lilly Kai
+            found its home.
+          </p>
+          <div className="grid grid-cols-3 gap-4">
+            {[
+              { icon: "🌿", label: "Nature" },
+              { icon: "🌍", label: "Community" },
+              { icon: "✨", label: "Spirit" },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="py-6 px-4 text-center"
+                style={{ border: "1px solid var(--color-accent)" }}
+              >
+                <div className="text-3xl mb-2">{item.icon}</div>
+                <p className="section-label" style={{ fontSize: "10px" }}>
+                  {item.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Section 8: Testimonials ── */}
+      <HomeTestimonials />
+
+      {/* ── Section 9: Instagram ── */}
+      <section className="py-28 px-6" style={{ background: "#F5EFE6" }}>
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <SectionLabel centered className="mb-5">
+              Follow Our Journey
+            </SectionLabel>
+            <h3
+              className="font-heading"
+              style={{ fontWeight: 400, color: "var(--color-dark)", fontSize: "36px" }}
+            >
+              @lillykaiphangan
+            </h3>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mb-10">
+            {[
+              "https://images.unsplash.com/photo-1552693673-1bf958298935?w=500&q=80",
+              "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&q=80",
+              "https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=500&q=80",
+              "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=500&q=80",
+              "https://images.unsplash.com/photo-1611695434398-4f4b330623e6?w=500&q=80",
+              "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80",
+            ].map((src, i) => (
+              <div
+                key={i}
+                className="relative overflow-hidden group cursor-pointer"
+                style={{ aspectRatio: "1/1" }}
+              >
+                <Image
+                  src={src}
+                  alt={`Lilly Kai Wellness Center Koh Phangan — healing and wellness ${i + 1}`}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 768px) 50vw, 33vw"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300" />
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <a
+              href="https://instagram.com/lillykaiphangan"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline-dark"
+            >
+              Follow on Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Section 10: CTA ── */}
+      <CTABanner />
+    </>
   );
 }
