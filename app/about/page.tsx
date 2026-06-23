@@ -197,7 +197,7 @@ export default function AboutPage() {
       <section className="py-28 px-6" style={{ background: "var(--color-brand-white)" }}>
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative" style={{ height: "520px" }}>
+            <div className="relative overflow-hidden" style={{ height: "520px", borderRadius: "20px" }}>
               <Image
                 src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=900&q=80"
                 alt="Thai medicinal herbs and botanicals used in traditional healing at Lilly Kai Wellness Center Koh Phangan"

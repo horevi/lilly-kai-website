@@ -286,19 +286,22 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             {/* Image */}
             <div className="relative" style={{ height: "560px" }}>
-              <Image
-                src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80"
-                alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                loading="lazy"
-              />
+              <div className="absolute inset-0 overflow-hidden" style={{ borderRadius: "20px" }}>
+                <Image
+                  src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80"
+                  alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  loading="lazy"
+                />
+              </div>
               <div
                 className="absolute -bottom-6 -right-6 p-8 hidden lg:block"
                 style={{
                   background: "var(--color-primary)",
                   maxWidth: "260px",
+                  borderRadius: "20px",
                 }}
               >
                 <p
