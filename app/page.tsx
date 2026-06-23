@@ -177,7 +177,7 @@ export default function HomePage() {
               className="font-heading"
               style={{ fontWeight: 400, color: "var(--color-dark)" }}
             >
-              Our Most Loved Offerings
+              The Art of Rejuvenation
             </h2>
             <div className="divider" />
             <p
