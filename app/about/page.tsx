@@ -66,14 +66,107 @@ export default function AboutPage() {
           </div>
 
           <div className="flex flex-col gap-12">
-            <FounderCard
-              name="Ofri Bass"
-              title="Chinese Medicine Practitioner & Co-Founder"
-              image="/images/ofri.jpg"
-              imageAlt="Ofri Bass, Chinese Medicine Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
-              quote="I believe that the skin is a mirror of our inner world. When we heal from within, beauty follows naturally."
-              bio="For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren't right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine, and now Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support."
-            />
+            {/* Ofri Bass — reference-style feature card */}
+            <div
+              className="relative overflow-hidden"
+              style={{
+                borderRadius: "24px",
+                backgroundImage: "url('/backgrounds/integrative_skincare_shape.png')",
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                minHeight: "560px",
+              }}
+            >
+
+              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2">
+                {/* Left: Chinese characters + portrait */}
+                <div className="relative hidden lg:block">
+                  {/* Decorative Chinese calligraphy — large, from top, overflowing */}
+                  <div
+                    className="absolute pointer-events-none select-none"
+                    style={{
+                      left: "10px",
+                      top: "20px",
+                      writingMode: "vertical-rl",
+                      textOrientation: "mixed",
+                      fontSize: "clamp(110px, 12vw, 160px)",
+                      fontWeight: 300,
+                      color: "rgba(110, 95, 72, 0.28)",
+                      fontFamily: "'STSong', 'Songti SC', 'SimSun', serif",
+                      lineHeight: 1,
+                      letterSpacing: "0.04em",
+                      zIndex: 0,
+                    }}
+                  >
+                    央富利
+                  </div>
+
+                  {/* Portrait — fills full column height aligned with text padding */}
+                  <div
+                    className="absolute"
+                    style={{
+                      top: "48px",
+                      bottom: "48px",
+                      left: "96px",
+                      right: "32px",
+                      borderRadius: "20px",
+                      overflow: "hidden",
+                      zIndex: 1,
+                    }}
+                  >
+                    <Image
+                      src="/images/ofri.jpg"
+                      alt="Ofri Bass, Chinese Medicine Practitioner and co-founder of Lilly Kai"
+                      fill
+                      className="object-cover"
+                      sizes="calc(50vw - 128px)"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+
+                {/* Right: text */}
+                <div className="flex flex-col justify-center p-10 lg:p-14">
+                  <h2
+                    className="font-heading italic mb-8"
+                    style={{
+                      fontSize: "clamp(28px, 3.5vw, 48px)",
+                      fontWeight: 300,
+                      color: "var(--color-dark)",
+                      lineHeight: "1.2",
+                      textAlign: "right",
+                    }}
+                  >
+                    Integrative Skincare<br />by Ofri Bass
+                  </h2>
+
+                  <p
+                    className="font-heading italic mb-6"
+                    style={{
+                      fontSize: "17px",
+                      fontWeight: 400,
+                      color: "var(--color-primary-dark)",
+                      lineHeight: "1.65",
+                      borderLeft: "2px solid var(--color-primary)",
+                      paddingLeft: "16px",
+                    }}
+                  >
+                    &ldquo;I believe that the skin is a mirror of our inner world. When we heal from within, beauty follows naturally.&rdquo;
+                  </p>
+
+                  <p
+                    style={{
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "15px",
+                      color: "var(--color-text)",
+                      lineHeight: "1.85",
+                    }}
+                  >
+                    For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren&apos;t right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine, and now Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support.
+                  </p>
+                </div>
+              </div>
+            </div>
 
             <FounderCard
               name="Waraporn Saengkongsuwan"
