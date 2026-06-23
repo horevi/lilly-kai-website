@@ -222,26 +222,6 @@ export default function AboutPage() {
 
                 {/* Right: Thai-inspired characters + portrait */}
                 <div className="relative hidden lg:block">
-                  {/* Decorative calligraphy */}
-                  <div
-                    className="absolute pointer-events-none select-none"
-                    style={{
-                      right: "10px",
-                      top: "20px",
-                      writingMode: "vertical-rl",
-                      textOrientation: "mixed",
-                      fontSize: "clamp(110px, 12vw, 160px)",
-                      fontWeight: 300,
-                      color: "rgba(110, 95, 72, 0.28)",
-                      fontFamily: "'STSong', 'Songti SC', 'SimSun', serif",
-                      lineHeight: 1,
-                      letterSpacing: "0.04em",
-                      zIndex: 0,
-                    }}
-                  >
-                    万草药
-                  </div>
-
                   {/* Portrait — fills full column height */}
                   <div
                     className="absolute"
@@ -249,7 +229,7 @@ export default function AboutPage() {
                       top: "48px",
                       bottom: "48px",
                       left: "32px",
-                      right: "96px",
+                      right: "32px",
                       borderRadius: "20px",
                       overflow: "hidden",
                       zIndex: 1,
