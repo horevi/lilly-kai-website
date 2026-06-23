@@ -236,7 +236,7 @@ export default function CirclesPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-outline-dark"
-                    style={{ flex: 1, textAlign: "center" }}
+                    style={{ flex: 1, textAlign: "center", justifyContent: "center" }}
                   >
                     WhatsApp
                   </a>
@@ -336,7 +336,7 @@ export default function CirclesPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-outline-dark"
-                    style={{ flex: 1, textAlign: "center" }}
+                    style={{ flex: 1, textAlign: "center", justifyContent: "center" }}
                   >
                     WhatsApp
                   </a>
