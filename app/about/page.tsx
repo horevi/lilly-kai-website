@@ -6,7 +6,6 @@ import PageHero from "@/components/ui/PageHero";
 import SectionLabel from "@/components/ui/SectionLabel";
 import CTABanner from "@/components/ui/CTABanner";
 import WingsDecoration from "@/components/ui/WingsDecoration";
-import FounderCard from "@/components/ui/FounderCard";
 
 export const metadata: Metadata = {
   title: pageMetadata.about.title,
@@ -168,15 +167,107 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <FounderCard
-              name="Waraporn Saengkongsuwan"
-              title="Thai Healing Practitioner & Co-Founder"
-              image="/images/wan.png"
-              imageAlt="Waraporn Saengkongsuwan, Thai Healing Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
-              quote="The herbs my grandmother taught me to find in the forest. Those same plants now heal our guests. That continuity is sacred to me."
-              bio="A visionary Thai businesswoman, deeply connected to her culture and community. As a child, Wan walked through nature with her grandmother, collecting medicinal herbs and learning healing wisdom passed down through generations, planting a lifelong love for Thai herbal medicine and natural healing. Her vision for Lilly Kai is rooted in deep respect for Thai healing traditions and a genuine desire to share them with the world, not as a tourist attraction, but as a living practice of care, reverence, and transformation. Wan brings the heart of Thailand to everything she creates."
-              reversed
-            />
+            {/* Waraporn Wan — mirrored reference-style card */}
+            <div
+              className="relative overflow-hidden"
+              style={{
+                borderRadius: "24px",
+                backgroundImage: "url('/backgrounds/integrative_skincare_shape.png')",
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                minHeight: "560px",
+              }}
+            >
+              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2">
+
+                {/* Left: text */}
+                <div className="flex flex-col justify-center p-10 lg:p-14">
+                  <h2
+                    className="font-heading italic mb-8"
+                    style={{
+                      fontSize: "clamp(28px, 3.5vw, 48px)",
+                      fontWeight: 300,
+                      color: "var(--color-dark)",
+                      lineHeight: "1.2",
+                    }}
+                  >
+                    Thai Herbal Healing<br />by Waraporn S.
+                  </h2>
+
+                  <p
+                    className="font-heading italic mb-6"
+                    style={{
+                      fontSize: "17px",
+                      fontWeight: 400,
+                      color: "var(--color-primary-dark)",
+                      lineHeight: "1.65",
+                      borderLeft: "2px solid var(--color-primary)",
+                      paddingLeft: "16px",
+                    }}
+                  >
+                    &ldquo;The herbs my grandmother taught me to find in the forest. Those same plants now heal our guests. That continuity is sacred to me.&rdquo;
+                  </p>
+
+                  <p
+                    style={{
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "15px",
+                      color: "var(--color-text)",
+                      lineHeight: "1.85",
+                    }}
+                  >
+                    A visionary Thai businesswoman, deeply connected to her culture and community. As a child, Wan walked through nature with her grandmother, collecting medicinal herbs and learning healing wisdom passed down through generations, planting a lifelong love for Thai herbal medicine and natural healing. Her vision for Lilly Kai is rooted in deep respect for Thai healing traditions and a genuine desire to share them with the world, not as a tourist attraction, but as a living practice of care, reverence, and transformation. Wan brings the heart of Thailand to everything she creates.
+                  </p>
+                </div>
+
+                {/* Right: Thai-inspired characters + portrait */}
+                <div className="relative hidden lg:block">
+                  {/* Decorative calligraphy */}
+                  <div
+                    className="absolute pointer-events-none select-none"
+                    style={{
+                      right: "10px",
+                      top: "20px",
+                      writingMode: "vertical-rl",
+                      textOrientation: "mixed",
+                      fontSize: "clamp(110px, 12vw, 160px)",
+                      fontWeight: 300,
+                      color: "rgba(110, 95, 72, 0.28)",
+                      fontFamily: "'STSong', 'Songti SC', 'SimSun', serif",
+                      lineHeight: 1,
+                      letterSpacing: "0.04em",
+                      zIndex: 0,
+                    }}
+                  >
+                    万草药
+                  </div>
+
+                  {/* Portrait — fills full column height */}
+                  <div
+                    className="absolute"
+                    style={{
+                      top: "48px",
+                      bottom: "48px",
+                      left: "32px",
+                      right: "96px",
+                      borderRadius: "20px",
+                      overflow: "hidden",
+                      zIndex: 1,
+                    }}
+                  >
+                    <Image
+                      src="/images/wan.png"
+                      alt="Waraporn Saengkongsuwan, Thai Healing Practitioner and co-founder of Lilly Kai"
+                      fill
+                      className="object-cover"
+                      sizes="calc(50vw - 128px)"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+
+              </div>
+            </div>
           </div>
 
           <div
