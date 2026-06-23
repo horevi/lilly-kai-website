@@ -57,7 +57,7 @@ export const treatments: Treatment[] = [
     category: "skin",
     name: "Anti-Aging Treatment",
     description:
-      "A multi-modality approach to graceful aging — combining acupuncture, herbal medicine, and specialized techniques to support natural vitality and radiance.",
+      "A multi-modality approach to graceful aging, combining acupuncture, herbal medicine, and specialized techniques to support natural vitality and radiance.",
     price: "3,500 THB",
     duration: "90 min",
     image:
@@ -68,7 +68,7 @@ export const treatments: Treatment[] = [
     category: "skin",
     name: "Pigmentation Treatment",
     description:
-      "A targeted, natural approach to pigmentation concerns — working with the body's own healing intelligence rather than against it.",
+      "A targeted, natural approach to pigmentation concerns, working with the body's own healing intelligence rather than against it.",
     price: "3,500 THB",
     duration: "90 min",
     image:
@@ -90,7 +90,7 @@ export const treatments: Treatment[] = [
     category: "skin",
     name: "Acne Treatment",
     description:
-      "A root-cause approach to acne — addressing internal imbalances that manifest on the skin, through acupuncture, herbal medicine, and skincare.",
+      "A root-cause approach to acne, addressing internal imbalances that manifest on the skin, through acupuncture, herbal medicine, and skincare.",
     price: "3,500 THB",
     duration: "90 min",
     image:
@@ -101,9 +101,9 @@ export const treatments: Treatment[] = [
     category: "skin",
     name: "Signature 3-Hour Experience",
     description:
-      "Our most comprehensive offering — a three-hour immersive treatment combining face, body, and spirit work. The ultimate healing journey.",
+      "Our most comprehensive offering: a three-hour immersive treatment combining face, body, and spirit work. The ultimate healing journey.",
     longDescription:
-      "This is the pinnacle of what we do at Lilly Kai. Three hours of uninterrupted healing — beginning with a full Chinese Medicine consultation, flowing through cosmetic acupuncture and body treatment, and completing with a Thai herbal ritual. You will emerge transformed.",
+      "This is the pinnacle of what we do at Lilly Kai. Three hours of uninterrupted healing, beginning with a full Chinese Medicine consultation, flowing through cosmetic acupuncture and body treatment, and completing with a Thai herbal ritual. You will emerge transformed.",
     price: "6,000 THB",
     duration: "180 min",
     featured: true,
@@ -121,7 +121,7 @@ export const treatments: Treatment[] = [
     category: "skin",
     name: "Herbal Soaking Bath Treatment",
     description:
-      "An immersive ritual bath infused with carefully selected Thai and Chinese herbs — designed to relax the nervous system, support circulation, and deeply nourish the skin.",
+      "An immersive ritual bath infused with carefully selected Thai and Chinese herbs, designed to relax the nervous system, support circulation, and deeply nourish the skin.",
     price: "3,500 THB",
     duration: "60 min",
     image:
@@ -139,7 +139,7 @@ export const treatments: Treatment[] = [
     category: "tcm",
     name: "Full Body Acupuncture",
     description:
-      "A complete acupuncture session addressing the whole body's energy system — balancing meridians, relieving tension, and restoring the natural flow of qi.",
+      "A complete acupuncture session addressing the whole body's energy system, balancing meridians, relieving tension, and restoring the natural flow of qi.",
     price: "Contact for pricing",
     duration: "60–90 min",
     image:
@@ -172,7 +172,7 @@ export const treatments: Treatment[] = [
     category: "tcm",
     name: "Women's Health",
     description:
-      "Specialized Chinese Medicine care for women's health — addressing menstrual irregularities, fertility support, perimenopause, and reproductive wellness.",
+      "Specialized Chinese Medicine care for women's health, addressing menstrual irregularities, fertility support, perimenopause, and reproductive wellness.",
     price: "Contact for pricing",
     duration: "60–90 min",
     image:
@@ -184,9 +184,9 @@ export const treatments: Treatment[] = [
     category: "wellness",
     name: "Thai Herbal Healing Bath",
     description:
-      "A deeply immersive soak in warm water infused with traditional Thai healing herbs and flowers — a ceremony of purification, relaxation, and renewal.",
+      "A deeply immersive soak in warm water infused with traditional Thai healing herbs and flowers, a ceremony of purification, relaxation, and renewal.",
     longDescription:
-      "Drawing on centuries of Thai herbal wisdom, this sacred bath ritual uses hand-selected medicinal plants to create a healing immersion unlike any other. The warm, herb-infused water opens pores, relaxes muscles, and allows the healing properties of the plants to be absorbed deeply. This is not simply a bath — it is a ceremony.",
+      "Drawing on centuries of Thai herbal wisdom, this sacred bath ritual uses hand-selected medicinal plants to create a healing immersion unlike any other. The warm, herb-infused water opens pores, relaxes muscles, and allows the healing properties of the plants to be absorbed deeply. This is not simply a bath; it is a ceremony.",
     price: "3,500 THB",
     duration: "60 min",
     featured: true,
@@ -204,7 +204,7 @@ export const treatments: Treatment[] = [
     category: "wellness",
     name: "Thai & Chinese Herbal Consultation",
     description:
-      "A personalized consultation with our herbal medicine practitioners — crafting a custom herbal protocol tailored to your unique constitution and wellness goals.",
+      "A personalized consultation with our herbal medicine practitioners, crafting a custom herbal protocol tailored to your unique constitution and wellness goals.",
     price: "Contact for pricing",
     duration: "45–60 min",
     image:
@@ -226,7 +226,7 @@ export const treatments: Treatment[] = [
     category: "wellness",
     name: "Women's Beauty Circles",
     description:
-      "Sacred gatherings for women — weaving together ceremony, healing wisdom, beauty rituals, and sisterhood in an intimate, supportive container.",
+      "Sacred gatherings for women, weaving together ceremony, healing wisdom, beauty rituals, and sisterhood in an intimate, supportive container.",
     price: "Contact for pricing",
     duration: "2–3 hours",
     image:

@@ -110,8 +110,14 @@ export default function HomePage() {
               className="font-heading mx-auto"
               style={{ fontWeight: 400, maxWidth: "540px", color: "var(--color-dark)" }}
             >
-              More Than You Expect
+              Come as you are
             </h2>
+            <p
+              className="mx-auto mt-4"
+              style={{ fontFamily: "'Jost', sans-serif", fontSize: "18px", color: "var(--color-text-light)", lineHeight: "1.7" }}
+            >
+              Heal, rejuvenate and transform from within
+            </p>
             <div className="divider" />
           </div>
 
@@ -119,15 +125,15 @@ export default function HomePage() {
             {[
               {
                 title: "More Than a Clinic",
-                desc: "Professional treatments rooted in Chinese Medicine and Thai healing, delivered with genuine care and expertise that honours the whole person — body, skin, and spirit.",
+                desc: "Professional treatments rooted in Chinese Medicine and Thai healing, delivered with genuine care and expertise that honours the whole person: body, skin, and spirit.",
               },
               {
                 title: "More Than a Spa",
-                desc: "Every experience is intentional — designed to restore balance, honour the body, and nourish the spirit through ancient wisdom and modern understanding.",
+                desc: "Every experience is intentional, designed to restore balance, honour the body, and nourish the spirit through ancient wisdom and modern understanding.",
               },
               {
                 title: "More Than a Retreat",
-                desc: "Guests leave lighter, healthier, and deeply reconnected to themselves and to nature — carrying the gifts of healing long after they return home.",
+                desc: "Guests leave lighter, healthier, and deeply reconnected to themselves and to nature, carrying the gifts of healing long after they return home.",
               },
             ].map((item) => (
               <div
@@ -184,7 +190,7 @@ export default function HomePage() {
                 lineHeight: "1.75",
               }}
             >
-              Each treatment is a carefully designed journey — not simply a service,
+              Each treatment is a carefully designed journey, not simply a service,
               but a wholistic experience for body, skin, and spirit.
             </p>
           </div>
@@ -256,7 +262,7 @@ export default function HomePage() {
                 }}
               >
                 Lilly Kai was born from the meeting of two women, two traditions, and one
-                shared dream — to create a healing sanctuary where Chinese Medicine and Thai
+                shared dream: to create a healing sanctuary where Chinese Medicine and Thai
                 herbal wisdom could live together in harmony, on the magical island of Koh Phangan.
               </p>
               <p
@@ -268,8 +274,8 @@ export default function HomePage() {
                   lineHeight: "1.85",
                 }}
               >
-                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Ofri Bass</strong> — Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of clinical experience.{" "}
-                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Wan</strong> — a visionary Thai healer whose knowledge of traditional Thai herbal medicine was passed down through generations.
+                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Ofri Bass</strong>, a Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of clinical experience.{" "}
+                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Wan</strong>, a visionary Thai healer whose knowledge of traditional Thai herbal medicine was passed down through generations.
               </p>
               <Link href="/about" className="btn-outline-dark">
                 Meet Our Founders →
@@ -324,8 +330,8 @@ export default function HomePage() {
                 }}
               >
                 Health is balance. When energy flows freely through the meridians, the body
-                heals naturally. Chinese Medicine treats the root cause — not just the symptoms
-                — understanding that every physical manifestation reflects an inner imbalance
+                heals naturally. Chinese Medicine treats the root cause, not just the symptoms,
+                understanding that every physical manifestation reflects an inner imbalance
                 seeking resolution. Through acupuncture, herbal medicine, and lifestyle wisdom,
                 we support the body&apos;s own intelligence to restore harmony.
               </p>
@@ -349,10 +355,10 @@ export default function HomePage() {
                   lineHeight: "1.85",
                 }}
               >
-                Two ancient traditions. One shared philosophy — plants as medicine, nature as
+                Two ancient traditions. One shared philosophy: plants as medicine, nature as
                 healer. Thai herbal medicine has been practiced for over 2,000 years, with wisdom
                 passed from healer to student through the generations. Combined with Chinese herbal
-                protocols, our herbal offerings address the whole body — from skin to hormones to
+                protocols, our herbal offerings address the whole body, from skin to hormones to
                 the nervous system.
               </p>
             </div>
@@ -396,7 +402,7 @@ export default function HomePage() {
             className="font-heading mb-6"
             style={{ fontWeight: 400, color: "var(--color-dark)", lineHeight: "1.2" }}
           >
-            Koh Phangan —<br />
+            Koh Phangan<br />
             Island of Healing
           </h2>
           <div className="divider-left" />
@@ -410,7 +416,7 @@ export default function HomePage() {
             }}
           >
             Known for its ancient temples, waterfall jungles, and a growing community of healers
-            and seekers from around the world, Koh Phangan is more than a beautiful island — it is
+            and seekers from around the world, Koh Phangan is more than a beautiful island. It is
             a place of genuine transformation. The energy here is palpable. It is here that Lilly Kai
             found its home.
           </p>

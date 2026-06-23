@@ -145,7 +145,7 @@ export default function TreatmentsFilter() {
                 Drawing on centuries of Thai herbal wisdom, this sacred bath ritual uses hand-selected
                 medicinal plants to create a healing immersion unlike any other. The warm, herb-infused
                 water opens pores, relaxes muscles, and allows the healing properties of the plants to
-                be absorbed deeply. This is not simply a bath — it is a ceremony.
+                be absorbed deeply. This is not simply a bath; it is a ceremony.
               </p>
               <div className="grid grid-cols-2 gap-4 mb-8">
                 {[
@@ -185,15 +185,15 @@ export default function TreatmentsFilter() {
           {[
             {
               q: "What is the best cosmetic acupuncture treatment in Koh Phangan?",
-              a: "Lilly Kai offers the most comprehensive cosmetic acupuncture on Koh Phangan, performed by Ofri Bass — a specialist with over 15 years of experience. Our signature Cosmetic Acupuncture treatment naturally stimulates collagen, tones facial muscles, and restores inner radiance — from 2,500 THB.",
+              a: "Lilly Kai offers the most comprehensive cosmetic acupuncture on Koh Phangan, performed by Ofri Bass, a specialist with over 15 years of experience. Our signature Cosmetic Acupuncture treatment naturally stimulates collagen, tones facial muscles, and restores inner radiance, starting from 2,500 THB.",
             },
             {
               q: "How many sessions of cosmetic acupuncture do I need?",
-              a: "For acute concerns or a single occasion, one session delivers noticeable results. For lasting transformation — particularly for anti-aging, pigmentation, or acne — a course of 6–10 sessions is recommended. Our practitioners will advise you personally based on your skin and health goals.",
+              a: "For acute concerns or a single occasion, one session delivers noticeable results. For lasting transformation, particularly for anti-aging, pigmentation, or acne, a course of 6–10 sessions is recommended. Our practitioners will advise you personally based on your skin and health goals.",
             },
             {
               q: "What should I expect during my first treatment?",
-              a: "Your first visit begins with a comprehensive consultation — we want to understand your health history, skin concerns, and wellness goals. Your treatment is then tailored specifically to you. Most guests feel deeply relaxed during and after their session, with a natural glow that builds over subsequent visits.",
+              a: "Your first visit begins with a comprehensive consultation; we want to understand your health history, skin concerns, and wellness goals. Your treatment is then tailored specifically to you. Most guests feel deeply relaxed during and after their session, with a natural glow that builds over subsequent visits.",
             },
             {
               q: "Are the treatments suitable for men?",

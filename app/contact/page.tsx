@@ -200,7 +200,7 @@ export default function ContactPage() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
             {[
-              { title: "By Air", desc: "Fly into Koh Samui Airport (USM) — direct flights from Bangkok, Singapore, and regional hubs. Then take a ferry to Koh Phangan (30 min)." },
+              { title: "By Air", desc: "Fly into Koh Samui Airport (USM), with direct flights from Bangkok, Singapore, and regional hubs. Then take a ferry to Koh Phangan (30 min)." },
               { title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
               { title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
             ].map((item) => (

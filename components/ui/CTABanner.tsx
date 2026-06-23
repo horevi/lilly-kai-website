@@ -13,7 +13,7 @@ interface CTABannerProps {
 
 export default function CTABanner({
   title = "Begin Your Healing Journey",
-  subtitle = "Book a treatment, join a retreat, or simply reach out — we are here for you.",
+  subtitle = "Book a treatment, join a retreat, or simply reach out. We are here for you.",
   primaryLabel = "Book Now",
   primaryHref = "/book",
   secondaryLabel = "WhatsApp Us",

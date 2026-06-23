@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 
 const inclusions = [
   { label: "Chinese Medicine Treatments", desc: "Personalised acupuncture, herbal consultations, and cosmetic acupuncture sessions tailored to your unique needs." },
-  { label: "Thai Herbal Healing Baths", desc: "Daily or weekly ritual baths in warm herb-infused water — one of our most transformative offerings." },
-  { label: "Meditation & Movement", desc: "Morning practices to ground and centre — from gentle yoga to breathwork and meditation." },
+  { label: "Thai Herbal Healing Baths", desc: "Daily or weekly ritual baths in warm herb-infused water, one of our most transformative offerings." },
+  { label: "Meditation & Movement", desc: "Morning practices to ground and centre, from gentle yoga to breathwork and meditation." },
   { label: "Women's Beauty Circles", desc: "Sacred gatherings where healing, beauty, and sisterhood meet in an intimate ceremonial space." },
   { label: "Nature Walks & Herbal Immersion", desc: "Guided walks through Koh Phangan's jungle to connect with healing plants in their natural environment." },
   { label: "Nourishing Plant-Based Meals", desc: "Thoughtfully prepared meals aligned with Chinese Medicine dietary principles and Thai healing traditions." },
@@ -30,7 +30,7 @@ const retreatTypes = [
     duration: "2–3 Days",
     tagline: "A quick reset for body and mind",
     description:
-      "Perfect for those who have limited time but deeply desire renewal. This intimate short retreat packs the most essential healing experiences into two or three days of pure restoration — leaving you lighter, clearer, and reconnected to yourself.",
+      "Perfect for those who have limited time but deeply desire renewal. This intimate short retreat packs the most essential healing experiences into two or three days of pure restoration, leaving you lighter, clearer, and reconnected to yourself.",
     includes: [
       "1 Cosmetic Acupuncture or Full-Body Acupuncture session",
       "1 Thai Herbal Healing Bath",
@@ -47,7 +47,7 @@ const retreatTypes = [
     duration: "5–7 Days",
     tagline: "A transformative immersion",
     description:
-      "Our signature retreat — a comprehensive healing journey that goes deep. Over five to seven days, we work with your body, skin, nervous system, and spirit — layer by layer — through Chinese Medicine, Thai herbal rituals, nourishing food, and sacred beauty practices. Guests leave transformed.",
+      "Our signature retreat is a comprehensive healing journey that goes deep. Over five to seven days, we work with your body, skin, nervous system, and spirit, layer by layer, through Chinese Medicine, Thai herbal rituals, nourishing food, and sacred beauty practices. Guests leave transformed.",
     includes: [
       "3–5 Chinese Medicine / Cosmetic Acupuncture sessions",
       "Daily Thai Herbal Healing Baths",
@@ -68,7 +68,7 @@ const retreatTypes = [
     duration: "Flexible",
     tagline: "Designed entirely around you",
     description:
-      "For those who seek the most personalised healing experience possible — a bespoke retreat crafted around your specific health goals, skin concerns, and spiritual needs. We design every element in conversation with you, from arrival to farewell.",
+      "For those who seek the most personalised healing experience possible: a bespoke retreat crafted around your specific health goals, skin concerns, and spiritual needs. We design every element in conversation with you, from arrival to farewell.",
     includes: [
       "Everything in the Deep Healing Journey, plus:",
       "Private one-on-one sessions with both founders",
@@ -108,7 +108,7 @@ export default function RetreatsPage() {
               lineHeight: "1.65",
             }}
           >
-            Our retreats are not programs. They are journeys — carefully woven experiences that
+            Our retreats are not programs. They are journeys, carefully woven experiences that
             combine the best of Chinese Medicine, Thai healing rituals, herbal wisdom, nourishing
             food, movement, and sacred ritual.
           </p>
@@ -126,7 +126,7 @@ export default function RetreatsPage() {
             </h2>
             <div className="divider" />
             <p className="mt-4 mx-auto" style={{ fontFamily: "'Jost', sans-serif", fontSize: "16px", color: "var(--color-text-light)", maxWidth: "500px", lineHeight: "1.75" }}>
-              Every element of a Lilly Kai retreat is selected with deep care — to nourish, to heal,
+              Every element of a Lilly Kai retreat is selected with deep care, to nourish, to heal,
               and to create a space where genuine transformation can unfold.
             </p>
           </div>
@@ -241,7 +241,7 @@ export default function RetreatsPage() {
             Retreats Are Intimate by Design
           </h2>
           <p className="mb-10" style={{ fontFamily: "'Jost', sans-serif", fontSize: "17px", color: "var(--color-text)", lineHeight: "1.85" }}>
-            We keep our retreats small and intentional — this is not a mass wellness program.
+            We keep our retreats small and intentional. This is not a mass wellness program.
             Each retreat is shaped around the people within it. Inquire to check availability,
             ask your questions, and discover which journey is right for you.
           </p>

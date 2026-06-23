@@ -18,7 +18,7 @@ export default function TreatmentsPage() {
         imageAlt="Cosmetic acupuncture treatment at Lilly Kai Wellness Center, Koh Phangan Thailand"
         label="Healing Treatments"
         title="Our Treatments"
-        subtitle="Each treatment is a journey — designed to restore, renew, and reconnect."
+        subtitle="Each treatment is a journey, designed to restore, renew, and reconnect."
         height="65vh"
       />
 

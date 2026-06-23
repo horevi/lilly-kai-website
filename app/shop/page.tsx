@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const upcomingProducts = [
   {
     name: "Lilly Kai Skincare Collection",
-    desc: "Face oils, herbal serums, and botanical treatments — formulated with Chinese and Thai medicinal plants.",
+    desc: "Face oils, herbal serums, and botanical treatments, formulated with Chinese and Thai medicinal plants.",
   },
   {
     name: "Thai & Chinese Herbal Remedies",
@@ -25,7 +25,7 @@ const upcomingProducts = [
   },
   {
     name: "Wellness Gift Sets",
-    desc: "Curated collections for gifting — combining skincare, herbal remedies, and healing rituals.",
+    desc: "Curated collections for gifting, combining skincare, herbal remedies, and healing rituals.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function ShopPage() {
           lineHeight: "1.85",
         }}
       >
-        Handcrafted herbal skincare, healing products, and wellness essentials —
+        Handcrafted herbal skincare, healing products, and wellness essentials,
         made in Thailand, delivered worldwide.
       </p>
 

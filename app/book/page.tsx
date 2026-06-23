@@ -67,7 +67,7 @@ export default function BookPage() {
               <div>
                 <SectionLabel className="mb-4">Prefer to Book Directly?</SectionLabel>
                 <p className="mb-5" style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "var(--color-text-light)", lineHeight: "1.75" }}>
-                  Our fastest booking option — message us directly on WhatsApp and we&apos;ll arrange
+                  Our fastest booking option. Message us directly on WhatsApp and we&apos;ll arrange
                   everything personally.
                 </p>
                 <a
@@ -112,7 +112,7 @@ export default function BookPage() {
                 <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-text-light)", lineHeight: "1.75" }}>
                   We kindly ask for 24 hours notice for any changes or cancellations.
                   Cancellations with less than 24 hours notice may result in loss of deposit.
-                  We understand that unexpected things happen — please reach out via WhatsApp
+                  We understand that unexpected things happen, please reach out via WhatsApp
                   and we will do our best to accommodate you.
                 </p>
               </div>

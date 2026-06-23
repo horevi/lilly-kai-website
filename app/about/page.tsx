@@ -44,7 +44,7 @@ export default function AboutPage() {
             }}
           >
             Lilly Kai Wellness Center is more than a clinic. More than a spa. More than a retreat.
-            It is a sanctuary created with love, respect, and deep gratitude for Thailand — a bridge
+            It is a sanctuary created with love, respect, and deep gratitude for Thailand, a bridge
             between cultures where ancient wisdom meets modern wellness.
           </p>
           <div
@@ -72,7 +72,7 @@ export default function AboutPage() {
               image="/images/ofri.jpg"
               imageAlt="Ofri Bass, Chinese Medicine Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
               quote="I believe that the skin is a mirror of our inner world. When we heal from within, beauty follows naturally."
-              bio="For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren't right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine — and now, Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support."
+              bio="For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren't right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine, and now Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support."
             />
 
             <FounderCard
@@ -80,8 +80,8 @@ export default function AboutPage() {
               title="Thai Healing Practitioner & Co-Founder"
               image="/images/wan.png"
               imageAlt="Waraporn Saengkongsuwan, Thai Healing Practitioner and co-founder of Lilly Kai Wellness Center Koh Phangan"
-              quote="The herbs my grandmother taught me to find in the forest — those same plants now heal our guests. That continuity is sacred to me."
-              bio="A visionary Thai businesswoman, deeply connected to her culture and community. As a child, Wan walked through nature with her grandmother, collecting medicinal herbs and learning healing wisdom passed down through generations — planting a lifelong love for Thai herbal medicine and natural healing. Her vision for Lilly Kai is rooted in deep respect for Thai healing traditions and a genuine desire to share them with the world — not as a tourist attraction, but as a living practice of care, reverence, and transformation. Wan brings the heart of Thailand to everything she creates."
+              quote="The herbs my grandmother taught me to find in the forest. Those same plants now heal our guests. That continuity is sacred to me."
+              bio="A visionary Thai businesswoman, deeply connected to her culture and community. As a child, Wan walked through nature with her grandmother, collecting medicinal herbs and learning healing wisdom passed down through generations, planting a lifelong love for Thai herbal medicine and natural healing. Her vision for Lilly Kai is rooted in deep respect for Thai healing traditions and a genuine desire to share them with the world, not as a tourist attraction, but as a living practice of care, reverence, and transformation. Wan brings the heart of Thailand to everything she creates."
               reversed
             />
           </div>
@@ -99,7 +99,7 @@ export default function AboutPage() {
                 lineHeight: "1.6",
               }}
             >
-              &ldquo;Two women. Two traditions. One dream — to create a healing sanctuary in Koh Phangan.&rdquo;
+              &ldquo;Two women. Two traditions. One dream: to create a healing sanctuary in Koh Phangan.&rdquo;
             </p>
           </div>
         </div>
@@ -121,7 +121,7 @@ export default function AboutPage() {
               { title: "Network of Clinics", desc: "Multiple professional Chinese Medicine clinics serving thousands of patients across Israel and Asia." },
               { title: "Cosmetic Acupuncture Academy", desc: "Training the next generation of cosmetic acupuncture and Asian herbal medicine practitioners." },
               { title: "Lilly Kai Skincare Brand", desc: "A curated line of skincare products rooted in Chinese and Thai herbal medicine traditions." },
-              { title: "Koh Phangan Wellness Center", desc: "Our most cherished creation — a healing sanctuary where traditions meet and guests transform." },
+              { title: "Koh Phangan Wellness Center", desc: "Our most cherished creation, a healing sanctuary where traditions meet and guests transform." },
             ].map((item) => (
               <div
                 key={item.title}
@@ -170,7 +170,7 @@ export default function AboutPage() {
                 Chinese Medicine
               </h3>
               <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "rgba(253,250,246,0.65)", lineHeight: "1.85" }}>
-                In Chinese Medicine, health is not the absence of disease — it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupuncture, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions — making it a window into the deeper health of the whole being.
+                In Chinese Medicine, health is not the absence of disease; it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupuncture, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions, making it a window into the deeper health of the whole being.
               </p>
             </div>
             <div className="p-10" style={{ border: "1px solid rgba(232,213,183,0.15)", borderRadius: "6px" }}>
@@ -178,7 +178,7 @@ export default function AboutPage() {
                 Thai Herbal Wisdom
               </h3>
               <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "rgba(253,250,246,0.65)", lineHeight: "1.85" }}>
-                Thai traditional medicine is one of the world&apos;s oldest healing systems — deeply intertwined with Buddhist philosophy, Ayurvedic influences, and a profound knowledge of local plants and herbs. At Lilly Kai, Thai healing is not a service — it is a living practice. Our Thai herbal baths, herbal compresses, and botanical rituals honour the intelligence of the plant kingdom and the generations of healers who preserved this wisdom. Every herb we use is carefully selected for its healing properties, sourced responsibly, and prepared with intention.
+                Thai traditional medicine is one of the world&apos;s oldest healing systems, deeply intertwined with Buddhist philosophy, Ayurvedic influences, and a profound knowledge of local plants and herbs. At Lilly Kai, Thai healing is not a service; it is a living practice. Our Thai herbal baths, herbal compresses, and botanical rituals honour the intelligence of the plant kingdom and the generations of healers who preserved this wisdom. Every herb we use is carefully selected for its healing properties, sourced responsibly, and prepared with intention.
               </p>
             </div>
           </div>
@@ -214,7 +214,7 @@ export default function AboutPage() {
               </h2>
               <div className="divider-left" />
               <p className="mt-6 mb-8" style={{ fontFamily: "'Jost', sans-serif", fontSize: "16px", color: "var(--color-text)", lineHeight: "1.85" }}>
-                Lilly Kai exists because of Thailand — because of the herbs that grow in its forests,
+                Lilly Kai exists because of Thailand, because of the herbs that grow in its forests,
                 the wisdom carried by its healers, and the spirit of generosity woven into its culture.
                 We hold this with deep gratitude and reverence. Everything we do is in service of
                 honouring these traditions with integrity, care, and love.
@@ -250,15 +250,15 @@ export default function AboutPage() {
             {[
               {
                 title: "Our Mission",
-                content: "To offer the highest quality of traditional healing in a sanctuary setting — where every guest feels seen, honoured, and deeply cared for. To bridge Eastern healing traditions with the modern world, without losing what makes them sacred.",
+                content: "To offer the highest quality of traditional healing in a sanctuary setting, where every guest feels seen, honoured, and deeply cared for. To bridge Eastern healing traditions with the modern world, without losing what makes them sacred.",
               },
               {
                 title: "Our Promise",
-                content: "We promise to treat every person who walks through our doors as an individual — never with a one-size-fits-all approach. We promise honesty, expertise, and genuine care. We promise to hold the sacred nature of healing with the respect it deserves.",
+                content: "We promise to treat every person who walks through our doors as an individual, never with a one-size-fits-all approach. We promise honesty, expertise, and genuine care. We promise to hold the sacred nature of healing with the respect it deserves.",
               },
               {
                 title: "Our Invitation",
-                content: "Come as you are. Leave as a truer version of yourself. Lilly Kai is an open door — for those seeking healing, beauty, retreat, or simply a moment of stillness in a busy world. You are welcome here.",
+                content: "Come as you are. Leave as a truer version of yourself. Lilly Kai is an open door for those seeking healing, beauty, retreat, or simply a moment of stillness in a busy world. You are welcome here.",
               },
             ].map((item) => (
               <div key={item.title} className="p-8" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
@@ -284,7 +284,7 @@ export default function AboutPage() {
           {[
             {
               q: "What makes Lilly Kai different from other wellness centers on Koh Phangan?",
-              a: "Lilly Kai is the only center on Koh Phangan that combines professional Chinese Medicine — including cosmetic acupuncture — with authentic Thai herbal healing traditions. Our practitioners are highly trained specialists, not generalists. Every treatment is designed with deep intentionality and rooted in genuine healing philosophy.",
+              a: "Lilly Kai is the only center on Koh Phangan that combines professional Chinese Medicine (including cosmetic acupuncture) with authentic Thai herbal healing traditions. Our practitioners are highly trained specialists, not generalists. Every treatment is designed with deep intentionality and rooted in genuine healing philosophy.",
             },
             {
               q: "What is cosmetic acupuncture and how does it work?",
@@ -296,7 +296,7 @@ export default function AboutPage() {
             },
             {
               q: "Do I need to be experienced with alternative medicine to visit Lilly Kai?",
-              a: "Not at all. Many of our guests are experiencing Chinese Medicine or Thai herbal healing for the first time. Our practitioners take the time to explain everything, listen to your needs, and craft an experience that feels completely accessible and deeply nourishing — wherever you are on your wellness journey.",
+              a: "Not at all. Many of our guests are experiencing Chinese Medicine or Thai herbal healing for the first time. Our practitioners take the time to explain everything, listen to your needs, and craft an experience that feels completely accessible and deeply nourishing, wherever you are on your wellness journey.",
             },
           ].map((item, i) => (
             <div key={i} className="mb-8 pb-8" style={{ borderBottom: "1px solid var(--color-accent)" }}>
