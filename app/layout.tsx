@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost, Open_Sans } from "next/font/google";
+import { Cormorant_Garamond, Jost, Open_Sans, Great_Vibes } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/ui/Navigation";
 import Footer from "@/components/ui/Footer";
@@ -25,6 +25,13 @@ const openSans = Open_Sans({
   variable: "--font-opensans",
   subsets: ["latin"],
   weight: ["300", "400", "600", "700"],
+  display: "swap",
+});
+
+const greatVibes = Great_Vibes({
+  variable: "--font-script",
+  subsets: ["latin"],
+  weight: ["400"],
   display: "swap",
 });
 
@@ -60,7 +67,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${cormorant.variable} ${jost.variable} ${openSans.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${jost.variable} ${openSans.variable} ${greatVibes.variable}`}>
       <head>
         <script
           type="application/ld+json"

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import WingsDecoration from "./WingsDecoration";
+import Image from "next/image";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -32,21 +32,30 @@ export default function Footer() {
 
           {/* Brand column */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-3 mb-6">
-              <WingsDecoration size={48} color="var(--color-primary)" />
-              <div>
-                <div
-                  className="font-heading font-light leading-none tracking-widest text-white"
-                  style={{ fontSize: "18px", letterSpacing: "0.18em" }}
-                >
-                  LILLY KAI
-                </div>
-                <div
-                  className="section-label"
-                  style={{ fontSize: "9px", color: "rgba(244,255,234,0.4)", letterSpacing: "0.22em" }}
-                >
-                  WELLNESS CENTER
-                </div>
+            <div className="mb-6">
+              <Image
+                src="/Logo/LK_LOGO_425C.png"
+                alt="Lilly Kai Wellness Center"
+                height={44}
+                width={200}
+                style={{
+                  height: "38px",
+                  width: "auto",
+                  filter: "brightness(0) invert(1)",
+                  opacity: 0.88,
+                }}
+              />
+              <div
+                style={{
+                  fontFamily: "var(--font-script)",
+                  fontSize: "22px",
+                  color: "rgba(172,235,163,0.8)",
+                  lineHeight: 1,
+                  marginTop: "4px",
+                  paddingLeft: "3px",
+                }}
+              >
+                Island
               </div>
             </div>
             <p

@@ -59,7 +59,7 @@ export default function Navigation() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex flex-col items-start leading-none">
             <Image
               src="/Logo/LK_LOGO_425C.png"
               alt="Lilly Kai Wellness Center"
@@ -67,12 +67,25 @@ export default function Navigation() {
               width={200}
               priority
               style={{
-                height: "44px",
+                height: "40px",
                 width: "auto",
                 filter: scrolled ? "none" : "brightness(0) invert(1)",
                 transition: "filter 0.5s ease",
               }}
             />
+            <span
+              style={{
+                fontFamily: "var(--font-script)",
+                fontSize: "15px",
+                color: scrolled ? "var(--color-primary-dark)" : "rgba(255,255,255,0.82)",
+                transition: "color 0.5s ease",
+                lineHeight: 1,
+                marginTop: "2px",
+                paddingLeft: "2px",
+              }}
+            >
+              Island
+            </span>
           </Link>
 
           {/* Desktop Nav */}
@@ -152,14 +165,26 @@ export default function Navigation() {
         }}
       >
         <div className="flex items-center justify-between px-6 h-20">
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex flex-col items-start leading-none">
             <Image
               src="/Logo/LK_LOGO_425C.png"
               alt="Lilly Kai Wellness Center"
               height={40}
               width={180}
-              style={{ height: "38px", width: "auto", filter: "brightness(0) invert(1)" }}
+              style={{ height: "35px", width: "auto", filter: "brightness(0) invert(1)", opacity: 0.9 }}
             />
+            <span
+              style={{
+                fontFamily: "var(--font-script)",
+                fontSize: "15px",
+                color: "rgba(172,235,163,0.8)",
+                lineHeight: 1,
+                marginTop: "2px",
+                paddingLeft: "2px",
+              }}
+            >
+              Island
+            </span>
           </Link>
           <button
             onClick={() => setMenuOpen(false)}
