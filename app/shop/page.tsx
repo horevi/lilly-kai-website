@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import SectionLabel from "@/components/ui/SectionLabel";
-import LotusDecoration from "@/components/ui/LotusDecoration";
 import ShopEmailCapture from "@/components/sections/ShopEmailCapture";
 
 export const metadata: Metadata = {
@@ -37,7 +36,6 @@ export default function ShopPage() {
     >
       {/* Top decoration */}
       <div className="pt-16">
-        <LotusDecoration size={56} color="var(--color-primary)" className="mx-auto mb-8 opacity-60" />
       </div>
 
       <SectionLabel centered className="mb-6">
@@ -113,10 +111,6 @@ export default function ShopPage() {
         <ShopEmailCapture />
       </div>
 
-      {/* Lotus decoration bottom */}
-      <div className="mt-24 opacity-10">
-        <LotusDecoration size={120} color="var(--color-primary)" />
-      </div>
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import LotusDecoration from "./LotusDecoration";
+import WingsDecoration from "./WingsDecoration";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -33,7 +33,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
-              <LotusDecoration size={36} color="var(--color-primary)" />
+              <WingsDecoration size={48} color="var(--color-primary)" />
               <div>
                 <div
                   className="font-heading font-light leading-none tracking-widest text-white"

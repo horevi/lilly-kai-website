@@ -1,5 +1,5 @@
 import Link from "next/link";
-import LotusDecoration from "./LotusDecoration";
+import WingsDecoration from "./WingsDecoration";
 import SectionLabel from "./SectionLabel";
 
 interface CTABannerProps {
@@ -24,17 +24,9 @@ export default function CTABanner({
       className="py-28 px-6 text-center relative overflow-hidden"
       style={{ background: "var(--color-primary-dark)" }}
     >
-      {/* Background lotus decorations */}
-      <div className="absolute left-8 top-1/2 -translate-y-1/2 opacity-10">
-        <LotusDecoration size={160} color="#F4FFEA" />
-      </div>
-      <div className="absolute right-8 top-1/2 -translate-y-1/2 opacity-10">
-        <LotusDecoration size={160} color="#F4FFEA" />
-      </div>
-
       <div className="relative z-10 max-w-2xl mx-auto">
         <div className="flex justify-center mb-6">
-          <LotusDecoration size={44} color="rgba(244,255,234,0.5)" />
+          <WingsDecoration size={92} color="rgba(244,255,234,0.6)" />
         </div>
 
         <SectionLabel centered light className="mb-6">

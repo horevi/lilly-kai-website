@@ -3,7 +3,6 @@
 import { useState } from "react";
 import TestimonialCard from "@/components/ui/TestimonialCard";
 import SectionLabel from "@/components/ui/SectionLabel";
-import LotusDecoration from "@/components/ui/LotusDecoration";
 
 const testimonials = [
   {
@@ -39,11 +38,6 @@ export default function HomeTestimonials() {
     >
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
-          <LotusDecoration
-            size={40}
-            color="var(--color-primary)"
-            className="mx-auto mb-6"
-          />
           <SectionLabel centered className="mb-5">
             What Our Guests Say
           </SectionLabel>
