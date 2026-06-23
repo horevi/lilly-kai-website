@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/about", label: "About" },
   { href: "/treatments", label: "Treatments" },
   { href: "/retreats", label: "Retreats" },
+  { href: "/circles", label: "Circles" },
   { href: "/shop", label: "Shop", badge: "Soon" },
 ];
 

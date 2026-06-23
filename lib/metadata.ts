@@ -120,6 +120,17 @@ export const pageMetadata = {
       images: [{ url: defaultImage, width: 1200, height: 630 }],
     },
   },
+  circles: {
+    title: "Beauty Circles | Lilly Kai Wellness Center",
+    description:
+      "Join our intimate Beauty Circles — group skincare rituals, Chinese Medicine wisdom, herbal teas, meditation and meaningful connection. Every Tuesday and Thursday in Koh Phangan.",
+    openGraph: {
+      title: "Beauty Circles | Lilly Kai Wellness Center",
+      description:
+        "Intimate women's gatherings combining group treatments, skincare rituals, Chinese Medicine and heartfelt conversations. Koh Phangan, Thailand.",
+      images: [{ url: defaultImage, width: 1200, height: 630 }],
+    },
+  },
   contact: {
     title: "Contact & Find Us | Lilly Kai Wellness Center, Koh Phangan",
     description:
