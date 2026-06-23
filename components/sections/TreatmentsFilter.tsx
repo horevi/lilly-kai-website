@@ -149,17 +149,14 @@ export default function TreatmentsFilter() {
               </p>
               <div className="grid grid-cols-2 gap-4 mb-8">
                 {[
-                  { icon: "🧠", label: "Nervous System Relaxation" },
-                  { icon: "💧", label: "Improved Circulation" },
-                  { icon: "✨", label: "Deep Skin Nourishment" },
-                  { icon: "🌸", label: "Inner Balance & Renewal" },
-                ].map((b) => (
-                  <div key={b.label} className="flex items-start gap-3">
-                    <span className="text-xl flex-shrink-0">{b.icon}</span>
-                    <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-text-light)", lineHeight: "1.5" }}>
-                      {b.label}
-                    </p>
-                  </div>
+                  "Nervous System Relaxation",
+                  "Improved Circulation",
+                  "Deep Skin Nourishment",
+                  "Inner Balance & Renewal",
+                ].map((label) => (
+                  <p key={label} style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-text-light)", lineHeight: "1.5" }}>
+                    {label}
+                  </p>
                 ))}
               </div>
               <div className="flex items-center gap-6">

@@ -38,7 +38,6 @@ export default function BookingForm() {
     return (
       <div className="min-h-[500px] flex items-center justify-center px-6 py-20 text-center">
         <div className="max-w-lg">
-          <div className="text-6xl mb-6">🌺</div>
           <h2
             className="font-heading mb-5"
             style={{ fontSize: "42px", fontWeight: 400, color: "var(--color-dark)" }}
@@ -443,7 +442,7 @@ export default function BookingForm() {
             className="btn-primary w-full justify-center"
             style={{ padding: "18px", fontSize: "14px" }}
           >
-            Request Booking 🌺
+            Request Booking
           </button>
         </form>
       )}

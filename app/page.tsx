@@ -36,13 +36,15 @@ export default function HomePage() {
           </SectionLabel>
 
           <h1
-            className="font-heading mb-6"
+            className="mb-6"
             style={{
+              fontFamily: "var(--font-opensans), sans-serif",
+              fontSize: "clamp(32px, 5vw, 58px)",
               fontWeight: 300,
               color: "#FDFAF6",
               maxWidth: "800px",
               textShadow: "0 2px 30px rgba(0,0,0,0.25)",
-              lineHeight: "1.1",
+              lineHeight: "1.2",
             }}
           >
             Where Ancient Wisdom<br />
@@ -95,25 +97,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Section 2: Quote strip ── */}
-      <section
-        className="py-8 px-6 text-center"
-        style={{ background: "var(--color-dark)" }}
-      >
-        <p
-          className="font-heading italic mx-auto"
-          style={{
-            fontSize: "clamp(18px, 2.5vw, 26px)",
-            color: "var(--color-primary)",
-            fontWeight: 300,
-            maxWidth: "700px",
-            letterSpacing: "0.02em",
-          }}
-        >
-          &ldquo;Healing With Respect. Beauty With Meaning. Wellness With Heart.&rdquo;
-        </p>
-      </section>
-
       {/* ── Section 3: The Vision ── */}
       <section
         className="py-28 px-6"
@@ -138,17 +121,14 @@ export default function HomePage() {
               {
                 title: "More Than a Clinic",
                 desc: "Professional treatments rooted in Chinese Medicine and Thai healing, delivered with genuine care and expertise that honours the whole person — body, skin, and spirit.",
-                icon: "🏥",
               },
               {
                 title: "More Than a Spa",
                 desc: "Every experience is intentional — designed to restore balance, honour the body, and nourish the spirit through ancient wisdom and modern understanding.",
-                icon: "🌿",
               },
               {
                 title: "More Than a Retreat",
                 desc: "Guests leave lighter, healthier, and deeply reconnected to themselves and to nature — carrying the gifts of healing long after they return home.",
-                icon: "✨",
               },
             ].map((item) => (
               <div
@@ -156,7 +136,6 @@ export default function HomePage() {
                 className="p-10 text-center"
                 style={{ border: "1px solid var(--color-accent)" }}
               >
-                <div className="text-4xl mb-6">{item.icon}</div>
                 <h3
                   className="font-heading mb-4"
                   style={{ fontSize: "26px", fontWeight: 400, color: "var(--color-dark)" }}
@@ -438,16 +417,15 @@ export default function HomePage() {
           </p>
           <div className="grid grid-cols-3 gap-4">
             {[
-              { icon: "🌿", label: "Nature" },
-              { icon: "🌍", label: "Community" },
-              { icon: "✨", label: "Spirit" },
+              { label: "Nature" },
+              { label: "Community" },
+              { label: "Spirit" },
             ].map((item) => (
               <div
                 key={item.label}
                 className="py-6 px-4 text-center"
                 style={{ border: "1px solid var(--color-accent)" }}
               >
-                <div className="text-3xl mb-2">{item.icon}</div>
                 <p className="section-label" style={{ fontSize: "10px" }}>
                   {item.label}
                 </p>

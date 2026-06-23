@@ -14,14 +14,14 @@ export const metadata: Metadata = {
 };
 
 const inclusions = [
-  { icon: "🌿", label: "Chinese Medicine Treatments", desc: "Personalised acupuncture, herbal consultations, and cosmetic acupuncture sessions tailored to your unique needs." },
-  { icon: "🛁", label: "Thai Herbal Healing Baths", desc: "Daily or weekly ritual baths in warm herb-infused water — one of our most transformative offerings." },
-  { icon: "🧘", label: "Meditation & Movement", desc: "Morning practices to ground and centre — from gentle yoga to breathwork and meditation." },
-  { icon: "🌺", label: "Women's Beauty Circles", desc: "Sacred gatherings where healing, beauty, and sisterhood meet in an intimate ceremonial space." },
-  { icon: "🌱", label: "Nature Walks & Herbal Immersion", desc: "Guided walks through Koh Phangan's jungle to connect with healing plants in their natural environment." },
-  { icon: "🍃", label: "Nourishing Plant-Based Meals", desc: "Thoughtfully prepared meals aligned with Chinese Medicine dietary principles and Thai healing traditions." },
-  { icon: "💆", label: "Personalised Wellness Consultation", desc: "An in-depth consultation at the start of your retreat to design an experience truly aligned to you." },
-  { icon: "✨", label: "Sacred Beauty Rituals", desc: "Ceremonial skin and beauty practices that honour the body as a sacred vessel deserving reverence." },
+  { label: "Chinese Medicine Treatments", desc: "Personalised acupuncture, herbal consultations, and cosmetic acupuncture sessions tailored to your unique needs." },
+  { label: "Thai Herbal Healing Baths", desc: "Daily or weekly ritual baths in warm herb-infused water — one of our most transformative offerings." },
+  { label: "Meditation & Movement", desc: "Morning practices to ground and centre — from gentle yoga to breathwork and meditation." },
+  { label: "Women's Beauty Circles", desc: "Sacred gatherings where healing, beauty, and sisterhood meet in an intimate ceremonial space." },
+  { label: "Nature Walks & Herbal Immersion", desc: "Guided walks through Koh Phangan's jungle to connect with healing plants in their natural environment." },
+  { label: "Nourishing Plant-Based Meals", desc: "Thoughtfully prepared meals aligned with Chinese Medicine dietary principles and Thai healing traditions." },
+  { label: "Personalised Wellness Consultation", desc: "An in-depth consultation at the start of your retreat to design an experience truly aligned to you." },
+  { label: "Sacred Beauty Rituals", desc: "Ceremonial skin and beauty practices that honour the body as a sacred vessel deserving reverence." },
 ];
 
 const retreatTypes = [
@@ -134,7 +134,6 @@ export default function RetreatsPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {inclusions.map((item) => (
               <div key={item.label} className="p-7" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)" }}>
-                <div className="text-3xl mb-4">{item.icon}</div>
                 <h3 className="font-heading mb-3" style={{ fontSize: "20px", fontWeight: 400, color: "var(--color-dark)" }}>
                   {item.label}
                 </h3>

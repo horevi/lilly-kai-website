@@ -12,7 +12,7 @@ export default function ShopEmailCapture() {
           className="font-heading italic"
           style={{ fontSize: "20px", fontWeight: 300, color: "var(--color-primary)" }}
         >
-          Thank you — we&apos;ll be in touch! 🌺
+          Thank you — we&apos;ll be in touch!
         </p>
       </div>
     );

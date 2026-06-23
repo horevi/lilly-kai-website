@@ -225,7 +225,7 @@ export default function Footer() {
               color: "rgba(253,250,246,0.25)",
             }}
           >
-            Built with love in Koh Phangan 🌺
+            Built with love in Koh Phangan
           </p>
         </div>
       </div>

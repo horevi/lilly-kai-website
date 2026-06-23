@@ -12,22 +12,18 @@ export const metadata: Metadata = {
 
 const upcomingProducts = [
   {
-    icon: "🌸",
     name: "Lilly Kai Skincare Collection",
     desc: "Face oils, herbal serums, and botanical treatments — formulated with Chinese and Thai medicinal plants.",
   },
   {
-    icon: "🌿",
     name: "Thai & Chinese Herbal Remedies",
     desc: "Handcrafted herbal formulas for sleep, stress, immunity, hormonal balance, and skin health.",
   },
   {
-    icon: "🛁",
     name: "Herbal Bath Kits",
     desc: "Bring the Lilly Kai healing bath ritual home. Sustainably sourced Thai herbs, packaged with care.",
   },
   {
-    icon: "🎁",
     name: "Wellness Gift Sets",
     desc: "Curated collections for gifting — combining skincare, herbal remedies, and healing rituals.",
   },
@@ -91,7 +87,6 @@ export default function ShopPage() {
             className="p-7 text-center"
             style={{ border: "1px solid var(--color-accent)", background: "#F5EFE6" }}
           >
-            <div className="text-4xl mb-4">{p.icon}</div>
             <h3
               className="font-heading mb-3"
               style={{ fontSize: "20px", fontWeight: 400, color: "var(--color-dark)" }}

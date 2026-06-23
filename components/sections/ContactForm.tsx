@@ -14,7 +14,6 @@ export default function ContactForm() {
   if (sent) {
     return (
       <div className="text-center py-16">
-        <div className="text-5xl mb-4">🌺</div>
         <h3 className="font-heading mb-3" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-dark)" }}>
           Message Received
         </h3>

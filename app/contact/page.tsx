@@ -199,12 +199,11 @@ export default function ContactPage() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
             {[
-              { icon: "✈️", title: "By Air", desc: "Fly into Koh Samui Airport (USM) — direct flights from Bangkok, Singapore, and regional hubs. Then take a ferry to Koh Phangan (30 min)." },
-              { icon: "🚢", title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
-              { icon: "🛺", title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
+              { title: "By Air", desc: "Fly into Koh Samui Airport (USM) — direct flights from Bangkok, Singapore, and regional hubs. Then take a ferry to Koh Phangan (30 min)." },
+              { title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
+              { title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
             ].map((item) => (
               <div key={item.title} className="p-6" style={{ border: "1px solid rgba(232,213,183,0.12)" }}>
-                <div className="text-3xl mb-4">{item.icon}</div>
                 <h3 className="font-heading mb-3" style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-primary)" }}>
                   {item.title}
                 </h3>

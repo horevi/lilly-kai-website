@@ -118,17 +118,16 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: "🏥", title: "Network of Clinics", desc: "Multiple professional Chinese Medicine clinics serving thousands of patients across Israel and Asia." },
-              { icon: "🎓", title: "Cosmetic Acupuncture Academy", desc: "Training the next generation of cosmetic acupuncture and Asian herbal medicine practitioners." },
-              { icon: "🌿", title: "Lilly Kai Skincare Brand", desc: "A curated line of skincare products rooted in Chinese and Thai herbal medicine traditions." },
-              { icon: "🌺", title: "Koh Phangan Wellness Center", desc: "Our most cherished creation — a healing sanctuary where traditions meet and guests transform." },
+              { title: "Network of Clinics", desc: "Multiple professional Chinese Medicine clinics serving thousands of patients across Israel and Asia." },
+              { title: "Cosmetic Acupuncture Academy", desc: "Training the next generation of cosmetic acupuncture and Asian herbal medicine practitioners." },
+              { title: "Lilly Kai Skincare Brand", desc: "A curated line of skincare products rooted in Chinese and Thai herbal medicine traditions." },
+              { title: "Koh Phangan Wellness Center", desc: "Our most cherished creation — a healing sanctuary where traditions meet and guests transform." },
             ].map((item) => (
               <div
                 key={item.title}
                 className="p-8 text-center"
                 style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)" }}
               >
-                <div className="text-4xl mb-5">{item.icon}</div>
                 <h3
                   className="font-heading mb-3"
                   style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-dark)" }}
@@ -222,12 +221,11 @@ export default function AboutPage() {
               </p>
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { icon: "🌿", label: "Herbal Medicine" },
-                  { icon: "🙏", label: "Massage & Bodywork" },
-                  { icon: "🌺", label: "Community & Spirit" },
+                  { label: "Herbal Medicine" },
+                  { label: "Massage & Bodywork" },
+                  { label: "Community & Spirit" },
                 ].map((item) => (
                   <div key={item.label} className="py-6 px-3 text-center" style={{ border: "1px solid var(--color-accent)" }}>
-                    <div className="text-3xl mb-2">{item.icon}</div>
                     <p className="section-label" style={{ fontSize: "9px" }}>{item.label}</p>
                   </div>
                 ))}
