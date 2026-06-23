@@ -215,7 +215,6 @@ export default function CirclesPage() {
                     1,000 THB
                   </span>
                 </div>
-                <p className="section-label mb-5">Two hours of:</p>
                 <ul className="space-y-3 mb-8">
                   {tuesdayIncludes.map((item) => (
                     <li
@@ -316,7 +315,6 @@ export default function CirclesPage() {
                     1,000 THB
                   </span>
                 </div>
-                <p className="section-label mb-5">Two hours of:</p>
                 <ul className="space-y-3 mb-8">
                   {thursdayIncludes.map((item) => (
                     <li
