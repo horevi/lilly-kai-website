@@ -22,20 +22,20 @@ export default function CTABanner({
   return (
     <section
       className="py-28 px-6 text-center relative overflow-hidden"
-      style={{ background: "var(--color-primary-dark)" }}
+      style={{ background: "#F5F0FA" }}
     >
       <div className="relative z-10 max-w-2xl mx-auto">
         <div className="flex justify-center mb-6">
-          <WingsDecoration size={92} color="rgba(244,255,234,0.6)" />
+          <WingsDecoration size={92} color="var(--color-secondary)" />
         </div>
 
-        <SectionLabel centered light className="mb-6">
+        <SectionLabel centered className="mb-6">
           Koh Phangan · Thailand
         </SectionLabel>
 
         <h2
           className="font-heading mb-6"
-          style={{ fontSize: "clamp(36px, 5vw, 56px)", fontWeight: 300, color: "#F4FFEA" }}
+          style={{ fontSize: "clamp(36px, 5vw, 56px)", fontWeight: 300, color: "var(--color-dark)" }}
         >
           {title}
         </h2>
@@ -45,7 +45,7 @@ export default function CTABanner({
           style={{
             fontFamily: "'Jost', sans-serif",
             fontSize: "17px",
-            color: "rgba(244,255,234,0.75)",
+            color: "var(--color-text-light)",
             lineHeight: "1.8",
           }}
         >
@@ -56,7 +56,7 @@ export default function CTABanner({
           <Link href={primaryHref} className="btn-primary">
             {primaryLabel}
           </Link>
-          <a href={secondaryHref} target="_blank" rel="noopener noreferrer" className="btn-outline">
+          <a href={secondaryHref} target="_blank" rel="noopener noreferrer" className="btn-outline-dark">
             {secondaryLabel}
           </a>
         </div>
