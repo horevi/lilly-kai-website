@@ -71,7 +71,7 @@ export default function BookPage() {
                   everything personally.
                 </p>
                 <a
-                  href="https://wa.me/message/LILLYKAIPHANGAN"
+                  href="https://wa.me/66638036384"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 px-5 py-4 rounded-full transition-all duration-300 hover:opacity-90"

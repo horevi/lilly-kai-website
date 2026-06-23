@@ -98,7 +98,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/message/LILLYKAIPHANGAN"
+                href="https://wa.me/66638036384"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:opacity-100"
@@ -177,7 +177,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="https://wa.me/message/LILLYKAIPHANGAN"
+                  href="https://wa.me/66638036384"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-3 transition-colors duration-300 hover:text-white group"

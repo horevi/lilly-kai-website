@@ -67,7 +67,7 @@ export default function BookingForm() {
             style={{ width: "60px", height: "1px", background: "var(--color-primary)" }}
           />
           <a
-            href="https://wa.me/message/LILLYKAIPHANGAN"
+            href="https://wa.me/66638036384"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"

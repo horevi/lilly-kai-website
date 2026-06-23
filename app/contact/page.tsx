@@ -44,7 +44,7 @@ export default function ContactPage() {
                 Perfect for booking, questions, or anything at all.
               </p>
               <a
-                href="https://wa.me/message/LILLYKAIPHANGAN"
+                href="https://wa.me/66638036384"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 px-6 py-4 inline-flex transition-all duration-300 hover:opacity-90"

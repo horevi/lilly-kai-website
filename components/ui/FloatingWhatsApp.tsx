@@ -22,7 +22,7 @@ export default function FloatingWhatsApp() {
         </div>
       )}
       <a
-        href="https://wa.me/message/LILLYKAIPHANGAN"
+        href="https://wa.me/66638036384"
         target="_blank"
         rel="noopener noreferrer"
         className="whatsapp-pulse flex items-center justify-center rounded-full shadow-xl transition-transform hover:scale-110"

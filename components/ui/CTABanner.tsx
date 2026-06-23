@@ -17,7 +17,7 @@ export default function CTABanner({
   primaryLabel = "Book Now",
   primaryHref = "/book",
   secondaryLabel = "WhatsApp Us",
-  secondaryHref = "https://wa.me/message/LILLYKAIPHANGAN",
+  secondaryHref = "https://wa.me/66638036384",
 }: CTABannerProps) {
   return (
     <section

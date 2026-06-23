@@ -219,7 +219,7 @@ export default function RetreatsPage() {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="https://wa.me/message/LILLYKAIPHANGAN"
+                href="https://wa.me/66638036384"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"
@@ -343,7 +343,7 @@ export default function RetreatsPage() {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="https://wa.me/message/LILLYKAIPHANGAN"
+                href="https://wa.me/66638036384"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"
@@ -412,7 +412,7 @@ export default function RetreatsPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/message/LILLYKAIPHANGAN"
+              href="https://wa.me/66638036384"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"

@@ -440,7 +440,7 @@ export default function AboutPage() {
         subtitle="Your healing journey is waiting. Take the first step."
         primaryLabel="Book a Treatment"
         secondaryLabel="Ask a Question"
-        secondaryHref="https://wa.me/message/LILLYKAIPHANGAN"
+        secondaryHref="https://wa.me/66638036384"
       />
     </>
   );
