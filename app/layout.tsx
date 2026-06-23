@@ -61,7 +61,7 @@ export default function RootLayout({
     openingHours: "Mo-Su 09:00-18:00",
     image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80",
     sameAs: [
-      "https://instagram.com/lillykaiphangan",
+      "https://www.instagram.com/lillykaiskincare/",
       "https://facebook.com/lillykaiwellness",
     ],
   };

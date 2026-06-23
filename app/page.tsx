@@ -585,7 +585,7 @@ export default function HomePage() {
 
           <div className="text-center">
             <a
-              href="https://instagram.com/lillykaiphangan"
+              href="https://www.instagram.com/lillykaiskincare/"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline-dark"

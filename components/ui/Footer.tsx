@@ -72,7 +72,7 @@ export default function Footer() {
             {/* Social icons */}
             <div className="flex gap-4">
               <a
-                href="https://instagram.com/lillykaiphangan"
+                href="https://www.instagram.com/lillykaiskincare/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:opacity-100"
