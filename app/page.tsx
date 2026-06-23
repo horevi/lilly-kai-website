@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
-import { featuredTreatments } from "@/lib/treatments";
-import TreatmentCard from "@/components/ui/TreatmentCard";
 import SectionLabel from "@/components/ui/SectionLabel";
 import CTABanner from "@/components/ui/CTABanner";
 import LotusDecoration from "@/components/ui/LotusDecoration";
@@ -196,15 +194,85 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {featuredTreatments.map((treatment) => (
-              <TreatmentCard key={treatment.id} treatment={treatment} />
+            {[
+              {
+                title: "Personalized Treatments",
+                desc: "Holistic healing experiences combining Chinese Medicine, Cosmetic Acupuncture, Thai Herbalism, bioactive skincare and advanced technologies, tailored to your unique needs.",
+                duration: "90 min",
+                from: null,
+                price: "3,000 THB",
+                href: "/treatments",
+                image: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80",
+              },
+              {
+                title: "Retreats",
+                desc: "Immersive journeys of healing and transformation, blending ancient wisdom, skin wellness, movement and meaningful connection in the heart of Koh Phangan.",
+                duration: "3–7 days",
+                from: "From",
+                price: "30,000 THB",
+                href: "/retreats",
+                image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+              },
+              {
+                title: "Beauty Circles",
+                desc: "Intimate gatherings for women seeking beauty, wellbeing and connection through skincare rituals, Chinese Medicine, herbal wisdom and shared experiences.",
+                duration: "120 min",
+                from: null,
+                price: "1,000 THB",
+                href: "/retreats",
+                image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="flex flex-col overflow-hidden"
+                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+              >
+                <div className="relative overflow-hidden" style={{ height: "240px" }}>
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    className="object-cover transition-transform duration-700 hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 card-img-overlay" />
+                </div>
+                <div className="p-7 flex flex-col flex-1">
+                  <h3
+                    className="font-heading mb-3"
+                    style={{ fontSize: "24px", fontWeight: 400, color: "var(--color-dark)" }}
+                  >
+                    {item.title}
+                  </h3>
+                  <p
+                    className="flex-1 mb-5"
+                    style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "var(--color-text-light)", lineHeight: "1.8" }}
+                  >
+                    {item.desc}
+                  </p>
+                  <div className="flex items-center justify-between pt-5 mt-auto" style={{ borderTop: "1px solid var(--color-accent)" }}>
+                    <div>
+                      <div className="section-label mb-1" style={{ fontSize: "10px" }}>{item.duration}</div>
+                      <div className="flex items-baseline gap-1">
+                        {item.from && (
+                          <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "11px", color: "var(--color-primary)" }}>
+                            {item.from}
+                          </span>
+                        )}
+                        <span className="font-heading" style={{ fontSize: "20px", color: "var(--color-primary)", fontWeight: 400 }}>
+                          {item.price}
+                        </span>
+                      </div>
+                    </div>
+                    <Link href={item.href} className="btn-outline-dark" style={{ padding: "10px 20px", fontSize: "12px" }}>
+                      Learn More
+                    </Link>
+                  </div>
+                </div>
+              </div>
             ))}
-          </div>
-
-          <div className="text-center mt-14">
-            <Link href="/treatments" className="btn-outline-dark">
-              View All Treatments
-            </Link>
           </div>
         </div>
       </section>
