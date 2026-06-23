@@ -96,10 +96,37 @@ export default function HomePage() {
 
       {/* ── Section 3: The Vision ── */}
       <section
-        className="py-28 px-6"
-        style={{ background: "var(--color-brand-white)" }}
+        className="py-28 px-6 relative overflow-hidden"
+        style={{ background: "#EDE8E0" }}
       >
-        <div className="max-w-6xl mx-auto">
+        {/* Paper speckle texture overlay */}
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.68' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.13'/%3E%3C/svg%3E")`,
+            backgroundRepeat: "repeat",
+            backgroundSize: "300px 300px",
+          }}
+        />
+        {/* Left botanical illustration */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/backgrounds/botanical_left.svg"
+          alt=""
+          aria-hidden="true"
+          className="absolute left-0 top-1/2 -translate-y-1/2 pointer-events-none select-none hidden md:block"
+          style={{ height: "110%", width: "auto", opacity: 0.38 }}
+        />
+        {/* Right botanical illustration */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/backgrounds/botanical_right.svg"
+          alt=""
+          aria-hidden="true"
+          className="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none select-none hidden md:block"
+          style={{ height: "110%", width: "auto", opacity: 0.38 }}
+        />
+        <div className="max-w-6xl mx-auto relative z-10">
           <div className="text-center mb-16">
             <SectionLabel centered className="mb-5">
               Our Philosophy
@@ -137,7 +164,7 @@ export default function HomePage() {
               <div
                 key={item.title}
                 className="p-10 text-center"
-                style={{ border: "1px solid var(--color-accent)", borderRadius: "20px" }}
+                style={{ background: "rgba(255,255,255,0.82)", border: "1px solid var(--color-accent)", borderRadius: "20px", backdropFilter: "blur(4px)" }}
               >
                 <h3
                   className="font-heading mb-4"
