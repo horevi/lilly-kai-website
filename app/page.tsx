@@ -61,8 +61,7 @@ export default function HomePage() {
               lineHeight: "1.8",
             }}
           >
-            A healing sanctuary rooted in Chinese Medicine and Thai herbal traditions —
-            on the magical island of Koh Phangan.
+            A healing sanctuary for skin, body and soul, blending Cosmetic Acupuncture, Chinese Medicine, Thai Herbalism and Bioactive Skincare on the magical island of Koh Phangan.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
