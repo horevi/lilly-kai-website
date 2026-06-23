@@ -85,7 +85,7 @@ export default function ShopPage() {
           <div
             key={p.name}
             className="p-7 text-center"
-            style={{ border: "1px solid var(--color-accent)", background: "#F7FBF5", borderRadius: "6px" }}
+            style={{ border: "1px solid var(--color-accent)", background: "#F7FBF5", borderRadius: "20px" }}
           >
             <h3
               className="font-heading mb-3"

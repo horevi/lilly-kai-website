@@ -137,7 +137,7 @@ export default function HomePage() {
               <div
                 key={item.title}
                 className="p-10 text-center"
-                style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+                style={{ border: "1px solid var(--color-accent)", borderRadius: "20px" }}
               >
                 <h3
                   className="font-heading mb-4"
@@ -226,7 +226,7 @@ export default function HomePage() {
               <div
                 key={item.title}
                 className="flex flex-col overflow-hidden"
-                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "20px" }}
               >
                 <div className="relative overflow-hidden" style={{ height: "240px" }}>
                   <Image
@@ -381,7 +381,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "6px" }}
+              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}
             >
               <h3
                 className="font-heading mb-5"
@@ -407,7 +407,7 @@ export default function HomePage() {
 
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "6px" }}
+              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}
             >
               <h3
                 className="font-heading mb-5"
@@ -497,7 +497,7 @@ export default function HomePage() {
               <div
                 key={item.label}
                 className="py-6 px-4 text-center"
-                style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+                style={{ border: "1px solid var(--color-accent)", borderRadius: "20px" }}
               >
                 <p className="section-label" style={{ fontSize: "10px" }}>
                   {item.label}

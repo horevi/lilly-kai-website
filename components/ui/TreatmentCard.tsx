@@ -21,7 +21,7 @@ export default function TreatmentCard({
     return (
       <div
         className="treatment-card flex flex-col md:flex-row overflow-hidden"
-        style={{ border: "1px solid var(--color-accent)", background: "var(--color-brand-white)", borderRadius: "6px" }}
+        style={{ border: "1px solid var(--color-accent)", background: "var(--color-brand-white)", borderRadius: "20px" }}
       >
         <div className="relative w-full md:w-64 flex-shrink-0" style={{ minHeight: "200px" }}>
           <Image
@@ -68,7 +68,7 @@ export default function TreatmentCard({
   return (
     <div
       className="treatment-card group overflow-hidden flex flex-col"
-      style={{ border: "1px solid var(--color-accent)", background: "var(--color-brand-white)", borderRadius: "6px" }}
+      style={{ border: "1px solid var(--color-accent)", background: "var(--color-brand-white)", borderRadius: "20px" }}
     >
       {/* Image */}
       <div className="relative overflow-hidden" style={{ height: "260px" }}>

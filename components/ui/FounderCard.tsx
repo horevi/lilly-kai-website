@@ -22,7 +22,7 @@ export default function FounderCard({
   return (
     <div
       className={`grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden ${reversed ? "lg:flex-row-reverse" : ""}`}
-      style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+      style={{ border: "1px solid var(--color-accent)", borderRadius: "20px" }}
     >
       <div className={`relative ${reversed ? "lg:order-2" : ""}`} style={{ minHeight: "500px" }}>
         <Image

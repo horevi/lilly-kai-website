@@ -35,7 +35,7 @@ export default function ContactPage() {
             </h2>
 
             {/* WhatsApp — most prominent */}
-            <div className="mb-8 p-8" style={{ background: "#F0FBF4", border: "1px solid rgba(37,211,102,0.2)", borderRadius: "6px" }}>
+            <div className="mb-8 p-8" style={{ background: "#F0FBF4", border: "1px solid rgba(37,211,102,0.2)", borderRadius: "20px" }}>
               <div className="section-label mb-3" style={{ color: "#25D366" }}>Fastest Response · WhatsApp</div>
               <h3 className="font-heading mb-3" style={{ fontSize: "26px", fontWeight: 400, color: "var(--color-dark)" }}>
                 Chat With Us Directly
@@ -58,7 +58,7 @@ export default function ContactPage() {
                   textTransform: "uppercase",
                   color: "white",
                   display: "inline-flex",
-                  borderRadius: "6px",
+                  borderRadius: "50px",
                 }}
               >
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="20" height="20">
@@ -115,7 +115,7 @@ export default function ContactPage() {
                 >
                   <div
                     className="w-11 h-11 flex items-center justify-center flex-shrink-0"
-                    style={{ border: "1px solid var(--color-accent)", color: "var(--color-primary)", borderRadius: "6px" }}
+                    style={{ border: "1px solid var(--color-accent)", color: "var(--color-primary)", borderRadius: "12px" }}
                   >
                     {item.icon}
                   </div>
@@ -132,7 +132,7 @@ export default function ContactPage() {
               <div className="flex items-start gap-4">
                 <div
                   className="w-11 h-11 flex items-center justify-center flex-shrink-0 mt-1"
-                  style={{ border: "1px solid var(--color-accent)", color: "var(--color-primary)", borderRadius: "6px" }}
+                  style={{ border: "1px solid var(--color-accent)", color: "var(--color-primary)", borderRadius: "12px" }}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -152,7 +152,7 @@ export default function ContactPage() {
               {/* Hours */}
               <div
                 className="p-6"
-                style={{ background: "#F7FBF5", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+                style={{ background: "#F7FBF5", border: "1px solid var(--color-accent)", borderRadius: "20px" }}
               >
                 <div className="section-label mb-3" style={{ fontSize: "10px" }}>Opening Hours</div>
                 <div style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-dark)", lineHeight: "1.8" }}>
@@ -204,7 +204,7 @@ export default function ContactPage() {
               { title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
               { title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
             ].map((item) => (
-              <div key={item.title} className="p-6" style={{ border: "1px solid rgba(172,235,163,0.2)", borderRadius: "6px" }}>
+              <div key={item.title} className="p-6" style={{ border: "1px solid rgba(172,235,163,0.2)", borderRadius: "20px" }}>
                 <h3 className="font-heading mb-3" style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-primary)" }}>
                   {item.title}
                 </h3>

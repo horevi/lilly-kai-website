@@ -115,7 +115,7 @@ export default function TreatmentsFilter() {
       {/* Featured: Thai Herbal Healing Bath */}
       <section className="py-28 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden" style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden" style={{ border: "1px solid var(--color-accent)", borderRadius: "20px" }}>
             <div className="relative" style={{ minHeight: "480px" }}>
               <Image
                 src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=80"

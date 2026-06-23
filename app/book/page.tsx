@@ -74,7 +74,7 @@ export default function BookPage() {
                   href="https://wa.me/message/LILLYKAIPHANGAN"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 px-5 py-4 rounded-none transition-all duration-300 hover:opacity-90"
+                  className="flex items-center gap-3 px-5 py-4 rounded-full transition-all duration-300 hover:opacity-90"
                   style={{
                     background: "#25D366",
                     fontFamily: "'Jost', sans-serif",
