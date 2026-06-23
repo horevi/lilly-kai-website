@@ -39,7 +39,7 @@ export default function HomePage() {
               fontFamily: "var(--font-opensans), sans-serif",
               fontSize: "clamp(32px, 5vw, 58px)",
               fontWeight: 300,
-              color: "#FDFAF6",
+              color: "#F4FFEA",
               maxWidth: "800px",
               textShadow: "0 2px 30px rgba(0,0,0,0.25)",
               lineHeight: "1.2",
@@ -55,7 +55,7 @@ export default function HomePage() {
               fontFamily: "'Jost', sans-serif",
               fontSize: "18px",
               fontWeight: 300,
-              color: "rgba(253,250,246,0.82)",
+              color: "rgba(244,255,234,0.82)",
               lineHeight: "1.8",
             }}
           >
@@ -76,7 +76,7 @@ export default function HomePage() {
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
           <div
             className="section-label bounce-slow"
-            style={{ color: "rgba(253,250,246,0.5)", fontSize: "9px" }}
+            style={{ color: "rgba(244,255,234,0.5)", fontSize: "9px" }}
           >
             Scroll
           </div>
@@ -86,7 +86,7 @@ export default function HomePage() {
             height="20"
             viewBox="0 0 24 24"
             fill="none"
-            stroke="rgba(253,250,246,0.5)"
+            stroke="rgba(244,255,234,0.5)"
             strokeWidth="1.5"
           >
             <path d="M12 5v14M5 12l7 7 7-7" />
@@ -164,7 +164,7 @@ export default function HomePage() {
       {/* ── Section 4: Featured Treatments ── */}
       <section
         className="py-28 px-6"
-        style={{ background: "#F5EFE6" }}
+        style={{ background: "#F2E7FF" }}
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
@@ -368,7 +368,7 @@ export default function HomePage() {
             </SectionLabel>
             <h2
               className="font-heading mx-auto"
-              style={{ fontWeight: 300, color: "#FDFAF6", maxWidth: "600px" }}
+              style={{ fontWeight: 300, color: "#F4FFEA", maxWidth: "600px" }}
             >
               Chinese Medicine &amp; Thai Herbal Wisdom
             </h2>
@@ -381,7 +381,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(232,213,183,0.15)", borderRadius: "6px" }}
+              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "6px" }}
             >
               <h3
                 className="font-heading mb-5"
@@ -393,7 +393,7 @@ export default function HomePage() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "15px",
-                  color: "rgba(253,250,246,0.65)",
+                  color: "rgba(244,255,234,0.65)",
                   lineHeight: "1.85",
                 }}
               >
@@ -407,7 +407,7 @@ export default function HomePage() {
 
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(232,213,183,0.15)", borderRadius: "6px" }}
+              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "6px" }}
             >
               <h3
                 className="font-heading mb-5"
@@ -419,7 +419,7 @@ export default function HomePage() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "15px",
-                  color: "rgba(253,250,246,0.65)",
+                  color: "rgba(244,255,234,0.65)",
                   lineHeight: "1.85",
                 }}
               >
@@ -434,15 +434,15 @@ export default function HomePage() {
 
           {/* Philosophy Trinity */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-0">
-            <div className="philosophy-circle" style={{ color: "var(--color-primary)", borderColor: "rgba(196,168,130,0.4)" }}>
+            <div className="philosophy-circle" style={{ color: "var(--color-primary)", borderColor: "rgba(172,235,163,0.4)" }}>
               Balance
             </div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(196,168,130,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-lotus)", borderColor: "rgba(232,196,196,0.4)" }}>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-lotus)", borderColor: "rgba(255,226,226,0.4)" }}>
               Healing
             </div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(196,168,130,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-secondary)", borderColor: "rgba(122,158,142,0.4)" }}>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-secondary)", borderColor: "rgba(204,179,226,0.4)" }}>
               Beauty
             </div>
           </div>
@@ -512,7 +512,7 @@ export default function HomePage() {
       <HomeTestimonials />
 
       {/* ── Section 9: Instagram ── */}
-      <section className="py-28 px-6" style={{ background: "#F5EFE6" }}>
+      <section className="py-28 px-6" style={{ background: "#F2E7FF" }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <SectionLabel centered className="mb-5">

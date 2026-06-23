@@ -27,7 +27,7 @@ export default function TreatmentsFilter() {
       <div
         className="sticky top-20 z-30 px-6 py-4"
         style={{
-          background: "rgba(253,250,246,0.96)",
+          background: "rgba(255,255,255,0.96)",
           backdropFilter: "blur(10px)",
           borderBottom: "1px solid var(--color-accent)",
         }}
@@ -113,7 +113,7 @@ export default function TreatmentsFilter() {
       </section>
 
       {/* Featured: Thai Herbal Healing Bath */}
-      <section className="py-28 px-6" style={{ background: "#F5EFE6" }}>
+      <section className="py-28 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden" style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
             <div className="relative" style={{ minHeight: "480px" }}>

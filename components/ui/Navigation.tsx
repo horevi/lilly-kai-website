@@ -46,14 +46,14 @@ export default function Navigation() {
         className="fixed top-0 left-0 right-0 z-40 transition-all duration-500"
         style={{
           background: scrolled
-            ? "rgba(253,250,246,0.95)"
+            ? "rgba(244,255,234,0.95)"
             : "transparent",
           backdropFilter: scrolled ? "blur(12px)" : "none",
           borderBottom: scrolled
             ? "1px solid var(--color-accent)"
             : "none",
           boxShadow: scrolled
-            ? "0 2px 20px rgba(44,36,32,0.06)"
+            ? "0 2px 20px rgba(68,88,53,0.06)"
             : "none",
         }}
       >
@@ -96,7 +96,7 @@ export default function Navigation() {
                         : "var(--color-text)"
                       : isActive
                       ? "var(--color-primary)"
-                      : "rgba(253,250,246,0.85)",
+                      : "rgba(244,255,234,0.85)",
                   }}
                 >
                   {link.label}
@@ -131,7 +131,7 @@ export default function Navigation() {
           {/* Mobile Hamburger */}
           <button
             className="lg:hidden flex items-center justify-center w-10 h-10 transition-colors duration-300"
-            style={{ color: scrolled ? "var(--color-dark)" : "#FDFAF6" }}
+            style={{ color: scrolled ? "var(--color-dark)" : "#F4FFEA" }}
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
           >
@@ -206,7 +206,7 @@ export default function Navigation() {
 
         <div
           className="text-center pb-8 section-label"
-          style={{ color: "rgba(253,250,246,0.3)", fontSize: "10px" }}
+          style={{ color: "rgba(244,255,234,0.3)", fontSize: "10px" }}
         >
           KOH PHANGAN · THAILAND
         </div>

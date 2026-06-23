@@ -26,15 +26,15 @@ export default function CTABanner({
     >
       {/* Background lotus decorations */}
       <div className="absolute left-8 top-1/2 -translate-y-1/2 opacity-10">
-        <LotusDecoration size={160} color="#FDFAF6" />
+        <LotusDecoration size={160} color="#F4FFEA" />
       </div>
       <div className="absolute right-8 top-1/2 -translate-y-1/2 opacity-10">
-        <LotusDecoration size={160} color="#FDFAF6" />
+        <LotusDecoration size={160} color="#F4FFEA" />
       </div>
 
       <div className="relative z-10 max-w-2xl mx-auto">
         <div className="flex justify-center mb-6">
-          <LotusDecoration size={44} color="rgba(253,250,246,0.5)" />
+          <LotusDecoration size={44} color="rgba(244,255,234,0.5)" />
         </div>
 
         <SectionLabel centered light className="mb-6">
@@ -43,7 +43,7 @@ export default function CTABanner({
 
         <h2
           className="font-heading mb-6"
-          style={{ fontSize: "clamp(36px, 5vw, 56px)", fontWeight: 300, color: "#FDFAF6" }}
+          style={{ fontSize: "clamp(36px, 5vw, 56px)", fontWeight: 300, color: "#F4FFEA" }}
         >
           {title}
         </h2>
@@ -53,7 +53,7 @@ export default function CTABanner({
           style={{
             fontFamily: "'Jost', sans-serif",
             fontSize: "17px",
-            color: "rgba(253,250,246,0.75)",
+            color: "rgba(244,255,234,0.75)",
             lineHeight: "1.8",
           }}
         >

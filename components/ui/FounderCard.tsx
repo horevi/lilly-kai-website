@@ -35,7 +35,7 @@ export default function FounderCard({
         />
         <div
           className="absolute inset-0"
-          style={{ background: "linear-gradient(to top, rgba(44,36,32,0.4) 0%, transparent 50%)" }}
+          style={{ background: "linear-gradient(to top, rgba(68,88,53,0.4) 0%, transparent 50%)" }}
         />
       </div>
 

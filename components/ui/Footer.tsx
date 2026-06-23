@@ -23,12 +23,12 @@ export default function Footer() {
   return (
     <footer
       className="pt-20 pb-8"
-      style={{ background: "var(--color-dark)", color: "rgba(253,250,246,0.65)" }}
+      style={{ background: "var(--color-dark)", color: "rgba(244,255,234,0.65)" }}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Top section */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16"
-          style={{ borderBottom: "1px solid rgba(232,213,183,0.1)" }}>
+          style={{ borderBottom: "1px solid rgba(172,235,163,0.15)" }}>
 
           {/* Brand column */}
           <div className="lg:col-span-1">
@@ -43,7 +43,7 @@ export default function Footer() {
                 </div>
                 <div
                   className="section-label"
-                  style={{ fontSize: "9px", color: "rgba(253,250,246,0.4)", letterSpacing: "0.22em" }}
+                  style={{ fontSize: "9px", color: "rgba(244,255,234,0.4)", letterSpacing: "0.22em" }}
                 >
                   WELLNESS CENTER
                 </div>
@@ -53,7 +53,7 @@ export default function Footer() {
               className="font-heading italic mb-6"
               style={{
                 fontSize: "18px",
-                color: "rgba(196,168,130,0.8)",
+                color: "rgba(172,235,163,0.9)",
                 lineHeight: "1.5",
                 fontWeight: 300,
               }}
@@ -107,7 +107,7 @@ export default function Footer() {
           <div>
             <h4
               className="section-label mb-6"
-              style={{ color: "rgba(196,168,130,0.8)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
             >
               Navigation
             </h4>
@@ -120,7 +120,7 @@ export default function Footer() {
                     style={{
                       fontFamily: "'Jost', sans-serif",
                       fontSize: "14px",
-                      color: "rgba(253,250,246,0.55)",
+                      color: "rgba(244,255,234,0.55)",
                     }}
                   >
                     {link.label}
@@ -134,7 +134,7 @@ export default function Footer() {
           <div>
             <h4
               className="section-label mb-6"
-              style={{ color: "rgba(196,168,130,0.8)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
             >
               Treatments
             </h4>
@@ -147,7 +147,7 @@ export default function Footer() {
                     style={{
                       fontFamily: "'Jost', sans-serif",
                       fontSize: "14px",
-                      color: "rgba(253,250,246,0.55)",
+                      color: "rgba(244,255,234,0.55)",
                     }}
                   >
                     {link.label}
@@ -161,7 +161,7 @@ export default function Footer() {
           <div>
             <h4
               className="section-label mb-6"
-              style={{ color: "rgba(196,168,130,0.8)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
             >
               Contact
             </h4>
@@ -181,7 +181,7 @@ export default function Footer() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "14px",
-                  color: "rgba(253,250,246,0.55)",
+                  color: "rgba(244,255,234,0.55)",
                 }}
               >
                 hello@lillykaiphangan.com
@@ -190,7 +190,7 @@ export default function Footer() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "14px",
-                  color: "rgba(253,250,246,0.55)",
+                  color: "rgba(244,255,234,0.55)",
                   lineHeight: "1.6",
                 }}
               >
@@ -213,7 +213,7 @@ export default function Footer() {
             style={{
               fontFamily: "'Jost', sans-serif",
               fontSize: "13px",
-              color: "rgba(253,250,246,0.3)",
+              color: "rgba(244,255,234,0.3)",
             }}
           >
             © 2025 Lilly Kai Wellness Center. All rights reserved.
@@ -222,7 +222,7 @@ export default function Footer() {
             style={{
               fontFamily: "'Jost', sans-serif",
               fontSize: "13px",
-              color: "rgba(253,250,246,0.25)",
+              color: "rgba(244,255,234,0.25)",
             }}
           >
             Built with love in Koh Phangan

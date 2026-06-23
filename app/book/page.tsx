@@ -26,7 +26,7 @@ export default function BookPage() {
           className="font-heading mx-auto"
           style={{
             fontWeight: 300,
-            color: "#FDFAF6",
+            color: "#F4FFEA",
             maxWidth: "600px",
             fontSize: "clamp(40px, 6vw, 68px)",
           }}
@@ -38,7 +38,7 @@ export default function BookPage() {
           style={{
             fontFamily: "'Jost', sans-serif",
             fontSize: "17px",
-            color: "rgba(253,250,246,0.65)",
+            color: "rgba(244,255,234,0.65)",
             maxWidth: "480px",
             lineHeight: "1.8",
           }}
@@ -60,7 +60,7 @@ export default function BookPage() {
           {/* Sidebar */}
           <div
             className="p-10 lg:p-14 lg:border-l"
-            style={{ borderColor: "var(--color-accent)", background: "#F5EFE6" }}
+            style={{ borderColor: "var(--color-accent)", background: "#F7FBF5" }}
           >
             <div className="sticky top-28 space-y-10">
               {/* WhatsApp Direct */}

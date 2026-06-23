@@ -90,7 +90,7 @@ export default function TreatmentCard({
           <span
             className="section-label px-3 py-1.5 text-white"
             style={{
-              background: "rgba(44,36,32,0.6)",
+              background: "rgba(68,88,53,0.6)",
               backdropFilter: "blur(8px)",
               fontSize: "9px",
             }}

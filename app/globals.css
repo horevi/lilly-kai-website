@@ -1,32 +1,34 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #C4A882;
-  --color-primary-dark: #9E7B55;
-  --color-secondary: #7A9E8E;
-  --color-secondary-dark: #4A7A68;
-  --color-accent: #E8D5B7;
-  --color-dark: #2C2420;
-  --color-brand-text: #3D3530;
-  --color-text-light: #7A6E68;
-  --color-brand-white: #FDFAF6;
-  --color-lotus: #E8C4C4;
+  --color-primary: #ACEBA3;
+  --color-primary-dark: #445835;
+  --color-secondary: #CCB3E2;
+  --color-secondary-dark: #51445E;
+  --color-sky: #9ED8FF;
+  --color-accent: #C5DEC1;
+  --color-dark: #445835;
+  --color-brand-text: #53575A;
+  --color-text-light: #7B8085;
+  --color-brand-white: #FFFFFF;
+  --color-lotus: #FFE2E2;
 
   --font-heading: var(--font-opensans);
   --font-body: var(--font-jost);
 }
 
 :root {
-  --color-primary: #C4A882;
-  --color-primary-dark: #9E7B55;
-  --color-secondary: #7A9E8E;
-  --color-secondary-dark: #4A7A68;
-  --color-accent: #E8D5B7;
-  --color-dark: #2C2420;
-  --color-text: #3D3530;
-  --color-text-light: #7A6E68;
-  --color-white: #FDFAF6;
-  --color-lotus: #E8C4C4;
+  --color-primary: #ACEBA3;
+  --color-primary-dark: #445835;
+  --color-secondary: #CCB3E2;
+  --color-secondary-dark: #51445E;
+  --color-sky: #9ED8FF;
+  --color-accent: #C5DEC1;
+  --color-dark: #445835;
+  --color-text: #53575A;
+  --color-text-light: #7B8085;
+  --color-white: #FFFFFF;
+  --color-lotus: #FFE2E2;
 }
 
 * {
@@ -181,7 +183,7 @@ h3 {
 
 .treatment-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 60px rgba(44, 36, 32, 0.12);
+  box-shadow: 0 20px 60px rgba(68, 88, 53, 0.12);
 }
 
 /* Testimonial carousel */
@@ -222,10 +224,10 @@ h3 {
 .hero-overlay {
   background: linear-gradient(
     to bottom,
-    rgba(44, 36, 32, 0.1) 0%,
-    rgba(44, 36, 32, 0.2) 30%,
-    rgba(44, 36, 32, 0.65) 70%,
-    rgba(44, 36, 32, 0.8) 100%
+    rgba(68, 88, 53, 0.1) 0%,
+    rgba(68, 88, 53, 0.2) 30%,
+    rgba(68, 88, 53, 0.65) 70%,
+    rgba(68, 88, 53, 0.8) 100%
   );
 }
 
@@ -258,7 +260,7 @@ input, textarea, select {
 
 /* Image overlay for cards */
 .card-img-overlay {
-  background: linear-gradient(to top, rgba(44,36,32,0.8) 0%, rgba(44,36,32,0) 50%);
+  background: linear-gradient(to top, rgba(68,88,53,0.8) 0%, rgba(68,88,53,0) 50%);
 }
 
 /* Featured badge */

@@ -152,7 +152,7 @@ export default function ContactPage() {
               {/* Hours */}
               <div
                 className="p-6"
-                style={{ background: "#F5EFE6", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
+                style={{ background: "#F7FBF5", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
               >
                 <div className="section-label mb-3" style={{ fontSize: "10px" }}>Opening Hours</div>
                 <div style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-dark)", lineHeight: "1.8" }}>
@@ -176,7 +176,7 @@ export default function ContactPage() {
 
       {/* Map section */}
       <section style={{ borderTop: "1px solid var(--color-accent)" }}>
-        <div className="w-full" style={{ height: "450px", background: "#EDE8E0", position: "relative" }}>
+        <div className="w-full" style={{ height: "450px", background: "#E0EDDF", position: "relative" }}>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62690.67741498!2d100.023!3d9.7513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3054f4c4b7c12b0d%3A0x400d18a0a9a6f90!2sKoh%20Phangan%2C%20Surat%20Thani!5e0!3m2!1sen!2sth!4v1"
             width="100%"
@@ -195,7 +195,7 @@ export default function ContactPage() {
         <div className="max-w-4xl mx-auto text-center">
           <LotusDecoration size={36} color="var(--color-primary)" className="mx-auto mb-6" />
           <SectionLabel centered light className="mb-5">Getting Here</SectionLabel>
-          <h2 className="font-heading mb-8" style={{ fontWeight: 300, color: "#FDFAF6", fontSize: "clamp(28px, 4vw, 44px)" }}>
+          <h2 className="font-heading mb-8" style={{ fontWeight: 300, color: "#F4FFEA", fontSize: "clamp(28px, 4vw, 44px)" }}>
             Reaching Koh Phangan
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
@@ -204,11 +204,11 @@ export default function ContactPage() {
               { title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
               { title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
             ].map((item) => (
-              <div key={item.title} className="p-6" style={{ border: "1px solid rgba(232,213,183,0.12)", borderRadius: "6px" }}>
+              <div key={item.title} className="p-6" style={{ border: "1px solid rgba(172,235,163,0.2)", borderRadius: "6px" }}>
                 <h3 className="font-heading mb-3" style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-primary)" }}>
                   {item.title}
                 </h3>
-                <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "rgba(253,250,246,0.6)", lineHeight: "1.75" }}>
+                <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "rgba(244,255,234,0.6)", lineHeight: "1.75" }}>
                   {item.desc}
                 </p>
               </div>

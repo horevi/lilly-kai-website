@@ -18,7 +18,7 @@ export default function PageHero({
   title,
   subtitle,
   height = "70vh",
-  overlay = "rgba(44,36,32,0.5)",
+  overlay = "rgba(68,88,53,0.5)",
 }: PageHeroProps) {
   return (
     <section
@@ -36,7 +36,7 @@ export default function PageHero({
       <div
         className="absolute inset-0"
         style={{
-          background: `linear-gradient(to bottom, rgba(44,36,32,0.1) 0%, ${overlay} 100%)`,
+          background: `linear-gradient(to bottom, rgba(68,88,53,0.1) 0%, ${overlay} 100%)`,
         }}
       />
       <div className="relative z-10 max-w-3xl mx-auto px-6 pb-20 pt-32">
@@ -49,7 +49,7 @@ export default function PageHero({
           className="font-heading mb-5"
           style={{
             fontWeight: 300,
-            color: "#FDFAF6",
+            color: "#F4FFEA",
             textShadow: "0 2px 20px rgba(0,0,0,0.3)",
           }}
         >
@@ -60,7 +60,7 @@ export default function PageHero({
             style={{
               fontFamily: "'Jost', sans-serif",
               fontSize: "18px",
-              color: "rgba(253,250,246,0.8)",
+              color: "rgba(244,255,234,0.8)",
               lineHeight: "1.8",
               fontWeight: 300,
             }}

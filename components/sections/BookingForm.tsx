@@ -142,7 +142,7 @@ export default function BookingForm() {
                     ? "1px solid var(--color-primary)"
                     : "1px solid var(--color-accent)",
                   background: selectedTreatment === t.id
-                    ? "rgba(196,168,130,0.08)"
+                    ? "rgba(172,235,163,0.1)"
                     : "transparent",
                   borderRadius: "6px",
                   cursor: "pointer",
@@ -354,7 +354,7 @@ export default function BookingForm() {
           {selectedTreatmentData && selectedDate && (
             <div
               className="mb-8 p-5"
-              style={{ background: "rgba(196,168,130,0.08)", border: "1px solid var(--color-primary)", borderRadius: "6px" }}
+              style={{ background: "rgba(172,235,163,0.1)", border: "1px solid var(--color-primary)", borderRadius: "6px" }}
             >
               <div className="section-label mb-1" style={{ fontSize: "10px" }}>Your Booking Summary</div>
               <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "22px", fontWeight: 400, color: "var(--color-dark)" }}>
@@ -418,7 +418,7 @@ export default function BookingForm() {
             />
           </div>
 
-          <div className="mb-8 p-5" style={{ background: "#F5EFE6", border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
+          <div className="mb-8 p-5" style={{ background: "#F7FBF5", border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
             <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-text-light)", lineHeight: "1.75" }}>
               <strong style={{ color: "var(--color-dark)" }}>Deposit:</strong> A 500 THB deposit is required to confirm your booking.
               You will receive payment instructions via WhatsApp within 2 hours of your request.

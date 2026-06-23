@@ -104,7 +104,7 @@ export default function RetreatsPage() {
             style={{
               fontSize: "clamp(20px, 3vw, 32px)",
               fontWeight: 300,
-              color: "rgba(253,250,246,0.9)",
+              color: "rgba(244,255,234,0.9)",
               lineHeight: "1.65",
             }}
           >
@@ -117,7 +117,7 @@ export default function RetreatsPage() {
       </section>
 
       {/* What's Included */}
-      <section className="py-28 px-6" style={{ background: "#F5EFE6" }}>
+      <section className="py-28 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <SectionLabel centered className="mb-5">The Experience</SectionLabel>
@@ -165,7 +165,7 @@ export default function RetreatsPage() {
                 style={{
                   border: "1px solid var(--color-accent)",
                   borderRadius: "6px",
-                  boxShadow: retreat.featured ? "0 8px 40px rgba(44,36,32,0.08)" : "none",
+                  boxShadow: retreat.featured ? "0 8px 40px rgba(68,88,53,0.08)" : "none",
                   overflow: "hidden",
                 }}
               >
@@ -233,7 +233,7 @@ export default function RetreatsPage() {
       </section>
 
       {/* Application CTA */}
-      <section className="py-28 px-6" style={{ background: "#F5EFE6" }}>
+      <section className="py-28 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-3xl mx-auto text-center">
           <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-8" />
           <SectionLabel centered className="mb-6">Limited Availability</SectionLabel>
