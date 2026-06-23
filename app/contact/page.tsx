@@ -3,7 +3,6 @@ import { pageMetadata } from "@/lib/metadata";
 import PageHero from "@/components/ui/PageHero";
 import SectionLabel from "@/components/ui/SectionLabel";
 import ContactForm from "@/components/sections/ContactForm";
-import LotusDecoration from "@/components/ui/LotusDecoration";
 
 export const metadata: Metadata = {
   title: pageMetadata.contact.title,
@@ -193,7 +192,6 @@ export default function ContactPage() {
       {/* Getting Here */}
       <section className="py-20 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-4xl mx-auto text-center">
-          <LotusDecoration size={36} color="var(--color-primary)" className="mx-auto mb-6" />
           <SectionLabel centered className="mb-5">Getting Here</SectionLabel>
           <h2 className="font-heading mb-8" style={{ fontWeight: 300, color: "var(--color-dark)", fontSize: "clamp(28px, 4vw, 44px)" }}>
             Reaching Koh Phangan

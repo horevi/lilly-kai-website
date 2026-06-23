@@ -4,7 +4,7 @@ import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import PageHero from "@/components/ui/PageHero";
 import SectionLabel from "@/components/ui/SectionLabel";
-import LotusDecoration from "@/components/ui/LotusDecoration";
+import WingsDecoration from "@/components/ui/WingsDecoration";
 
 export const metadata: Metadata = {
   title: pageMetadata.retreats.title,
@@ -58,7 +58,7 @@ export default function RetreatsPage() {
       {/* ─── Intro ──────────────────────────────────────────────── */}
       <section className="py-28 px-6" style={{ background: "#F5F0FA" }}>
         <div className="max-w-3xl mx-auto text-center">
-          <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-8" />
+          <WingsDecoration size={92} color="var(--color-secondary)" className="mx-auto mb-8" />
           <SectionLabel centered className="mb-5">
             Koh Phangan, Thailand
           </SectionLabel>
@@ -380,7 +380,6 @@ export default function RetreatsPage() {
         style={{ background: "#F7FBF5" }}
       >
         <div className="max-w-3xl mx-auto text-center">
-          <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-8" />
           <SectionLabel centered className="mb-6">
             Limited Availability
           </SectionLabel>

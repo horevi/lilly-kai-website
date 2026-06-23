@@ -4,7 +4,7 @@ import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import SectionLabel from "@/components/ui/SectionLabel";
 import CTABanner from "@/components/ui/CTABanner";
-import LotusDecoration from "@/components/ui/LotusDecoration";
+import WingsDecoration from "@/components/ui/WingsDecoration";
 import HomeTestimonials from "@/components/sections/HomeTestimonials";
 
 export const metadata: Metadata = {
@@ -362,7 +362,7 @@ export default function HomePage() {
         style={{ background: "#F5F0FA" }}
       >
         <div className="absolute inset-0 opacity-5 flex items-center justify-center pointer-events-none">
-          <LotusDecoration size={600} color="var(--color-primary)" />
+          <WingsDecoration size={600} color="var(--color-secondary)" />
         </div>
         <div className="max-w-6xl mx-auto relative z-10">
           <div className="text-center mb-16">

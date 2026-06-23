@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import BookingForm from "@/components/sections/BookingForm";
 import SectionLabel from "@/components/ui/SectionLabel";
-import LotusDecoration from "@/components/ui/LotusDecoration";
+import WingsDecoration from "@/components/ui/WingsDecoration";
 
 export const metadata: Metadata = {
   title: pageMetadata.book.title,
@@ -18,7 +18,7 @@ export default function BookPage() {
         className="pt-36 pb-16 px-6 text-center"
         style={{ background: "#F7FBF5", borderBottom: "1px solid var(--color-accent)" }}
       >
-        <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-6" />
+        <WingsDecoration size={92} color="var(--color-secondary)" className="mx-auto mb-6" />
         <SectionLabel centered className="mb-5">
           Reserve Your Journey
         </SectionLabel>

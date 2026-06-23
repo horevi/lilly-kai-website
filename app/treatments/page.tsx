@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { pageMetadata } from "@/lib/metadata";
 import SectionLabel from "@/components/ui/SectionLabel";
-import LotusDecoration from "@/components/ui/LotusDecoration";
+import WingsDecoration from "@/components/ui/WingsDecoration";
 
 export const metadata: Metadata = {
   title: pageMetadata.treatments.title,
@@ -106,7 +106,6 @@ export default function TreatmentsPage() {
 
         {/* Content */}
         <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
-          <LotusDecoration size={38} color="rgba(172,235,163,0.6)" className="mb-6" />
           <SectionLabel centered light className="mb-5">
             Koh Phangan, Thailand
           </SectionLabel>
@@ -374,7 +373,7 @@ export default function TreatmentsPage() {
         style={{ background: "#F5F0FA" }}
       >
         <div className="max-w-2xl mx-auto">
-          <LotusDecoration size={40} color="var(--color-primary)" className="mx-auto mb-8" />
+          <WingsDecoration size={92} color="var(--color-secondary)" className="mx-auto mb-8" />
           <SectionLabel centered className="mb-6">
             Personalized Facial Treatments
           </SectionLabel>
