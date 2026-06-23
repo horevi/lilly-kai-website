@@ -126,7 +126,7 @@ export default function AboutPage() {
               <div
                 key={item.title}
                 className="p-8 text-center"
-                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)" }}
+                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}
               >
                 <h3
                   className="font-heading mb-3"
@@ -165,7 +165,7 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
-            <div className="p-10" style={{ border: "1px solid rgba(232,213,183,0.15)" }}>
+            <div className="p-10" style={{ border: "1px solid rgba(232,213,183,0.15)", borderRadius: "6px" }}>
               <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-primary)" }}>
                 Chinese Medicine
               </h3>
@@ -173,7 +173,7 @@ export default function AboutPage() {
                 In Chinese Medicine, health is not the absence of disease — it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupuncture, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions — making it a window into the deeper health of the whole being.
               </p>
             </div>
-            <div className="p-10" style={{ border: "1px solid rgba(232,213,183,0.15)" }}>
+            <div className="p-10" style={{ border: "1px solid rgba(232,213,183,0.15)", borderRadius: "6px" }}>
               <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-secondary)" }}>
                 Thai Herbal Wisdom
               </h3>
@@ -225,7 +225,7 @@ export default function AboutPage() {
                   { label: "Massage & Bodywork" },
                   { label: "Community & Spirit" },
                 ].map((item) => (
-                  <div key={item.label} className="py-6 px-3 text-center" style={{ border: "1px solid var(--color-accent)" }}>
+                  <div key={item.label} className="py-6 px-3 text-center" style={{ border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
                     <p className="section-label" style={{ fontSize: "9px" }}>{item.label}</p>
                   </div>
                 ))}
@@ -261,7 +261,7 @@ export default function AboutPage() {
                 content: "Come as you are. Leave as a truer version of yourself. Lilly Kai is an open door — for those seeking healing, beauty, retreat, or simply a moment of stillness in a busy world. You are welcome here.",
               },
             ].map((item) => (
-              <div key={item.title} className="p-8" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)" }}>
+              <div key={item.title} className="p-8" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
                 <h3 className="font-heading mb-4" style={{ fontSize: "26px", fontWeight: 400, color: "var(--color-primary-dark)" }}>
                   {item.title}
                 </h3>

@@ -133,7 +133,7 @@ export default function RetreatsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {inclusions.map((item) => (
-              <div key={item.label} className="p-7" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)" }}>
+              <div key={item.label} className="p-7" style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "6px" }}>
                 <h3 className="font-heading mb-3" style={{ fontSize: "20px", fontWeight: 400, color: "var(--color-dark)" }}>
                   {item.label}
                 </h3>
@@ -164,7 +164,9 @@ export default function RetreatsPage() {
                 className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden"
                 style={{
                   border: "1px solid var(--color-accent)",
+                  borderRadius: "6px",
                   boxShadow: retreat.featured ? "0 8px 40px rgba(44,36,32,0.08)" : "none",
+                  overflow: "hidden",
                 }}
               >
                 <div className={`relative ${i % 2 === 1 ? "lg:order-2" : ""}`} style={{ minHeight: "400px" }}>

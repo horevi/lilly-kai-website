@@ -2,9 +2,9 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { X, Menu } from "lucide-react";
-import LotusDecoration from "./LotusDecoration";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -59,34 +59,20 @@ export default function Navigation() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
-            <LotusDecoration
-              size={32}
-              color={scrolled ? "var(--color-primary)" : "#E8D5B7"}
-              className="transition-all duration-500"
+          <Link href="/" className="flex items-center">
+            <Image
+              src="/Logo/LK_LOGO_425C.png"
+              alt="Lilly Kai Wellness Center"
+              height={48}
+              width={200}
+              priority
+              style={{
+                height: "44px",
+                width: "auto",
+                filter: scrolled ? "none" : "brightness(0) invert(1)",
+                transition: "filter 0.5s ease",
+              }}
             />
-            <div>
-              <div
-                className="font-heading font-light leading-none tracking-widest transition-colors duration-500"
-                style={{
-                  fontSize: "20px",
-                  color: scrolled ? "var(--color-dark)" : "#FDFAF6",
-                  letterSpacing: "0.18em",
-                }}
-              >
-                LILLY KAI
-              </div>
-              <div
-                className="section-label transition-colors duration-500"
-                style={{
-                  fontSize: "9px",
-                  color: scrolled ? "var(--color-text-light)" : "rgba(253,250,246,0.65)",
-                  letterSpacing: "0.22em",
-                }}
-              >
-                WELLNESS CENTER
-              </div>
-            </div>
           </Link>
 
           {/* Desktop Nav */}
@@ -166,22 +152,14 @@ export default function Navigation() {
         }}
       >
         <div className="flex items-center justify-between px-6 h-20">
-          <Link href="/" className="flex items-center gap-3">
-            <LotusDecoration size={28} color="var(--color-primary)" />
-            <div>
-              <div
-                className="font-heading font-light leading-none tracking-widest"
-                style={{ fontSize: "18px", color: "#FDFAF6", letterSpacing: "0.18em" }}
-              >
-                LILLY KAI
-              </div>
-              <div
-                className="section-label"
-                style={{ fontSize: "8px", color: "rgba(253,250,246,0.5)", letterSpacing: "0.22em" }}
-              >
-                WELLNESS CENTER
-              </div>
-            </div>
+          <Link href="/" className="flex items-center">
+            <Image
+              src="/Logo/LK_LOGO_425C.png"
+              alt="Lilly Kai Wellness Center"
+              height={40}
+              width={180}
+              style={{ height: "38px", width: "auto", filter: "brightness(0) invert(1)" }}
+            />
           </Link>
           <button
             onClick={() => setMenuOpen(false)}

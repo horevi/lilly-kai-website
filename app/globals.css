@@ -98,6 +98,7 @@ h3 {
   text-transform: uppercase;
   transition: all 0.4s ease;
   border: 1px solid transparent;
+  border-radius: 6px;
   cursor: pointer;
 }
 
@@ -120,6 +121,7 @@ h3 {
   text-transform: uppercase;
   transition: all 0.4s ease;
   border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 6px;
   cursor: pointer;
 }
 
@@ -142,6 +144,7 @@ h3 {
   text-transform: uppercase;
   transition: all 0.4s ease;
   border: 1px solid var(--color-primary);
+  border-radius: 6px;
   cursor: pointer;
 }
 
@@ -244,6 +247,7 @@ h3 {
 /* Input styles */
 input, textarea, select {
   font-family: var(--font-jost), 'Jost', sans-serif;
+  border-radius: 6px;
 }
 
 /* Tab filter active */
