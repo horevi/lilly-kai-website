@@ -178,11 +178,43 @@ export default function CirclesPage() {
               </div>
               <div className="p-8 lg:p-10 flex flex-col flex-1" style={{ background: "white" }}>
                 <p
-                  className="font-heading italic mb-6"
+                  className="font-heading italic mb-5"
                   style={{ fontSize: "18px", fontWeight: 300, color: "var(--color-primary-dark)", lineHeight: "1.5" }}
                 >
                   A gentle and nourishing start to the week.
                 </p>
+                <div className="flex items-center gap-3 mb-6">
+                  <span
+                    className="inline-flex items-center gap-2 px-4 py-2"
+                    style={{
+                      background: "#F7FBF5",
+                      border: "1px solid var(--color-accent)",
+                      borderRadius: "50px",
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "13px",
+                      fontWeight: 500,
+                      color: "var(--color-primary-dark)",
+                      letterSpacing: "0.04em",
+                    }}
+                  >
+                    120 min
+                  </span>
+                  <span
+                    className="inline-flex items-center gap-2 px-4 py-2"
+                    style={{
+                      background: "#F7FBF5",
+                      border: "1px solid var(--color-accent)",
+                      borderRadius: "50px",
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "13px",
+                      fontWeight: 500,
+                      color: "var(--color-primary-dark)",
+                      letterSpacing: "0.04em",
+                    }}
+                  >
+                    1,000 THB
+                  </span>
+                </div>
                 <p className="section-label mb-5">Two hours of:</p>
                 <ul className="space-y-3 mb-8">
                   {tuesdayIncludes.map((item) => (
@@ -247,11 +279,43 @@ export default function CirclesPage() {
               </div>
               <div className="p-8 lg:p-10 flex flex-col flex-1" style={{ background: "white" }}>
                 <p
-                  className="font-heading italic mb-6"
+                  className="font-heading italic mb-5"
                   style={{ fontSize: "18px", fontWeight: 300, color: "var(--color-primary-dark)", lineHeight: "1.5" }}
                 >
                   A relaxing and inspiring evening circle.
                 </p>
+                <div className="flex items-center gap-3 mb-6">
+                  <span
+                    className="inline-flex items-center gap-2 px-4 py-2"
+                    style={{
+                      background: "#F7FBF5",
+                      border: "1px solid var(--color-accent)",
+                      borderRadius: "50px",
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "13px",
+                      fontWeight: 500,
+                      color: "var(--color-primary-dark)",
+                      letterSpacing: "0.04em",
+                    }}
+                  >
+                    120 min
+                  </span>
+                  <span
+                    className="inline-flex items-center gap-2 px-4 py-2"
+                    style={{
+                      background: "#F7FBF5",
+                      border: "1px solid var(--color-accent)",
+                      borderRadius: "50px",
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "13px",
+                      fontWeight: 500,
+                      color: "var(--color-primary-dark)",
+                      letterSpacing: "0.04em",
+                    }}
+                  >
+                    1,000 THB
+                  </span>
+                </div>
                 <p className="section-label mb-5">Two hours of:</p>
                 <ul className="space-y-3 mb-8">
                   {thursdayIncludes.map((item) => (
