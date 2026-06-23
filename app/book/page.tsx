@@ -16,17 +16,17 @@ export default function BookPage() {
       {/* Header */}
       <div
         className="pt-36 pb-16 px-6 text-center"
-        style={{ background: "var(--color-dark)" }}
+        style={{ background: "#F7FBF5", borderBottom: "1px solid var(--color-accent)" }}
       >
         <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-6" />
-        <SectionLabel centered light className="mb-5">
+        <SectionLabel centered className="mb-5">
           Reserve Your Journey
         </SectionLabel>
         <h1
           className="font-heading mx-auto"
           style={{
             fontWeight: 300,
-            color: "#F4FFEA",
+            color: "var(--color-dark)",
             maxWidth: "600px",
             fontSize: "clamp(40px, 6vw, 68px)",
           }}
@@ -38,7 +38,7 @@ export default function BookPage() {
           style={{
             fontFamily: "'Jost', sans-serif",
             fontSize: "17px",
-            color: "rgba(244,255,234,0.65)",
+            color: "var(--color-text-light)",
             maxWidth: "480px",
             lineHeight: "1.8",
           }}

@@ -368,21 +368,21 @@ export default function TreatmentsPage() {
         </div>
       </section>
 
-      {/* ─── Personalized Philosophy (dark) ─────────────────────── */}
+      {/* ─── Personalized Philosophy ─────────────────────────────── */}
       <section
         className="py-32 px-6 text-center"
-        style={{ background: "var(--color-dark)" }}
+        style={{ background: "#F5F0FA" }}
       >
         <div className="max-w-2xl mx-auto">
           <LotusDecoration size={40} color="var(--color-primary)" className="mx-auto mb-8" />
-          <SectionLabel centered light className="mb-6">
+          <SectionLabel centered className="mb-6">
             Personalized Facial Treatments
           </SectionLabel>
           <h2
             className="font-heading mb-10"
             style={{
               fontWeight: 300,
-              color: "#F4FFEA",
+              color: "var(--color-dark)",
               fontSize: "clamp(34px, 5vw, 56px)",
               lineHeight: 1.15,
             }}
@@ -395,7 +395,7 @@ export default function TreatmentsPage() {
             style={{
               fontFamily: "'Jost', sans-serif",
               fontSize: "17px",
-              color: "rgba(244,255,234,0.7)",
+              color: "var(--color-text-light)",
               lineHeight: "1.95",
             }}
           >
@@ -406,11 +406,11 @@ export default function TreatmentsPage() {
             </p>
             <p
               className="mb-8"
-              style={{ color: "rgba(244,255,234,0.55)", fontSize: "15px" }}
+              style={{ color: "var(--color-text-light)", fontSize: "15px" }}
             >
               Our goal is simple.
             </p>
-            <div className="space-y-2" style={{ color: "#F4FFEA" }}>
+            <div className="space-y-2" style={{ color: "var(--color-dark)" }}>
               {[
                 "To help your skin heal.",
                 "To restore balance.",

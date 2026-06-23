@@ -191,11 +191,11 @@ export default function ContactPage() {
       </section>
 
       {/* Getting Here */}
-      <section className="py-20 px-6" style={{ background: "var(--color-dark)" }}>
+      <section className="py-20 px-6" style={{ background: "#F7FBF5" }}>
         <div className="max-w-4xl mx-auto text-center">
           <LotusDecoration size={36} color="var(--color-primary)" className="mx-auto mb-6" />
-          <SectionLabel centered light className="mb-5">Getting Here</SectionLabel>
-          <h2 className="font-heading mb-8" style={{ fontWeight: 300, color: "#F4FFEA", fontSize: "clamp(28px, 4vw, 44px)" }}>
+          <SectionLabel centered className="mb-5">Getting Here</SectionLabel>
+          <h2 className="font-heading mb-8" style={{ fontWeight: 300, color: "var(--color-dark)", fontSize: "clamp(28px, 4vw, 44px)" }}>
             Reaching Koh Phangan
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
@@ -204,11 +204,11 @@ export default function ContactPage() {
               { title: "By Ferry", desc: "Regular ferries depart from Koh Samui (30 min), Surat Thani pier (2.5 hours), and Chumphon (1.5 hours). Multiple sailings daily." },
               { title: "On Island", desc: "Koh Phangan is easily navigated by taxi, songthaew (shared van), or scooter. We will share precise directions via WhatsApp after booking." },
             ].map((item) => (
-              <div key={item.title} className="p-6" style={{ border: "1px solid rgba(172,235,163,0.2)", borderRadius: "20px" }}>
-                <h3 className="font-heading mb-3" style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-primary)" }}>
+              <div key={item.title} className="p-6" style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}>
+                <h3 className="font-heading mb-3" style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-primary-dark)" }}>
                   {item.title}
                 </h3>
-                <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "rgba(244,255,234,0.6)", lineHeight: "1.75" }}>
+                <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "var(--color-text-light)", lineHeight: "1.75" }}>
                   {item.desc}
                 </p>
               </div>

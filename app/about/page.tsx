@@ -29,7 +29,7 @@ export default function AboutPage() {
       {/* ── Mission ── */}
       <section
         className="py-24 px-6"
-        style={{ background: "var(--color-dark)" }}
+        style={{ background: "#F5F0FA" }}
       >
         <div className="max-w-3xl mx-auto text-center">
           <LotusDecoration size={44} color="var(--color-primary)" className="mx-auto mb-8" />
@@ -38,7 +38,7 @@ export default function AboutPage() {
             style={{
               fontSize: "clamp(22px, 3vw, 34px)",
               fontWeight: 300,
-              color: "rgba(244,255,234,0.9)",
+              color: "var(--color-dark)",
               lineHeight: "1.65",
               letterSpacing: "0.01em",
             }}
@@ -151,44 +151,44 @@ export default function AboutPage() {
       </section>
 
       {/* ── Philosophy ── */}
-      <section className="py-28 px-6 relative overflow-hidden" style={{ background: "var(--color-dark)" }}>
+      <section className="py-28 px-6 relative overflow-hidden" style={{ background: "#F5F0FA" }}>
         <div className="absolute inset-0 opacity-5 flex items-center justify-center pointer-events-none">
           <LotusDecoration size={500} color="var(--color-primary)" />
         </div>
         <div className="max-w-6xl mx-auto relative z-10">
           <div className="text-center mb-16">
-            <SectionLabel centered light className="mb-5">Healing Philosophy</SectionLabel>
-            <h2 className="font-heading" style={{ fontWeight: 300, color: "#F4FFEA" }}>
+            <SectionLabel centered className="mb-5">Healing Philosophy</SectionLabel>
+            <h2 className="font-heading" style={{ fontWeight: 300, color: "var(--color-dark)" }}>
               Two Traditions. One Heart.
             </h2>
             <div className="mx-auto mt-4" style={{ width: "60px", height: "1px", background: "var(--color-primary)" }} />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
-            <div className="p-10" style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}>
-              <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-primary)" }}>
+            <div className="p-10" style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}>
+              <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-primary-dark)" }}>
                 Chinese Medicine
               </h3>
-              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "rgba(244,255,234,0.65)", lineHeight: "1.85" }}>
+              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-text-light)", lineHeight: "1.85" }}>
                 In Chinese Medicine, health is not the absence of disease; it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupuncture, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions, making it a window into the deeper health of the whole being.
               </p>
             </div>
-            <div className="p-10" style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}>
-              <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-secondary)" }}>
+            <div className="p-10" style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}>
+              <h3 className="font-heading mb-4" style={{ fontSize: "28px", fontWeight: 400, color: "var(--color-secondary-dark)" }}>
                 Thai Herbal Wisdom
               </h3>
-              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "rgba(244,255,234,0.65)", lineHeight: "1.85" }}>
+              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-text-light)", lineHeight: "1.85" }}>
                 Thai traditional medicine is one of the world&apos;s oldest healing systems, deeply intertwined with Buddhist philosophy, Ayurvedic influences, and a profound knowledge of local plants and herbs. At Lilly Kai, Thai healing is not a service; it is a living practice. Our Thai herbal baths, herbal compresses, and botanical rituals honour the intelligence of the plant kingdom and the generations of healers who preserved this wisdom. Every herb we use is carefully selected for its healing properties, sourced responsibly, and prepared with intention.
               </p>
             </div>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-0">
-            <div className="philosophy-circle" style={{ color: "var(--color-primary)", borderColor: "rgba(172,235,163,0.4)" }}>Balance</div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-lotus)", borderColor: "rgba(255,226,226,0.4)" }}>Healing</div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-secondary)", borderColor: "rgba(204,179,226,0.4)" }}>Beauty</div>
+            <div className="philosophy-circle" style={{ color: "var(--color-primary-dark)", borderColor: "var(--color-primary)" }}>Balance</div>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "var(--color-accent)" }} />
+            <div className="philosophy-circle" style={{ color: "#A06060", borderColor: "rgba(255,180,180,0.7)" }}>Healing</div>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "var(--color-accent)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-secondary-dark)", borderColor: "var(--color-secondary)" }}>Beauty</div>
           </div>
         </div>
       </section>

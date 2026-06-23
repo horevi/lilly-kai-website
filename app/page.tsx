@@ -359,19 +359,19 @@ export default function HomePage() {
       {/* ── Section 6: Philosophy ── */}
       <section
         className="py-28 px-6 relative overflow-hidden"
-        style={{ background: "var(--color-dark)" }}
+        style={{ background: "#F5F0FA" }}
       >
         <div className="absolute inset-0 opacity-5 flex items-center justify-center pointer-events-none">
           <LotusDecoration size={600} color="var(--color-primary)" />
         </div>
         <div className="max-w-6xl mx-auto relative z-10">
           <div className="text-center mb-16">
-            <SectionLabel centered light className="mb-5">
+            <SectionLabel centered className="mb-5">
               Our Healing Philosophy
             </SectionLabel>
             <h2
               className="font-heading mx-auto"
-              style={{ fontWeight: 300, color: "#F4FFEA", maxWidth: "600px" }}
+              style={{ fontWeight: 300, color: "var(--color-dark)", maxWidth: "600px" }}
             >
               Chinese Medicine &amp; Thai Herbal Wisdom
             </h2>
@@ -384,11 +384,11 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}
+              style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}
             >
               <h3
                 className="font-heading mb-5"
-                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-primary)" }}
+                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-primary-dark)" }}
               >
                 Chinese Medicine Philosophy
               </h3>
@@ -396,7 +396,7 @@ export default function HomePage() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "15px",
-                  color: "rgba(244,255,234,0.65)",
+                  color: "var(--color-text-light)",
                   lineHeight: "1.85",
                 }}
               >
@@ -410,11 +410,11 @@ export default function HomePage() {
 
             <div
               className="p-10"
-              style={{ border: "1px solid rgba(172,235,163,0.15)", borderRadius: "20px" }}
+              style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}
             >
               <h3
                 className="font-heading mb-5"
-                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-secondary)" }}
+                style={{ fontSize: "30px", fontWeight: 400, color: "var(--color-secondary-dark)" }}
               >
                 Thai &amp; Chinese Herbal Medicine
               </h3>
@@ -422,7 +422,7 @@ export default function HomePage() {
                 style={{
                   fontFamily: "'Jost', sans-serif",
                   fontSize: "15px",
-                  color: "rgba(244,255,234,0.65)",
+                  color: "var(--color-text-light)",
                   lineHeight: "1.85",
                 }}
               >
@@ -437,15 +437,15 @@ export default function HomePage() {
 
           {/* Philosophy Trinity */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-0">
-            <div className="philosophy-circle" style={{ color: "var(--color-primary)", borderColor: "rgba(172,235,163,0.4)" }}>
+            <div className="philosophy-circle" style={{ color: "var(--color-primary-dark)", borderColor: "var(--color-primary)" }}>
               Balance
             </div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-lotus)", borderColor: "rgba(255,226,226,0.4)" }}>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "var(--color-accent)" }} />
+            <div className="philosophy-circle" style={{ color: "#A06060", borderColor: "rgba(255,180,180,0.7)" }}>
               Healing
             </div>
-            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "rgba(172,235,163,0.3)" }} />
-            <div className="philosophy-circle" style={{ color: "var(--color-secondary)", borderColor: "rgba(204,179,226,0.4)" }}>
+            <div className="hidden sm:block" style={{ width: "40px", height: "1px", background: "var(--color-accent)" }} />
+            <div className="philosophy-circle" style={{ color: "var(--color-secondary-dark)", borderColor: "var(--color-secondary)" }}>
               Beauty
             </div>
           </div>
