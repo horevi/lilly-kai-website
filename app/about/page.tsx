@@ -105,50 +105,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── What We've Built ── */}
-      <section className="py-28 px-6" style={{ background: "#F7FBF5" }}>
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <SectionLabel centered className="mb-5">Our Ecosystem</SectionLabel>
-            <h2 className="font-heading" style={{ fontWeight: 400, color: "var(--color-dark)" }}>
-              What We&apos;ve Built Together
-            </h2>
-            <div className="divider" />
-          </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: "Network of Clinics", desc: "Multiple professional Chinese Medicine clinics serving thousands of patients across Israel and Asia." },
-              { title: "Cosmetic Acupuncture Academy", desc: "Training the next generation of cosmetic acupuncture and Asian herbal medicine practitioners." },
-              { title: "Lilly Kai Skincare Brand", desc: "A curated line of skincare products rooted in Chinese and Thai herbal medicine traditions." },
-              { title: "Koh Phangan Wellness Center", desc: "Our most cherished creation, a healing sanctuary where traditions meet and guests transform." },
-            ].map((item) => (
-              <div
-                key={item.title}
-                className="p-8 text-center"
-                style={{ background: "var(--color-brand-white)", border: "1px solid var(--color-accent)", borderRadius: "20px" }}
-              >
-                <h3
-                  className="font-heading mb-3"
-                  style={{ fontSize: "22px", fontWeight: 400, color: "var(--color-dark)" }}
-                >
-                  {item.title}
-                </h3>
-                <p
-                  style={{
-                    fontFamily: "'Jost', sans-serif",
-                    fontSize: "14px",
-                    color: "var(--color-text-light)",
-                    lineHeight: "1.75",
-                  }}
-                >
-                  {item.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* ── Philosophy ── */}
       <section className="py-28 px-6 relative overflow-hidden" style={{ background: "#F5F0FA" }}>
