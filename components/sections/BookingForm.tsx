@@ -9,6 +9,7 @@ interface BookingItem {
   name: string;
   duration: string;
   price: string;
+  fixedTime?: string;
 }
 
 interface BookingCategory {
@@ -32,8 +33,8 @@ const bookingCategories: BookingCategory[] = [
     category: "Beauty Circles",
     categoryType: "circle",
     items: [
-      { id: "tuesday-circle", name: "Tuesday Morning Circle", duration: "120 min", price: "1,000 THB" },
-      { id: "thursday-circle", name: "Thursday Evening Circle", duration: "120 min", price: "1,000 THB" },
+      { id: "tuesday-circle", name: "Tuesday Morning Circle", duration: "120 min", price: "1,000 THB", fixedTime: "10:00 AM" },
+      { id: "thursday-circle", name: "Thursday Evening Circle", duration: "120 min", price: "1,000 THB", fixedTime: "18:00" },
     ],
   },
   {
@@ -246,11 +247,11 @@ export default function BookingForm({ initialId }: { initialId?: string }) {
                     >
                       <div className="flex items-start justify-between gap-3">
                         <div>
-                          <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", fontWeight: 400, color: "var(--color-dark)", marginBottom: "4px", lineHeight: "1.2" }}>
+                          <div style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", fontWeight: 400, color: "var(--color-dark)", marginBottom: "4px", lineHeight: "1.3" }}>
                             {item.name}
                           </div>
                           <div style={{ fontFamily: "'Jost', sans-serif", fontSize: "12px", color: "var(--color-text-light)", marginBottom: "8px", letterSpacing: "0.04em" }}>
-                            {item.duration}
+                            {item.duration}{item.fixedTime ? ` · ${item.fixedTime}` : ""}
                           </div>
                         </div>
                         <div style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", fontWeight: 600, color: "var(--color-primary-dark)", flexShrink: 0, whiteSpace: "nowrap" }}>
