@@ -57,7 +57,7 @@ const conditions = [
       "Sensitive acne-prone skin",
     ],
     includes:
-      "Chinese Medicine, Tongue Diagnosis, active skincare, Cosmetic Acupuncture, herbal medicine and gentle skin therapies.",
+      "Chinese Medicine, Tongue Diagnosis, Active Skincare, Cosmetic Acupuncture, Herbal Medicine Formulas and Gentle Skin Therapies.",
   },
   {
     title: "Rosacea & Sensitive Skin",
@@ -243,7 +243,7 @@ export default function TreatmentsPage() {
                 fontSize: "clamp(34px, 4.5vw, 52px)",
               }}
             >
-              Skin Concerns We Address
+              Beauty Through Balance
             </h2>
           </div>
 
