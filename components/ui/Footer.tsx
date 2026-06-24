@@ -4,19 +4,24 @@ import Image from "next/image";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/treatments", label: "Treatments" },
-  { href: "/retreats", label: "Retreats" },
   { href: "/book", label: "Book Now" },
   { href: "/contact", label: "Contact" },
 ];
 
 const serviceLinks = [
-  { href: "/treatments#cosmetic-acupuncture", label: "Cosmetic Acupuncture" },
-  { href: "/treatments#holistic-facial", label: "Holistic Facial" },
-  { href: "/treatments#thai-herbal-bath", label: "Thai Herbal Bath" },
-  { href: "/treatments#anti-aging", label: "Anti-Aging Treatment" },
-  { href: "/treatments#signature-3hr", label: "Signature 3-Hour Experience" },
-  { href: "/retreats", label: "Healing Retreats" },
+  { href: "/treatments", label: "Anti Aging & Skin Rejuvenation" },
+  { href: "/treatments", label: "Pigmentation & Uneven Skin Tone" },
+  { href: "/treatments", label: "Acne & Acne Scars" },
+  { href: "/treatments", label: "Rosacea & Sensitive Skin" },
+];
+
+const circleLinks = [
+  { href: "/circles", label: "Tuesday Morning Circle" },
+  { href: "/circles", label: "Thursday Evening Circle" },
+];
+
+const retreatLinks = [
+  { href: "/retreats", label: "Monthly Signature Retreat" },
 ];
 
 export default function Footer() {
@@ -27,7 +32,7 @@ export default function Footer() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Top section */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16"
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-10 pb-16"
           style={{ borderBottom: "1px solid rgba(172,235,163,0.15)" }}>
 
           {/* Brand column */}
@@ -149,7 +154,57 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3">
               {serviceLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="transition-colors duration-300 hover:text-white"
+                    style={{
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "14px",
+                      color: "rgba(244,255,234,0.55)",
+                    }}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Beauty Circles & Retreats */}
+          <div>
+            <h4
+              className="section-label mb-6"
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+            >
+              Beauty Circles
+            </h4>
+            <ul className="space-y-3 mb-8">
+              {circleLinks.map((link) => (
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="transition-colors duration-300 hover:text-white"
+                    style={{
+                      fontFamily: "'Jost', sans-serif",
+                      fontSize: "14px",
+                      color: "rgba(244,255,234,0.55)",
+                    }}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <h4
+              className="section-label mb-4"
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+            >
+              Retreats
+            </h4>
+            <ul className="space-y-3">
+              {retreatLinks.map((link) => (
+                <li key={link.label}>
                   <Link
                     href={link.href}
                     className="transition-colors duration-300 hover:text-white"
@@ -193,7 +248,7 @@ export default function Footer() {
                   color: "rgba(244,255,234,0.55)",
                 }}
               >
-                hello@lillykaiphangan.com
+                contact@lillykaisland.com
               </li>
               <li
                 style={{

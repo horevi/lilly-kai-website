@@ -552,7 +552,7 @@ export default function HomePage() {
               className="font-heading"
               style={{ fontWeight: 400, color: "var(--color-dark)", fontSize: "36px" }}
             >
-              @lillykaiphangan
+              @lillykaiskincare
             </h3>
           </div>
 
