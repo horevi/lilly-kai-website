@@ -225,7 +225,7 @@ export default function Footer() {
               color: "rgba(244,255,234,0.3)",
             }}
           >
-            © 2025 Lilly Kai Wellness Center. All rights reserved.
+            © 2026 Lilly Kai Island Ltd. All rights reserved.
           </p>
           <p
             style={{
