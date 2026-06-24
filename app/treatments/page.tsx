@@ -172,10 +172,23 @@ export default function TreatmentsPage() {
               marginBottom: "28px",
             }}
           >
-            At Lilly Kai Wellness Center, we believe that beautiful skin begins
-            with balance. We combine Chinese Medicine, Tongue Diagnosis, advanced
-            cosmetic techniques and active skincare to understand the root cause
-            of your skin concerns — not just the symptoms.
+            Your body has an incredible ability to heal and restore itself. When
+            you are relaxed, balanced, and thriving, your skin naturally reflects
+            that vitality.
+          </p>
+          <p
+            style={{
+              fontFamily: "'Jost', sans-serif",
+              fontSize: "17px",
+              color: "var(--color-text-light)",
+              lineHeight: "1.9",
+              marginBottom: "28px",
+            }}
+          >
+            At Lilly Kai Wellness Center, we combine Chinese Medicine, tongue
+            diagnosis, cosmetic acupuncture, active skincare, Thai herbal wisdom,
+            advanced technologies, and therapeutic facial massage to address the
+            root cause of your skin concerns, not just the symptoms.
           </p>
           <p
             style={{
@@ -185,11 +198,10 @@ export default function TreatmentsPage() {
               lineHeight: "1.9",
             }}
           >
-            Every treatment at Lilly Kai is different. Some will receive
-            acupuncture. Some will receive herbal medicine. Some will have
-            radiofrequency, LED, or specialized skincare — or all of the above.
-            Your practitioner will assess your skin on the day of your treatment
-            and create a personalized protocol designed specifically for you.
+            Every treatment is fully personalized. Your practitioner will assess
+            your skin and overall wellbeing, then create a treatment plan tailored
+            specifically to your needs using the most suitable combination of
+            therapies and techniques.
           </p>
 
           {/* Pull quote */}
@@ -207,8 +219,7 @@ export default function TreatmentsPage() {
                 lineHeight: "1.5",
               }}
             >
-              &ldquo;Every treatment is personalized<br />
-              to your unique needs.&rdquo;
+              &ldquo;Healthy skin is a reflection of inner balance.&rdquo;
             </p>
           </div>
         </div>
