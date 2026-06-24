@@ -342,17 +342,17 @@ export default function RetreatsPage() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
+              <Link href="/book?id=monthly-retreat" className="btn-primary">
+                Join the Next Retreat
+              </Link>
               <a
                 href="https://wa.me/66638036384"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary"
+                className="btn-outline-dark"
               >
-                Join the Next Retreat
+                Ask via WhatsApp
               </a>
-              <Link href="/contact" className="btn-outline-dark">
-                Learn More
-              </Link>
             </div>
           </div>
 

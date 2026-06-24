@@ -228,7 +228,7 @@ export default function CirclesPage() {
                   ))}
                 </ul>
                 <div className="flex flex-col sm:flex-row gap-3 mt-auto">
-                  <Link href="/book" className="btn-primary" style={{ flex: 1, textAlign: "center" }}>
+                  <Link href="/book?id=tuesday-circle" className="btn-primary" style={{ flex: 1, textAlign: "center" }}>
                     Book Tuesday Circle
                   </Link>
                   <a
@@ -328,7 +328,7 @@ export default function CirclesPage() {
                   ))}
                 </ul>
                 <div className="flex flex-col sm:flex-row gap-3 mt-auto">
-                  <Link href="/book" className="btn-primary" style={{ flex: 1, textAlign: "center" }}>
+                  <Link href="/book?id=thursday-circle" className="btn-primary" style={{ flex: 1, textAlign: "center" }}>
                     Book Thursday Circle
                   </Link>
                   <a

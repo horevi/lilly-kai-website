@@ -10,7 +10,14 @@ export const metadata: Metadata = {
   openGraph: pageMetadata.book.openGraph,
 };
 
-export default function BookPage() {
+export default async function BookPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ id?: string }>;
+}) {
+  const params = await searchParams;
+  const initialId = params.id;
+
   return (
     <>
       {/* Header */}
@@ -54,7 +61,7 @@ export default function BookPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 max-w-7xl mx-auto">
           {/* Main form */}
           <div className="lg:col-span-2">
-            <BookingForm />
+            <BookingForm initialId={initialId} />
           </div>
 
           {/* Sidebar */}
