@@ -311,7 +311,7 @@ export default function BookingForm({ initialId }: { initialId?: string }) {
               <div className="section-label mb-1" style={{ fontSize: "10px", color: "var(--color-text-light)" }}>
                 Selected
               </div>
-              <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "30px", fontWeight: 400, color: "var(--color-dark)", lineHeight: 1.15 }}>
+              <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "22px", fontWeight: 400, color: "var(--color-dark)", lineHeight: 1.2 }}>
                 {selectedItem.name}
               </p>
               <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-primary-dark)", fontWeight: 600, marginTop: "5px", letterSpacing: "0.04em" }}>
@@ -565,7 +565,7 @@ export default function BookingForm({ initialId }: { initialId?: string }) {
               style={{ background: "rgba(172,235,163,0.1)", border: "1px solid var(--color-primary)", borderRadius: "20px" }}
             >
               <div className="section-label mb-1" style={{ fontSize: "10px" }}>Your Booking Summary</div>
-              <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "22px", fontWeight: 400, color: "var(--color-dark)" }}>
+              <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "18px", fontWeight: 400, color: "var(--color-dark)" }}>
                 {selectedItem.name}
               </p>
               <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "14px", color: "var(--color-text-light)", marginTop: "3px" }}>
