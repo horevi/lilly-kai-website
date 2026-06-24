@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { treatments } from "@/lib/treatments";
 
 const timeSlots = ["09:00", "10:30", "12:00", "14:00", "15:30", "17:00"];
 
@@ -25,9 +24,34 @@ export default function BookingForm() {
   const [submitted, setSubmitted] = useState(false);
 
   const days = generateCalendarDays();
-  const bookableTreatments = treatments.filter((t) => !t.price.includes("Contact"));
 
-  const selectedTreatmentData = bookableTreatments.find((t) => t.id === selectedTreatment);
+  const bookingCategories = [
+    {
+      category: "Treatments",
+      items: [
+        { id: "anti-aging-skin", name: "Anti Aging & Skin Rejuvenation", duration: "90 min", price: "3,500 THB" },
+        { id: "pigmentation", name: "Pigmentation & Uneven Skin Tone", duration: "90 min", price: "3,500 THB" },
+        { id: "acne-scars", name: "Acne & Acne Scars", duration: "90 min", price: "3,500 THB" },
+        { id: "rosacea-sensitive", name: "Rosacea & Sensitive Skin", duration: "90 min", price: "3,500 THB" },
+      ],
+    },
+    {
+      category: "Beauty Circles",
+      items: [
+        { id: "tuesday-circle", name: "Tuesday Morning Circle", duration: "120 min", price: "1,000 THB" },
+        { id: "thursday-circle", name: "Thursday Evening Circle", duration: "120 min", price: "1,000 THB" },
+      ],
+    },
+    {
+      category: "Retreats",
+      items: [
+        { id: "monthly-retreat", name: "Monthly Signature Retreat", duration: "4 Days", price: "30,000 THB" },
+      ],
+    },
+  ];
+
+  const allItems = bookingCategories.flatMap((c) => c.items);
+  const selectedTreatmentData = allItems.find((t) => t.id === selectedTreatment);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -131,82 +155,97 @@ export default function BookingForm() {
           >
             Select the treatment you&apos;d like to experience at Lilly Kai Wellness Center.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {bookableTreatments.map((t) => (
-              <button
-                key={t.id}
-                onClick={() => setSelectedTreatment(t.id)}
-                className="text-left p-5 transition-all duration-300"
-                style={{
-                  border: selectedTreatment === t.id
-                    ? "1px solid var(--color-primary)"
-                    : "1px solid var(--color-accent)",
-                  background: selectedTreatment === t.id
-                    ? "rgba(172,235,163,0.1)"
-                    : "transparent",
-                  borderRadius: "20px",
-                  cursor: "pointer",
-                }}
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <div
-                      style={{
-                        fontFamily: "'Cormorant Garamond', serif",
-                        fontSize: "20px",
-                        fontWeight: 400,
-                        color: "var(--color-dark)",
-                        marginBottom: "4px",
-                      }}
-                    >
-                      {t.name}
-                      {t.featured && (
-                        <span className="badge-featured ml-2 align-middle text-xs">Featured</span>
-                      )}
-                    </div>
-                    <div
-                      style={{
-                        fontFamily: "'Jost', sans-serif",
-                        fontSize: "12px",
-                        color: "var(--color-text-light)",
-                        marginBottom: "8px",
-                      }}
-                    >
-                      {t.duration}
-                    </div>
-                  </div>
-                  <div
-                    style={{
-                      fontFamily: "'Cormorant Garamond', serif",
-                      fontSize: "20px",
-                      color: "var(--color-primary)",
-                      fontWeight: 400,
-                      flexShrink: 0,
-                    }}
-                  >
-                    {t.price}
-                  </div>
-                </div>
-                <div
-                  style={{
-                    width: "20px",
-                    height: "20px",
-                    border: `1px solid ${selectedTreatment === t.id ? "var(--color-primary)" : "var(--color-accent)"}`,
-                    borderRadius: "50%",
-                    background: selectedTreatment === t.id ? "var(--color-primary)" : "transparent",
-                    marginTop: "8px",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
+          <div className="space-y-10">
+            {bookingCategories.map((cat, catIndex) => (
+              <div key={cat.category}>
+                {catIndex > 0 && (
+                  <div style={{ height: "1px", background: "var(--color-accent)", marginBottom: "32px" }} />
+                )}
+                <p
+                  className="section-label mb-5"
+                  style={{ fontSize: "11px", color: "var(--color-primary-dark)" }}
                 >
-                  {selectedTreatment === t.id && (
-                    <svg width="10" height="10" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6l3 3 5-5" stroke="var(--color-dark)" strokeWidth="1.5" strokeLinecap="round"/>
-                    </svg>
-                  )}
+                  {cat.category}
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {cat.items.map((t) => (
+                    <button
+                      key={t.id}
+                      onClick={() => setSelectedTreatment(t.id)}
+                      className="text-left p-5 transition-all duration-300"
+                      style={{
+                        border: selectedTreatment === t.id
+                          ? "1px solid var(--color-primary)"
+                          : "1px solid var(--color-accent)",
+                        background: selectedTreatment === t.id
+                          ? "rgba(172,235,163,0.1)"
+                          : "transparent",
+                        borderRadius: "20px",
+                        cursor: "pointer",
+                      }}
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <div
+                            style={{
+                              fontFamily: "'Cormorant Garamond', serif",
+                              fontSize: "20px",
+                              fontWeight: 400,
+                              color: "var(--color-dark)",
+                              marginBottom: "4px",
+                              lineHeight: "1.2",
+                            }}
+                          >
+                            {t.name}
+                          </div>
+                          <div
+                            style={{
+                              fontFamily: "'Jost', sans-serif",
+                              fontSize: "12px",
+                              color: "var(--color-text-light)",
+                              marginBottom: "8px",
+                              letterSpacing: "0.04em",
+                            }}
+                          >
+                            {t.duration}
+                          </div>
+                        </div>
+                        <div
+                          style={{
+                            fontFamily: "'Jost', sans-serif",
+                            fontSize: "14px",
+                            fontWeight: 600,
+                            color: "var(--color-primary-dark)",
+                            flexShrink: 0,
+                            whiteSpace: "nowrap",
+                          }}
+                        >
+                          {t.price}
+                        </div>
+                      </div>
+                      <div
+                        style={{
+                          width: "20px",
+                          height: "20px",
+                          border: `1px solid ${selectedTreatment === t.id ? "var(--color-primary)" : "var(--color-accent)"}`,
+                          borderRadius: "50%",
+                          background: selectedTreatment === t.id ? "var(--color-primary)" : "transparent",
+                          marginTop: "8px",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                      >
+                        {selectedTreatment === t.id && (
+                          <svg width="10" height="10" viewBox="0 0 12 12" fill="none">
+                            <path d="M2 6l3 3 5-5" stroke="var(--color-dark)" strokeWidth="1.5" strokeLinecap="round"/>
+                          </svg>
+                        )}
+                      </div>
+                    </button>
+                  ))}
                 </div>
-              </button>
+              </div>
             ))}
           </div>
           <div className="mt-10 flex justify-end">
