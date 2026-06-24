@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 const conditions = [
   {
     title: "Anti Aging & Skin Rejuvenation",
+    bookingId: "anti-aging-skin",
     tagline: "Restore firmness, elasticity and natural glow.",
     body: "Our anti-aging treatments stimulate collagen production, improve circulation, tone facial muscles and support the skin's natural regenerative processes.",
     image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80",
@@ -30,6 +31,7 @@ const conditions = [
   },
   {
     title: "Pigmentation & Uneven Skin Tone",
+    bookingId: "pigmentation",
     tagline: "A gentle and holistic approach to brighter, more even skin.",
     body: "We focus on reducing visible pigmentation while improving the internal balance that may contribute to discoloration.",
     image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80",
@@ -45,6 +47,7 @@ const conditions = [
   },
   {
     title: "Acne & Acne Scars",
+    bookingId: "acne-scars",
     tagline: "Healing the skin without aggression.",
     body: "We do not believe in traumatizing the skin. Instead, we work to calm inflammation, regulate oil production and support the body's natural healing processes.",
     image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800&q=80",
@@ -61,6 +64,7 @@ const conditions = [
   },
   {
     title: "Rosacea & Sensitive Skin",
+    bookingId: "rosacea-sensitive",
     tagline: "Supporting skin that needs calm, not aggression.",
     body: "Our treatments are designed to reduce inflammation, strengthen the skin barrier and soothe the nervous system.",
     image: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80",
@@ -370,6 +374,14 @@ export default function TreatmentsPage() {
                     >
                       {c.includes}
                     </p>
+
+                    <Link
+                      href={`/book?id=${c.bookingId}`}
+                      className="btn-primary mt-6 w-full justify-center"
+                      style={{ fontSize: "12px", padding: "12px 24px" }}
+                    >
+                      Book This Treatment
+                    </Link>
                   </div>
                 </div>
               </div>
