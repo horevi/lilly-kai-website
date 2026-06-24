@@ -585,20 +585,53 @@ export default function TreatmentsPage() {
           </h2>
           {[
             {
-              q: "What is the best cosmetic acupuncture treatment in Koh Phangan?",
-              a: "Lilly Kai offers the most comprehensive cosmetic acupuncture on Koh Phangan, performed by Ofri Bass, a specialist with over 15 years of experience. Our signature Cosmetic Acupuncture treatment naturally stimulates collagen, tones facial muscles, and restores inner radiance, starting from 2,500 THB.",
+              q: "Why is cosmetic acupuncture recommended?",
+              a: "Cosmetic acupuncture is recommended because it supports the body's natural ability to repair, regenerate, and age gracefully. By improving circulation, stimulating collagen production, reducing inflammation, and promoting overall balance, it helps enhance skin health from within rather than simply treating surface symptoms.",
+              a2: "At Lilly Kai, we offer one of the most comprehensive cosmetic acupuncture experiences on Koh Phangan. Treatments are developed by Ofri Bass, a Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of experience. Together with our skilled team of aestheticians and acupuncturists, we combine cosmetic acupuncture, facial massage, active skincare, and holistic diagnosis to create natural, long lasting results that support both beauty and wellbeing.",
             },
             {
               q: "How many sessions of cosmetic acupuncture do I need?",
-              a: "For acute concerns or a single occasion, one session delivers noticeable results. For lasting transformation, particularly for anti-aging, pigmentation, or acne, a course of 6–10 sessions is recommended. Our practitioners will advise you personally based on your skin and health goals.",
+              a: "For a special event or immediate glow, one session can deliver noticeable results. For long-term improvements in skin quality, firmness, pigmentation, or acne, we typically recommend a series of 6–10 treatments.",
             },
             {
               q: "What should I expect during my first treatment?",
-              a: "Your first visit begins with a comprehensive consultation; we want to understand your health history, skin concerns, and wellness goals. Your treatment is then tailored specifically to you. Most guests feel deeply relaxed during and after their session, with a natural glow that builds over subsequent visits.",
+              a: "Your first visit begins with a consultation and assessment. We evaluate your skin, health history, lifestyle, and goals before creating a treatment tailored specifically to you. Most guests leave feeling deeply relaxed, refreshed, and visibly radiant.",
             },
             {
               q: "Are the treatments suitable for men?",
-              a: "Absolutely. Chinese Medicine and Thai herbal healing are for everyone. Many of our male guests visit for stress support, full-body acupuncture, skin health, and the herbal healing bath. All treatments are available to all genders.",
+              a: "Absolutely. Our treatments are designed for all genders and ages. Many male guests visit for stress relief, skin health, facial rejuvenation, pain management, and overall wellness.",
+            },
+            {
+              q: "Do I need cosmetic acupuncture to see results?",
+              a: "Not at all. While cosmetic acupuncture is one of our specialties, many guests achieve beautiful results through a combination of facial massage, active skincare, herbal therapies, advanced technologies, and holistic treatments.",
+            },
+            {
+              q: "Can you help with acne, pigmentation, rosacea, and sensitive skin?",
+              a: "Yes. We regularly work with a wide range of skin concerns including acne, hormonal breakouts, pigmentation, redness, rosacea, dehydration, premature aging, and loss of elasticity.",
+            },
+            {
+              q: "What makes Lilly Kai different from a regular facial?",
+              a: "We look beyond the skin. Every treatment considers the connection between stress, digestion, hormones, circulation, sleep, and skin health, allowing us to create more personalized and lasting results.",
+            },
+            {
+              q: "Is cosmetic acupuncture painful?",
+              a: "Most people are surprised by how comfortable it is. The needles used for cosmetic acupuncture are extremely fine, and many guests find the treatment deeply relaxing.",
+            },
+            {
+              q: "Can I have a treatment while on holiday?",
+              a: "Yes. Many visitors enjoy a single treatment during their stay and leave with a visible glow. If you're staying longer, we can create a personalized treatment plan for your time on Koh Phangan.",
+            },
+            {
+              q: "How do I know which treatment is right for me?",
+              a: "You don't need to. Simply book your appointment and our practitioners will guide you toward the most suitable treatment based on your skin, health, and goals on the day of your visit.",
+            },
+            {
+              q: "Do you combine different therapies in one session?",
+              a: "Yes. Depending on your needs, your treatment may include cosmetic acupuncture, traditional acupuncture, facial massage, Thai herbal therapies, active skincare, LED therapy, advanced technologies, and wellness practices.",
+            },
+            {
+              q: "Can treatments help with stress and emotional wellbeing as well as skin health?",
+              a: "Absolutely. In Chinese Medicine, beauty and wellbeing are deeply connected. Many guests notice improvements not only in their skin, but also in sleep quality, energy levels, mood, and overall balance.",
             },
           ].map((item, i) => (
             <div
@@ -622,6 +655,19 @@ export default function TreatmentsPage() {
               >
                 {item.a}
               </p>
+              {"a2" in item && (
+                <p
+                  style={{
+                    fontFamily: "'Jost', sans-serif",
+                    fontSize: "15px",
+                    color: "var(--color-text-light)",
+                    lineHeight: "1.8",
+                    marginTop: "12px",
+                  }}
+                >
+                  {item.a2}
+                </p>
+              )}
             </div>
           ))}
         </div>
