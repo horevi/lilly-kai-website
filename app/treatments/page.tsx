@@ -101,7 +101,7 @@ export default function TreatmentsPage() {
         {/* Overlay */}
         <div
           className="absolute inset-0"
-          style={{ background: "rgba(68,88,53,0.58)" }}
+          style={{ background: "rgba(20,15,10,0.52)" }}
         />
 
         {/* Content */}

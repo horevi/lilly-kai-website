@@ -19,8 +19,8 @@ export default function HomePage() {
       {/* ── Section 1: Hero ── */}
       <section className="relative w-full overflow-hidden" style={{ height: "100svh", minHeight: "600px" }}>
         <Image
-          src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1800&q=85"
-          alt="Serene wellness sanctuary with tropical nature and lotus flowers, Koh Phangan Thailand"
+          src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1800&q=85"
+          alt="Luxury wellness sanctuary with warm candlelit spa setting, Koh Phangan Thailand"
           fill
           priority
           className="object-cover"
