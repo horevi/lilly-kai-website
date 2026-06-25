@@ -561,11 +561,11 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mb-10">
             {[
-              "https://images.unsplash.com/photo-1552693673-1bf958298935?w=500&q=80",
+              "/images/Sauna.png",
               "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&q=80",
-              "https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=500&q=80",
+              "/images/Shala.png",
               "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=500&q=80",
-              "https://images.unsplash.com/photo-1611695434398-4f4b330623e6?w=500&q=80",
+              "/images/Treatment1.png",
               "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80",
             ].map((src, i) => (
               <div
