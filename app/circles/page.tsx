@@ -34,7 +34,7 @@ export default function CirclesPage() {
       {/* ── Hero ── */}
       <section className="relative overflow-hidden flex items-end" style={{ height: "82vh", minHeight: "580px" }}>
         <Image
-          src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1600&q=85"
+          src="/images/Beauty Circle.png"
           alt="Beauty Circles — intimate women's gatherings at Lilly Kai Wellness Center"
           fill
           className="object-cover"
