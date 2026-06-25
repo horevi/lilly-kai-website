@@ -114,126 +114,6 @@ export default function RetreatsPage() {
         </div>
       </section>
 
-      {/* ─── Host Your Retreat ─────────────────────────────────── */}
-      <section className="py-0" style={{ background: "var(--color-brand-white)" }}>
-        <div
-          className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden"
-          style={{ minHeight: "620px" }}
-        >
-          {/* Image */}
-          <div className="relative" style={{ minHeight: "420px" }}>
-            <Image
-              src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=80"
-              alt="Beautiful treatment space at Lilly Kai Wellness Center for retreat hosting"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-            />
-            <div
-              className="absolute inset-0"
-              style={{ background: "rgba(68,88,53,0.12)" }}
-            />
-          </div>
-
-          {/* Text */}
-          <div
-            className="p-12 lg:p-16 flex flex-col justify-center"
-            style={{ background: "var(--color-brand-white)" }}
-          >
-            <SectionLabel className="mb-4">For Retreat Leaders</SectionLabel>
-            <h2
-              className="font-heading mb-5"
-              style={{
-                fontWeight: 400,
-                color: "var(--color-dark)",
-                fontSize: "clamp(28px, 3.5vw, 42px)",
-                lineHeight: 1.2,
-              }}
-            >
-              Host Your Retreat
-              <br />
-              With Us
-            </h2>
-            <p
-              className="mb-4"
-              style={{
-                fontFamily: "'Jost', sans-serif",
-                fontSize: "15px",
-                color: "var(--color-text-light)",
-                lineHeight: "1.85",
-              }}
-            >
-              Are you a wellness professional, therapist, yoga teacher or
-              community leader? We would love to collaborate.
-            </p>
-            <p
-              className="mb-7"
-              style={{
-                fontFamily: "'Jost', sans-serif",
-                fontSize: "15px",
-                color: "var(--color-text-light)",
-                lineHeight: "1.85",
-              }}
-            >
-              Together, we can create the perfect retreat experience for your
-              community. We offer:
-            </p>
-
-            <ul className="mb-8 space-y-3">
-              {hostOffers.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-start gap-3"
-                  style={{
-                    fontFamily: "'Jost', sans-serif",
-                    fontSize: "14px",
-                    color: "var(--color-brand-text)",
-                    lineHeight: "1.6",
-                  }}
-                >
-                  <span
-                    style={{
-                      color: "var(--color-primary-dark)",
-                      fontWeight: 700,
-                      flexShrink: 0,
-                      marginTop: "1px",
-                    }}
-                  >
-                    ✓
-                  </span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-
-            <p
-              className="font-heading italic mb-8"
-              style={{
-                fontSize: "18px",
-                fontWeight: 300,
-                color: "var(--color-dark)",
-              }}
-            >
-              Let&apos;s create something meaningful together.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-              <a
-                href="https://wa.me/66638036384"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-              >
-                Let&apos;s Talk on WhatsApp
-              </a>
-              <Link href="/contact" className="btn-outline-dark">
-                Send an Enquiry
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* ─── Monthly Signature Retreat ──────────────────────────── */}
       <section className="py-0" style={{ background: "#F7FBF5" }}>
         <div
@@ -359,17 +239,136 @@ export default function RetreatsPage() {
           {/* Image */}
           <div className="relative lg:order-2" style={{ minHeight: "420px" }}>
             <Image
-              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=80"
+              src="/images/Sauna.png"
               alt="Monthly signature healing retreat at Lilly Kai — women's wellness immersion in Koh Phangan"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
-            {/* Subtle overlay for depth */}
             <div
               className="absolute inset-0"
               style={{ background: "rgba(68,88,53,0.08)" }}
             />
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Host Your Retreat ─────────────────────────────────── */}
+      <section className="py-0" style={{ background: "var(--color-brand-white)" }}>
+        <div
+          className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden"
+          style={{ minHeight: "620px" }}
+        >
+          {/* Image */}
+          <div className="relative" style={{ minHeight: "420px" }}>
+            <Image
+              src="/images/Shala.png"
+              alt="Beautiful treatment space at Lilly Kai Wellness Center for retreat hosting"
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+            <div
+              className="absolute inset-0"
+              style={{ background: "rgba(68,88,53,0.12)" }}
+            />
+          </div>
+
+          {/* Text */}
+          <div
+            className="p-12 lg:p-16 flex flex-col justify-center"
+            style={{ background: "var(--color-brand-white)" }}
+          >
+            <SectionLabel className="mb-4">For Retreat Leaders</SectionLabel>
+            <h2
+              className="font-heading mb-5"
+              style={{
+                fontWeight: 400,
+                color: "var(--color-dark)",
+                fontSize: "clamp(28px, 3.5vw, 42px)",
+                lineHeight: 1.2,
+              }}
+            >
+              Host Your Retreat
+              <br />
+              With Us
+            </h2>
+            <p
+              className="mb-4"
+              style={{
+                fontFamily: "'Jost', sans-serif",
+                fontSize: "15px",
+                color: "var(--color-text-light)",
+                lineHeight: "1.85",
+              }}
+            >
+              Are you a wellness professional, therapist, yoga teacher or
+              community leader? We would love to collaborate.
+            </p>
+            <p
+              className="mb-7"
+              style={{
+                fontFamily: "'Jost', sans-serif",
+                fontSize: "15px",
+                color: "var(--color-text-light)",
+                lineHeight: "1.85",
+              }}
+            >
+              Together, we can create the perfect retreat experience for your
+              community. We offer:
+            </p>
+
+            <ul className="mb-8 space-y-3">
+              {hostOffers.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-3"
+                  style={{
+                    fontFamily: "'Jost', sans-serif",
+                    fontSize: "14px",
+                    color: "var(--color-brand-text)",
+                    lineHeight: "1.6",
+                  }}
+                >
+                  <span
+                    style={{
+                      color: "var(--color-primary-dark)",
+                      fontWeight: 700,
+                      flexShrink: 0,
+                      marginTop: "1px",
+                    }}
+                  >
+                    ✓
+                  </span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            <p
+              className="font-heading italic mb-8"
+              style={{
+                fontSize: "18px",
+                fontWeight: 300,
+                color: "var(--color-dark)",
+              }}
+            >
+              Let&apos;s create something meaningful together.
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-4">
+              <a
+                href="https://wa.me/66638036384"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                Let&apos;s Talk on WhatsApp
+              </a>
+              <Link href="/contact" className="btn-outline-dark">
+                Send an Enquiry
+              </Link>
+            </div>
           </div>
         </div>
       </section>

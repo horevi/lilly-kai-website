@@ -318,7 +318,7 @@ export default function HomePage() {
             <div className="relative" style={{ height: "560px" }}>
               <div className="absolute inset-0 overflow-hidden" style={{ borderRadius: "20px" }}>
                 <Image
-                  src="/images/Sauna.png"
+                  src="/images/Treatment Room.png"
                   alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
                   fill
                   className="object-cover"
