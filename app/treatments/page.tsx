@@ -50,7 +50,7 @@ const conditions = [
     bookingId: "acne-scars",
     tagline: "Healing the skin without aggression.",
     body: "We do not believe in traumatizing the skin. Instead, we work to calm inflammation, regulate oil production and support the body's natural healing processes.",
-    image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800&q=80",
+    image: "/images/ChatGPT Image Jun 25, 2026 at 12_45_10 PM.png",
     imageAlt: "Gentle acne and scar treatment",
     helps: [
       "Active acne",
@@ -88,19 +88,13 @@ export default function TreatmentsPage() {
         className="relative"
         style={{ height: "85vh", minHeight: "520px" }}
       >
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster="https://images.unsplash.com/photo-1552693673-1bf958298935?w=1600&q=80"
-          className="absolute inset-0 w-full h-full object-cover"
-        >
-          <source
-            src="https://videos.pexels.com/video-files/3195537/3195537-hd_1280_720_25fps.mp4"
-            type="video/mp4"
-          />
-        </video>
+        <Image
+          src="/images/Treatment1.png"
+          alt="Lilly Kai Wellness Center treatments — holistic skin and healing therapies in Koh Phangan"
+          fill
+          className="object-cover"
+          priority
+        />
 
         {/* Overlay */}
         <div
