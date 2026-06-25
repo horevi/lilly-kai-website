@@ -19,7 +19,7 @@ export default function HomePage() {
       {/* ── Section 1: Hero ── */}
       <section className="relative w-full overflow-hidden" style={{ height: "100svh", minHeight: "600px" }}>
         <Image
-          src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1800&q=85"
+          src="/images/Bath.png"
           alt="Luxury wellness sanctuary with warm candlelit spa setting, Koh Phangan Thailand"
           fill
           priority
@@ -230,6 +230,7 @@ export default function HomePage() {
                 price: "3,000 THB",
                 href: "/treatments",
                 image: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80",
+                overlay: true,
               },
               {
                 title: "Retreats",
@@ -239,6 +240,7 @@ export default function HomePage() {
                 price: "30,000 THB",
                 href: "/retreats",
                 image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+                overlay: true,
               },
               {
                 title: "Beauty Circles",
@@ -248,6 +250,7 @@ export default function HomePage() {
                 price: "1,000 THB",
                 href: "/circles",
                 image: "/images/Beauty Circle.png",
+                overlay: false,
               },
             ].map((item) => (
               <div
@@ -264,7 +267,7 @@ export default function HomePage() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 card-img-overlay" />
+                  {item.overlay && <div className="absolute inset-0 card-img-overlay" />}
                 </div>
                 <div className="p-7 flex flex-col flex-1">
                   <h3
@@ -315,7 +318,7 @@ export default function HomePage() {
             <div className="relative" style={{ height: "560px" }}>
               <div className="absolute inset-0 overflow-hidden" style={{ borderRadius: "20px" }}>
                 <Image
-                  src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80"
+                  src="/images/Sauna.png"
                   alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
                   fill
                   className="object-cover"
