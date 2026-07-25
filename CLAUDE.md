@@ -109,11 +109,40 @@ Inspired by: SHA Wellness Clinic, Aman Wellness, COMO Shambhala.
 ## Critical Rules — Always Follow
 1. **Never rebuild** the whole site — only change what is specifically requested
 2. **Always maintain** the luxury, calm, feminine brand feel
-3. **WhatsApp floating button** must appear on every single page
+3. **WhatsApp floating button** must appear on every single page — **except** the
+   `/coming-soon` cover page while `COMING_SOON` mode is active (see below). That
+   page deliberately has no nav, footer, WhatsApp button, or contact info, by
+   explicit owner instruction (site isn't operational yet).
 4. **Mobile first** — never break mobile responsiveness
 5. **Before any change** — read the relevant file first, then explain what you'll do
 6. **Images** — all go in `/public/images/` with descriptive names (no spaces)
 7. **Git** — remind the user to commit before making changes
+
+---
+
+## "Coming Soon" Cover Page (added 2026-07-25)
+
+The wellness center isn't operational yet, so the live site currently shows a
+cover page instead of the real site — **the real site is fully intact underneath,
+untouched.**
+
+**Mechanism:** `middleware.ts` (project root) intercepts every request and, when
+`COMING_SOON = true`, transparently rewrites it to `app/coming-soon/page.tsx`
+(URL bar still shows the real domain/path). `app/layout.tsx` reads an
+`x-coming-soon` header set by the middleware and skips rendering `Navigation`,
+`Footer`, `FloatingWhatsApp`, and the JSON-LD business schema (which contains
+phone/social links) whenever it's set — so the cover page has zero contact info,
+as required.
+
+**To take the cover down and show the real site** (a plain-language request like
+"remove the coming soon page" / "go live" should be handled this way, no further
+planning needed):
+1. Open `middleware.ts`, change `const COMING_SOON = true;` to `false`.
+2. Commit and `git push` to `main`.
+3. Vercel auto-deploys from `main` — real site is live within ~1 minute.
+
+No files need to be restored, deleted, or rebuilt — this is the entire procedure.
+To bring the cover back later, flip it back to `true` the same way.
 
 ---
 

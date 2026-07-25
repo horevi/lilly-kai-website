@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Jost, Open_Sans, Great_Vibes } from "next/font/google";
+import { headers } from "next/headers";
 import "./globals.css";
 import Navigation from "@/components/ui/Navigation";
 import Footer from "@/components/ui/Footer";
@@ -37,11 +38,13 @@ const greatVibes = Great_Vibes({
 
 export const metadata: Metadata = defaultMetadata;
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const isComingSoon = (await headers()).get("x-coming-soon") === "1";
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "HealthAndBeautyBusiness",
@@ -69,19 +72,21 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${cormorant.variable} ${jost.variable} ${openSans.variable} ${greatVibes.variable}`}>
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        {!isComingSoon && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          />
+        )}
       </head>
       <body
         className="min-h-screen flex flex-col"
         style={{ background: "var(--color-white)", color: "var(--color-text)" }}
       >
-        <Navigation />
+        {!isComingSoon && <Navigation />}
         <main className="flex-1">{children}</main>
-        <Footer />
-        <FloatingWhatsApp />
+        {!isComingSoon && <Footer />}
+        {!isComingSoon && <FloatingWhatsApp />}
       </body>
     </html>
   );
