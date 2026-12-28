@@ -9,7 +9,7 @@ import type { NextRequest } from "next/server";
  * To go live on launch day: change this to false, commit, and push.
  * Nothing else needs to change — no pages are deleted or modified.
  */
-const COMING_SOON = true;
+const COMING_SOON = false;
 
 export function middleware(request: NextRequest) {
   if (!COMING_SOON) {
