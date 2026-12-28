@@ -555,7 +555,7 @@ export default function HomePage() {
               className="font-heading"
               style={{ fontWeight: 400, color: "var(--color-dark)", fontSize: "36px" }}
             >
-              @lillykaiskincare
+              @lilly_kai_island
             </h3>
           </div>
 
@@ -588,7 +588,7 @@ export default function HomePage() {
 
           <div className="text-center">
             <a
-              href="https://www.instagram.com/lillykaiskincare/"
+              href="https://www.instagram.com/lilly_kai_island/"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline-dark"
