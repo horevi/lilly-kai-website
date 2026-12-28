@@ -59,7 +59,7 @@ export default function HomePage() {
               lineHeight: "1.8",
             }}
           >
-            A healing sanctuary for skin, body and soul, blending Cosmetic Acupuncture, Chinese Medicine, Thai Herbalism and Bioactive Skincare on the magical island of Koh Phangan.
+            A healing sanctuary for skin, body and soul, blending Acupressure, Chinese Medicine, Thai Herbalism and Bioactive Skincare on the magical island of Koh Phangan.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
@@ -224,7 +224,7 @@ export default function HomePage() {
             {[
               {
                 title: "Personalized Treatments",
-                desc: "Holistic healing experiences combining Chinese Medicine, Cosmetic Acupuncture, Thai Herbalism, bioactive skincare and advanced technologies, tailored to your unique needs.",
+                desc: "Holistic healing experiences combining Chinese Medicine, Acupressure, Thai Herbalism, bioactive skincare and advanced technologies, tailored to your unique needs.",
                 duration: "90 min",
                 from: null,
                 price: "3,000 THB",
@@ -319,7 +319,7 @@ export default function HomePage() {
               <div className="absolute inset-0 overflow-hidden" style={{ borderRadius: "20px" }}>
                 <Image
                   src="/images/Treatment Room.png"
-                  alt="Ofri Bass, co-founder of Lilly Kai Wellness Center performing cosmetic acupuncture in Koh Phangan Thailand"
+                  alt="Ofri Bass, co-founder of Lilly Kai Wellness Center giving a treatment in Koh Phangan Thailand"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -375,7 +375,7 @@ export default function HomePage() {
                   lineHeight: "1.85",
                 }}
               >
-                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Ofri Bass</strong>, a Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of clinical experience.{" "}
+                <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Ofri Bass</strong>, a Chinese Medicine practitioner and skin specialist with over 15 years of clinical experience.{" "}
                 <strong style={{ color: "var(--color-dark)", fontWeight: 500 }}>Wan</strong>, a visionary Thai healer whose knowledge of traditional Thai herbal medicine was passed down through generations.
               </p>
               <Link href="/about" className="btn-outline-dark">
@@ -433,7 +433,7 @@ export default function HomePage() {
                 Health is balance. When energy flows freely through the meridians, the body
                 heals naturally. Chinese Medicine treats the root cause, not just the symptoms,
                 understanding that every physical manifestation reflects an inner imbalance
-                seeking resolution. Through acupuncture, herbal medicine, and lifestyle wisdom,
+                seeking resolution. Through acupressure, herbal medicine, and lifestyle wisdom,
                 we support the body&apos;s own intelligence to restore harmony.
               </p>
             </div>
