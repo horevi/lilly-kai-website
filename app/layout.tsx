@@ -6,6 +6,7 @@ import Navigation from "@/components/ui/Navigation";
 import Footer from "@/components/ui/Footer";
 import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
 import { defaultMetadata } from "@/lib/metadata";
+import { siteUrl } from "@/lib/site";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -47,25 +48,57 @@ export default async function RootLayout({
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "HealthAndBeautyBusiness",
-    name: "Lilly Kai Wellness Center",
-    description:
-      "A luxury healing sanctuary on Koh Phangan combining Chinese Medicine and Thai healing traditions. Cosmetic acupuncture, herbal baths, retreats & more.",
-    url: "https://www.lillykaiphangan.com",
-    telephone: "+66-XX-XXX-XXXX",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Koh Phangan",
-      addressRegion: "Surat Thani",
-      postalCode: "84280",
-      addressCountry: "TH",
-    },
-    priceRange: "2500-6000 THB",
-    openingHours: "Mo-Su 09:00-18:00",
-    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80",
-    sameAs: [
-      "https://www.instagram.com/lillykaiskincare/",
-      "https://facebook.com/lillykaiwellness",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: siteUrl,
+        name: "Lilly Kai Wellness Center",
+        inLanguage: "en",
+        publisher: { "@id": `${siteUrl}/#business` },
+      },
+      {
+        "@type": "HealthAndBeautyBusiness",
+        "@id": `${siteUrl}/#business`,
+        name: "Lilly Kai Wellness Center",
+        alternateName: "Lilly Kai Island",
+        description:
+          "Wellness center in Koh Phangan, Thailand, offering personalized facials, cosmetic acupuncture, Chinese Medicine, Thai herbal baths, beauty circles and small retreats.",
+        url: siteUrl,
+        logo: `${siteUrl}/Logo/LK_LOGO_425C.png`,
+        telephone: "+66638036384",
+        email: "contact@lillykaisland.com",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Koh Phangan",
+          addressRegion: "Surat Thani",
+          postalCode: "84280",
+          addressCountry: "TH",
+        },
+        areaServed: { "@type": "Place", name: "Koh Phangan, Thailand" },
+        founder: [
+          {
+            "@type": "Person",
+            name: "Ofri Bass",
+            jobTitle: "Chinese Medicine Practitioner",
+          },
+          { "@type": "Person", name: "Waraporn Saengkongsuwan", alternateName: "Wan" },
+        ],
+        knowsAbout: [
+          "Facial treatments",
+          "Cosmetic acupuncture",
+          "Chinese Medicine",
+          "Thai herbal medicine",
+          "Skincare",
+          "Wellness retreats",
+        ],
+        priceRange: "2500-6000 THB",
+        openingHours: "Mo-Su 09:00-18:00",
+        sameAs: [
+          "https://www.instagram.com/lilly_kai_island/",
+          "https://facebook.com/lillykaiwellness",
+        ],
+      },
     ],
   };
 

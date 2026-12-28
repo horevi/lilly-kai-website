@@ -72,8 +72,8 @@ export default function ContactPage() {
               {[
                 {
                   label: "Instagram",
-                  value: "@lillykaiskincare",
-                  href: "https://www.instagram.com/lillykaiskincare/",
+                  value: "@lilly_kai_island",
+                  href: "https://www.instagram.com/lilly_kai_island/",
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>

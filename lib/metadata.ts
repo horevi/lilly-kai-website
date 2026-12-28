@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { siteUrl } from "@/lib/site";
 
-const siteUrl = "https://www.lillykaiphangan.com";
 const defaultImage = "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80";
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  // "./" resolves to each page's own path
+  alternates: { canonical: "./" },
   title: {
     default: "Lilly Kai Wellness Center | Healing Sanctuary in Koh Phangan, Thailand",
     template: "%s | Lilly Kai Wellness Center",
@@ -37,10 +39,13 @@ export const defaultMetadata: Metadata = {
 
 export const pageMetadata = {
   home: {
-    title: "Lilly Kai Wellness Center | Ancient Wisdom. Modern Wellness. Koh Phangan.",
+    title: { absolute: "Koh Phangan Wellness Center & Facials | Lilly Kai" },
     description:
-      "Where ancient Chinese Medicine meets Thai healing traditions. Experience transformative treatments, herbal baths & wellness retreats on the magical island of Koh Phangan, Thailand.",
+      "Wellness center in Koh Phangan, Thailand: personalized facials, cosmetic acupuncture, Chinese Medicine, Thai herbal baths and small retreats.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/",
       title: "Lilly Kai Wellness Center | Healing Sanctuary in Koh Phangan",
       description:
         "A luxury healing sanctuary combining Chinese Medicine & Thai herbal traditions on Koh Phangan, Thailand.",
@@ -48,10 +53,13 @@ export const pageMetadata = {
     },
   },
   about: {
-    title: "Our Story | Lilly Kai Wellness Center",
+    title: { absolute: "Our Story: Ofri Bass & Wan | Lilly Kai Koh Phangan" },
     description:
-      "Meet Ofri Bass and Wan — the two women behind Lilly Kai Wellness Center. Discover how two healing traditions and one shared dream created Koh Phangan's most intentional wellness sanctuary.",
+      "Meet Ofri Bass, Chinese Medicine practitioner, and Wan, who grew up with Thai herbal medicine. The two founders of Lilly Kai in Koh Phangan.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/about",
       title: "Our Story | Lilly Kai Wellness Center",
       description:
         "Two women. Two traditions. One dream. The story behind Lilly Kai Wellness Center in Koh Phangan, Thailand.",
@@ -65,10 +73,13 @@ export const pageMetadata = {
     },
   },
   treatments: {
-    title: "Treatments | Chinese Medicine & Thai Healing",
+    title: { absolute: "Facials & Cosmetic Acupuncture in Koh Phangan" },
     description:
-      "Explore cosmetic acupuncture, holistic facials, Thai herbal baths, acupuncture, and wellness treatments at Lilly Kai Wellness Center in Koh Phangan. From 2,500 THB.",
+      "Personalized facials in Koh Phangan combining cosmetic acupuncture, active skincare, facial massage and Thai herbs. No two faces are the same.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/treatments",
       title: "Treatments | Lilly Kai Wellness Center",
       description:
         "From cosmetic acupuncture to Thai herbal healing baths — every treatment is a journey designed to restore, renew and reconnect.",
@@ -82,10 +93,13 @@ export const pageMetadata = {
     },
   },
   retreats: {
-    title: "Healing Retreats in Koh Phangan | Lilly Kai",
+    title: { absolute: "Wellness Retreats in Koh Phangan | Lilly Kai" },
     description:
-      "Immersive multi-day healing retreats in Koh Phangan combining Chinese Medicine, Thai healing rituals, herbal medicine, meditation, and sacred beauty rituals.",
+      "Small wellness retreats in Koh Phangan with Chinese Medicine, herbal baths, meditation and skin rituals, and a space to host your own retreat.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/retreats",
       title: "Healing Retreats | Lilly Kai Wellness Center",
       description:
         "Immersive multi-day retreats for body, skin, and spirit — on the magical island of Koh Phangan, Thailand.",
@@ -99,10 +113,13 @@ export const pageMetadata = {
     },
   },
   book: {
-    title: "Book a Treatment | Lilly Kai Wellness Center",
+    title: { absolute: "Book a Facial or Treatment | Lilly Kai Koh Phangan" },
     description:
-      "Book your healing treatment at Lilly Kai Wellness Center in Koh Phangan. Cosmetic acupuncture, herbal baths, Chinese Medicine & more. Confirmation via WhatsApp within 2 hours.",
+      "Book a facial, cosmetic acupuncture, herbal bath or Chinese Medicine session at Lilly Kai in Koh Phangan. We confirm by WhatsApp.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/book",
       title: "Book a Treatment | Lilly Kai Wellness Center",
       description:
         "Reserve your treatment at Lilly Kai Wellness Center, Koh Phangan. We confirm via WhatsApp within 2 hours.",
@@ -110,10 +127,13 @@ export const pageMetadata = {
     },
   },
   shop: {
-    title: "Shop | Lilly Kai Skincare & Herbal Products",
+    title: { absolute: "Herbal Skincare Shop | Lilly Kai Koh Phangan" },
     description:
-      "Handcrafted herbal skincare, Thai herbal remedies, healing bath kits, and wellness essentials — made in Thailand, coming soon worldwide.",
+      "Herbal skincare and wellness products from Lilly Kai in Koh Phangan, Thailand. The shop is coming soon.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/shop",
       title: "Shop | Lilly Kai Wellness Center",
       description:
         "Handcrafted herbal skincare & wellness essentials from Koh Phangan, Thailand. Coming soon.",
@@ -121,10 +141,13 @@ export const pageMetadata = {
     },
   },
   circles: {
-    title: "Beauty Circles | Lilly Kai Wellness Center",
+    title: { absolute: "Beauty Circles for Women in Koh Phangan | Lilly Kai" },
     description:
-      "Join our intimate Beauty Circles — group skincare rituals, Chinese Medicine wisdom, herbal teas, meditation and meaningful connection. Every Tuesday and Thursday in Koh Phangan.",
+      "Small beauty circles for women in Koh Phangan: group skincare rituals, facial massage, Chinese Medicine, herbal tea and conversation.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/circles",
       title: "Beauty Circles | Lilly Kai Wellness Center",
       description:
         "Intimate women's gatherings combining group treatments, skincare rituals, Chinese Medicine and heartfelt conversations. Koh Phangan, Thailand.",
@@ -132,10 +155,13 @@ export const pageMetadata = {
     },
   },
   contact: {
-    title: "Contact & Find Us | Lilly Kai Wellness Center, Koh Phangan",
+    title: { absolute: "Contact Lilly Kai Wellness Center, Koh Phangan" },
     description:
-      "Get in touch with Lilly Kai Wellness Center in Koh Phangan, Thailand. Chat on WhatsApp, send an email, or fill in our contact form. We respond within 2 hours.",
+      "Contact Lilly Kai Wellness Center in Koh Phangan, Thailand by WhatsApp, email or the contact form, and see how to reach the island.",
     openGraph: {
+      type: "website" as const,
+      siteName: "Lilly Kai Wellness Center",
+      url: "/contact",
       title: "Contact | Lilly Kai Wellness Center",
       description:
         "Reach Lilly Kai Wellness Center in Koh Phangan, Thailand. WhatsApp is our fastest channel — we respond within 2 hours.",

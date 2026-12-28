@@ -77,7 +77,7 @@ export default function Footer() {
             {/* Social icons */}
             <div className="flex gap-4">
               <a
-                href="https://www.instagram.com/lillykaiskincare/"
+                href="https://www.instagram.com/lilly_kai_island/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:opacity-100"
@@ -119,12 +119,12 @@ export default function Footer() {
 
           {/* Navigation */}
           <div>
-            <h4
+            <p
               className="section-label mb-6"
-              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px", lineHeight: 1.15 }}
             >
               Navigation
-            </h4>
+            </p>
             <ul className="space-y-3">
               {navLinks.map((link) => (
                 <li key={link.href}>
@@ -146,12 +146,12 @@ export default function Footer() {
 
           {/* Treatments */}
           <div>
-            <h4
+            <p
               className="section-label mb-6"
-              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px", lineHeight: 1.15 }}
             >
               Treatments
-            </h4>
+            </p>
             <ul className="space-y-3">
               {serviceLinks.map((link) => (
                 <li key={link.label}>
@@ -173,12 +173,12 @@ export default function Footer() {
 
           {/* Beauty Circles & Retreats */}
           <div>
-            <h4
+            <p
               className="section-label mb-6"
-              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px", lineHeight: 1.15 }}
             >
               Beauty Circles
-            </h4>
+            </p>
             <ul className="space-y-3 mb-8">
               {circleLinks.map((link) => (
                 <li key={link.label}>
@@ -196,12 +196,12 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <h4
+            <p
               className="section-label mb-4"
-              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px", lineHeight: 1.15 }}
             >
               Retreats
-            </h4>
+            </p>
             <ul className="space-y-3">
               {retreatLinks.map((link) => (
                 <li key={link.label}>
@@ -223,12 +223,12 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4
+            <p
               className="section-label mb-6"
-              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px" }}
+              style={{ color: "rgba(172,235,163,0.9)", fontSize: "11px", lineHeight: 1.15 }}
             >
               Contact
-            </h4>
+            </p>
             <ul className="space-y-4">
               <li>
                 <a
