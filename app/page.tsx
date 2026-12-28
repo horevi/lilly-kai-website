@@ -5,6 +5,8 @@ import { pageMetadata } from "@/lib/metadata";
 import SectionLabel from "@/components/ui/SectionLabel";
 import CTABanner from "@/components/ui/CTABanner";
 import WingsDecoration from "@/components/ui/WingsDecoration";
+import ArticleCard from "@/components/ui/ArticleCard";
+import { articles } from "@/lib/articles";
 import HomeTestimonials from "@/components/sections/HomeTestimonials";
 
 export const metadata: Metadata = {
@@ -543,6 +545,24 @@ export default function HomePage() {
 
       {/* ── Section 8: Testimonials ── */}
       <HomeTestimonials />
+
+      {/* ── Journal ── */}
+      <section className="py-24 px-6" style={{ background: "#F7FBF5" }}>
+        <div className="max-w-6xl mx-auto">
+          <SectionLabel centered className="mb-5">Journal</SectionLabel>
+          <h2 className="font-heading mb-12 text-center" style={{ fontWeight: 400, color: "var(--color-dark)" }}>
+            Notes from the Island
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-14">
+            {articles.slice(0, 3).map((article) => (
+              <ArticleCard key={article.slug} article={article} />
+            ))}
+          </div>
+          <div className="mt-14 text-center">
+            <Link href="/journal" className="btn-outline-dark">Read the Journal</Link>
+          </div>
+        </div>
+      </section>
 
       {/* ── Section 9: Instagram ── */}
       <section className="py-28 px-6" style={{ background: "#F2E7FF" }}>
