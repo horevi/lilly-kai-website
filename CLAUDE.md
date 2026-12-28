@@ -117,6 +117,10 @@ Inspired by: SHA Wellness Clinic, Aman Wellness, COMO Shambhala.
 5. **Before any change** — read the relevant file first, then explain what you'll do
 6. **Images** — all go in `/public/images/` with descriptive names (no spaces)
 7. **Git** — remind the user to commit before making changes
+8. **Cloud sessions (claude.ai/code)** — when a change is finished, always open a pull
+   request to `main` yourself, without being asked, and give the user its link with one
+   plain sentence, in the user's language: click "Merge pull request", then "Confirm
+   merge", and the change is live in about a minute. Never merge it yourself.
 
 ---
 
