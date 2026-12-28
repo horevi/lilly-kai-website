@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const specialties = [
   "Chinese Medicine",
-  "Cosmetic Acupuncture",
+  "Acupressure",
   "Thai Herbalism",
   "Skin Wellness",
   "Meditation & Mindfulness",
@@ -33,7 +33,7 @@ const hostOffers = [
 ];
 
 const signatureIncludes = [
-  "Cosmetic Acupuncture",
+  "Acupressure",
   "Chinese Medicine consultations",
   "Herbal baths",
   "Group workshops",
