@@ -9,6 +9,7 @@ interface PageHeroProps {
   subtitle?: string;
   height?: string;
   overlay?: string;
+  titleSize?: string;
 }
 
 export default function PageHero({
@@ -19,6 +20,7 @@ export default function PageHero({
   subtitle,
   height = "70vh",
   overlay = "rgba(68,88,53,0.5)",
+  titleSize,
 }: PageHeroProps) {
   return (
     <section
@@ -49,6 +51,8 @@ export default function PageHero({
           className="font-heading mb-5"
           style={{
             fontWeight: 300,
+            fontSize: titleSize,
+            textWrap: "balance",
             color: "#F4FFEA",
             textShadow: "0 2px 20px rgba(0,0,0,0.3)",
           }}
