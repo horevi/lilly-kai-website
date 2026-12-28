@@ -108,8 +108,8 @@ export default async function BookPage({
                   Thailand 84280
                 </p>
                 <p className="mt-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "13px", color: "var(--color-text-light)", lineHeight: "1.75" }}>
-                  Open Monday – Sunday<br />
-                  9:00 AM – 6:00 PM
+                  Open Monday – Friday<br />
+                  8:30 AM – 8:00 PM
                 </p>
               </div>
 

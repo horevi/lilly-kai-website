@@ -27,7 +27,7 @@ const conditions = [
       "Prevention of premature aging",
     ],
     includes:
-      "Cosmetic Acupuncture, facial massage, active skincare, LED, radiofrequency and herbal support.",
+      "Acupressure, facial massage, active skincare, LED, radiofrequency and herbal support.",
   },
   {
     title: "Pigmentation & Uneven Skin Tone",
@@ -43,7 +43,7 @@ const conditions = [
       "Uneven skin tone",
     ],
     includes:
-      "Active bioactive skincare, Cosmetic Acupuncture, exfoliation, herbal medicine and personalized home care.",
+      "Active bioactive skincare, acupressure, exfoliation, herbal medicine and personalized home care.",
   },
   {
     title: "Acne & Acne Scars",
@@ -60,7 +60,7 @@ const conditions = [
       "Sensitive acne-prone skin",
     ],
     includes:
-      "Chinese Medicine, Tongue Diagnosis, Active Skincare, Cosmetic Acupuncture, Herbal Medicine Formulas and Gentle Skin Therapies.",
+      "Chinese Medicine, Tongue Diagnosis, Active Skincare, Acupressure, Herbal Medicine Formulas and Gentle Skin Therapies.",
   },
   {
     title: "Rosacea & Sensitive Skin",
@@ -184,7 +184,7 @@ export default function TreatmentsPage() {
             }}
           >
             At Lilly Kai Wellness Center, we combine Chinese Medicine, tongue
-            diagnosis, cosmetic acupuncture, active skincare, Thai herbal wisdom,
+            diagnosis, acupressure, active skincare, Thai herbal wisdom,
             advanced technologies, and therapeutic facial massage to address the
             root cause of your skin concerns, not just the symptoms.
           </p>
@@ -591,15 +591,6 @@ export default function TreatmentsPage() {
           </h2>
           {[
             {
-              q: "Why is cosmetic acupuncture recommended?",
-              a: "Cosmetic acupuncture is recommended because it supports the body's natural ability to repair, regenerate, and age gracefully. By improving circulation, stimulating collagen production, reducing inflammation, and promoting overall balance, it helps enhance skin health from within rather than simply treating surface symptoms.",
-              a2: "At Lilly Kai, we offer one of the most comprehensive cosmetic acupuncture experiences on Koh Phangan. Treatments are developed by Ofri Bass, a Chinese Medicine practitioner and cosmetic acupuncture specialist with over 15 years of experience. Together with our skilled team of aestheticians and acupuncturists, we combine cosmetic acupuncture, facial massage, active skincare, and holistic diagnosis to create natural, long lasting results that support both beauty and wellbeing.",
-            },
-            {
-              q: "How many sessions of cosmetic acupuncture do I need?",
-              a: "For a special event or immediate glow, one session can deliver noticeable results. For long-term improvements in skin quality, firmness, pigmentation, or acne, we typically recommend a series of 6–10 treatments.",
-            },
-            {
               q: "What should I expect during my first treatment?",
               a: "Your first visit begins with a consultation and assessment. We evaluate your skin, health history, lifestyle, and goals before creating a treatment tailored specifically to you. Most guests leave feeling deeply relaxed, refreshed, and visibly radiant.",
             },
@@ -608,20 +599,12 @@ export default function TreatmentsPage() {
               a: "Absolutely. Our treatments are designed for all genders and ages. Many male guests visit for stress relief, skin health, facial rejuvenation, pain management, and overall wellness.",
             },
             {
-              q: "Do I need cosmetic acupuncture to see results?",
-              a: "Not at all. While cosmetic acupuncture is one of our specialties, many guests achieve beautiful results through a combination of facial massage, active skincare, herbal therapies, advanced technologies, and holistic treatments.",
-            },
-            {
               q: "Can you help with acne, pigmentation, rosacea, and sensitive skin?",
               a: "Yes. We regularly work with a wide range of skin concerns including acne, hormonal breakouts, pigmentation, redness, rosacea, dehydration, premature aging, and loss of elasticity.",
             },
             {
               q: "What makes Lilly Kai different from a regular facial?",
               a: "We look beyond the skin. Every treatment considers the connection between stress, digestion, hormones, circulation, sleep, and skin health, allowing us to create more personalized and lasting results.",
-            },
-            {
-              q: "Is cosmetic acupuncture painful?",
-              a: "Most people are surprised by how comfortable it is. The needles used for cosmetic acupuncture are extremely fine, and many guests find the treatment deeply relaxing.",
             },
             {
               q: "Can I have a treatment while on holiday?",
@@ -633,7 +616,7 @@ export default function TreatmentsPage() {
             },
             {
               q: "Do you combine different therapies in one session?",
-              a: "Yes. Depending on your needs, your treatment may include cosmetic acupuncture, traditional acupuncture, facial massage, Thai herbal therapies, active skincare, LED therapy, advanced technologies, and wellness practices.",
+              a: "Yes. Depending on your needs, your treatment may include acupressure, facial massage, Thai herbal therapies, active skincare, LED therapy, advanced technologies, and wellness practices.",
             },
             {
               q: "Can treatments help with stress and emotional wellbeing as well as skin health?",
@@ -661,19 +644,6 @@ export default function TreatmentsPage() {
               >
                 {item.a}
               </p>
-              {"a2" in item && (
-                <p
-                  style={{
-                    fontFamily: "'Jost', sans-serif",
-                    fontSize: "15px",
-                    color: "var(--color-text-light)",
-                    lineHeight: "1.8",
-                    marginTop: "12px",
-                  }}
-                >
-                  {item.a2}
-                </p>
-              )}
             </div>
           ))}
         </div>

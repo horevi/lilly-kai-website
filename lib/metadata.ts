@@ -12,9 +12,9 @@ export const defaultMetadata: Metadata = {
     template: "%s | Lilly Kai Wellness Center",
   },
   description:
-    "A luxury healing sanctuary on Koh Phangan combining Chinese Medicine and Thai herbal traditions. Cosmetic acupuncture, herbal baths, retreats & more.",
+    "A luxury healing sanctuary on Koh Phangan combining Chinese Medicine and Thai herbal traditions. Facials, acupressure, herbal baths, retreats & more.",
   keywords: [
-    "cosmetic acupuncture Koh Phangan",
+    "acupressure Koh Phangan",
     "Chinese medicine Thailand",
     "wellness retreat Koh Phangan",
     "holistic healing Koh Phangan",
@@ -41,7 +41,7 @@ export const pageMetadata = {
   home: {
     title: { absolute: "Koh Phangan Wellness Center & Facials | Lilly Kai" },
     description:
-      "Wellness center in Koh Phangan, Thailand: personalized facials, cosmetic acupuncture, Chinese Medicine, Thai herbal baths and small retreats.",
+      "Wellness center in Koh Phangan, Thailand: personalized facials, acupressure, Chinese Medicine, Thai herbal baths and small retreats.",
     openGraph: {
       type: "website" as const,
       siteName: "Lilly Kai Wellness Center",
@@ -73,16 +73,16 @@ export const pageMetadata = {
     },
   },
   treatments: {
-    title: { absolute: "Facials & Cosmetic Acupuncture in Koh Phangan" },
+    title: { absolute: "Facials & Acupressure in Koh Phangan" },
     description:
-      "Personalized facials in Koh Phangan combining cosmetic acupuncture, active skincare, facial massage and Thai herbs. No two faces are the same.",
+      "Personalized facials in Koh Phangan combining acupressure, active skincare, facial massage and Thai herbs. No two faces are the same.",
     openGraph: {
       type: "website" as const,
       siteName: "Lilly Kai Wellness Center",
       url: "/treatments",
       title: "Treatments | Lilly Kai Wellness Center",
       description:
-        "From cosmetic acupuncture to Thai herbal healing baths — every treatment is a journey designed to restore, renew and reconnect.",
+        "From acupressure to Thai herbal healing baths — every treatment is a journey designed to restore, renew and reconnect.",
       images: [
         {
           url: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=1200&q=80",
@@ -115,7 +115,7 @@ export const pageMetadata = {
   book: {
     title: { absolute: "Book a Facial or Treatment | Lilly Kai Koh Phangan" },
     description:
-      "Book a facial, cosmetic acupuncture, herbal bath or Chinese Medicine session at Lilly Kai in Koh Phangan. We confirm by WhatsApp.",
+      "Book a facial, acupressure, herbal bath or Chinese Medicine session at Lilly Kai in Koh Phangan. We confirm by WhatsApp.",
     openGraph: {
       type: "website" as const,
       siteName: "Lilly Kai Wellness Center",

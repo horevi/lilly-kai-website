@@ -155,8 +155,8 @@ export default function ContactPage() {
               >
                 <div className="section-label mb-3" style={{ fontSize: "10px" }}>Opening Hours</div>
                 <div style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-dark)", lineHeight: "1.8" }}>
-                  Monday – Sunday<br />
-                  9:00 AM – 6:00 PM
+                  Monday – Friday<br />
+                  8:30 AM – 8:00 PM
                 </div>
               </div>
             </div>

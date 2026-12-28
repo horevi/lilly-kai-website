@@ -6,7 +6,7 @@ import LotusDecoration from "@/components/ui/LotusDecoration";
 export const metadata: Metadata = {
   title: { absolute: "Lilly Kai Wellness Center | Opening Soon in Koh Phangan" },
   description:
-    "A new healing sanctuary is coming to Koh Phangan — Chinese medicine, Thai herbal tradition, cosmetic acupuncture, and restorative retreats. Opening soon.",
+    "A new healing sanctuary is coming to Koh Phangan — Chinese medicine, Thai herbal tradition, acupressure, and restorative retreats. Opening soon.",
   openGraph: {
     title: "Lilly Kai Wellness Center | Opening Soon",
     description:
@@ -77,7 +77,7 @@ export default function ComingSoonPage() {
           }}
         >
           A healing sanctuary rooted in Chinese medicine and Thai herbal tradition —
-          cosmetic acupuncture, herbal baths, and restorative retreats, arriving soon
+          acupressure, herbal baths, and restorative retreats, arriving soon
           to the island of Koh Phangan.
         </p>
 

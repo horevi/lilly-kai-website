@@ -7,12 +7,6 @@ import SectionLabel from "@/components/ui/SectionLabel";
 const testimonials = [
   {
     quote:
-      "The cosmetic acupuncture with Ofri was unlike anything I've experienced. My skin glowed for weeks after — completely natural, deeply relaxing, and genuinely transformative.",
-    name: "Sarah M.",
-    location: "London, United Kingdom",
-  },
-  {
-    quote:
       "The herbal bath ceremony was transcendent. I left feeling completely renewed — body, mind, and spirit. Lilly Kai is a true healing sanctuary unlike anything else on the island.",
     name: "Emma K.",
     location: "Amsterdam, Netherlands",

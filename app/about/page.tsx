@@ -161,7 +161,7 @@ export default function AboutPage() {
                       lineHeight: "1.85",
                     }}
                   >
-                    For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine, cosmetic acupuncture, and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren&apos;t right for her skin. That personal experience led her deep into Chinese Medicine, cosmetic acupuncture, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy for Cosmetic Acupuncture and Asian Herbal Medicine, and now Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support.
+                    For over 15 years, Ofri has dedicated her life to the intersection of Chinese Medicine and skin healing. Her journey began at age 24 when she suffered from pigmentation and redness following aggressive treatments that weren&apos;t right for her skin. That personal experience led her deep into Chinese Medicine, medicinal herbs, and the development of a method that treats the body and skin as a whole. Today, Ofri is the founder of multiple clinics, a skincare e-commerce brand, and an academy, and now Lilly Kai Wellness Center in Koh Phangan. Her approach is rooted in a simple truth: the body knows how to heal, when we give it the right support.
                   </p>
                 </div>
               </div>
@@ -291,7 +291,7 @@ export default function AboutPage() {
                 Chinese Medicine
               </h3>
               <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "15px", color: "var(--color-text-light)", lineHeight: "1.85" }}>
-                In Chinese Medicine, health is not the absence of disease; it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupuncture, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions, making it a window into the deeper health of the whole being.
+                In Chinese Medicine, health is not the absence of disease; it is the presence of vitality, balance, and the free flow of qi (life energy) through the body. When energy stagnates or becomes imbalanced, symptoms arise. Our practitioners work to understand the unique pattern of imbalance in each person, addressing the root cause through acupressure, herbal medicine, and personalised guidance. The skin, in Chinese Medicine, is directly connected to the organs and the emotions, making it a window into the deeper health of the whole being.
               </p>
             </div>
             <div className="p-10" style={{ background: "white", border: "1px solid var(--color-accent)", borderRadius: "20px" }}>
@@ -405,11 +405,7 @@ export default function AboutPage() {
           {[
             {
               q: "What makes Lilly Kai different from other wellness centers on Koh Phangan?",
-              a: "Lilly Kai is the only center on Koh Phangan that combines professional Chinese Medicine (including cosmetic acupuncture) with authentic Thai herbal healing traditions. Our practitioners are highly trained specialists, not generalists. Every treatment is designed with deep intentionality and rooted in genuine healing philosophy.",
-            },
-            {
-              q: "What is cosmetic acupuncture and how does it work?",
-              a: "Cosmetic acupuncture is a natural, non-invasive approach to skin health and anti-aging that uses fine acupuncture needles to stimulate collagen production, improve circulation, tone facial muscles, and address the internal imbalances that manifest on the skin. Unlike filler or Botox, it works with the body's natural healing intelligence to produce lasting results.",
+              a: "Lilly Kai is the only center on Koh Phangan that combines professional Chinese Medicine (including acupressure) with authentic Thai herbal healing traditions. Our practitioners are highly trained specialists, not generalists. Every treatment is designed with deep intentionality and rooted in genuine healing philosophy.",
             },
             {
               q: "How do I book a treatment at Lilly Kai?",
